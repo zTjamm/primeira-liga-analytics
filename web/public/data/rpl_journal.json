@@ -1,7 +1,161 @@
 {
   "sport": "rpl",
-  "generated_at": "2026-11-29T13:17:21+00:00",
+  "generated_at": "2026-11-29T21:27:34+00:00",
   "resolved": [
+    {
+      "key": "rpl_16358",
+      "date": "2026-11-29",
+      "kickoff": "2026-11-29T19:45:00Z",
+      "matchday": "Тур 16",
+      "home_id": "Lokomotiv Moscow",
+      "away_id": "Dynamo Makhachkala",
+      "home_name": "Lokomotiv Moscow",
+      "away_name": "Dynamo Makhachkala",
+      "generated_at": "2026-11-29T13:17:20+00:00",
+      "hours_before": 6.46,
+      "stage": "T-6h",
+      "p_home": 0.5462,
+      "p_draw": 0.2621,
+      "p_away": 0.1917,
+      "extra": {
+        "over25": 0.4875,
+        "xg_home": 1.702,
+        "xg_away": 0.922,
+        "team_games": 75,
+        "verdict_given": false,
+        "verdict_reason": "вероятность исхода 0.55 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "total_verdict_given": false,
+        "total_verdict_reason": "вероятность ТМ 0.51 ниже порога 0.65: тотал около линии, модель его не различает"
+      },
+      "source": "live",
+      "odds_home": null,
+      "odds_draw": null,
+      "odds_away": null,
+      "stake": null,
+      "versions": [
+        {
+          "stage": "T-72h+",
+          "p_home": 0.5478,
+          "p_draw": 0.2599,
+          "p_away": 0.1923,
+          "hours_before": 76.14,
+          "generated_at": "2026-11-26T15:36:48+00:00"
+        },
+        {
+          "stage": "T-24h",
+          "p_home": 0.5483,
+          "p_draw": 0.259,
+          "p_away": 0.1927,
+          "hours_before": 15.74,
+          "generated_at": "2026-11-29T04:00:52+00:00"
+        },
+        {
+          "stage": "T-6h",
+          "p_home": 0.5462,
+          "p_draw": 0.2621,
+          "p_away": 0.1917,
+          "hours_before": 6.46,
+          "generated_at": "2026-11-29T13:17:20+00:00"
+        }
+      ],
+      "actual": "H",
+      "score": "2-1",
+      "hit": true,
+      "picked": "H",
+      "picked_p": 0.5462,
+      "verdict_given": false,
+      "verdict_reason": "вероятность исхода 0.55 ниже порога 0.55: исходы почти равны, модель не различает их",
+      "total_hit": false,
+      "total_label": "ТМ 2.5",
+      "total_line": 2.5,
+      "total_given": false,
+      "total_no_reason": "вероятность ТМ 0.51 ниже порога 0.65: тотал около линии, модель его не различает",
+      "total_p": 0.5125,
+      "p_actual": 0.5462,
+      "logloss": 0.6048,
+      "n_versions": 3,
+      "shift": 0.0044,
+      "flipped": false,
+      "profit": null,
+      "roi": null
+    },
+    {
+      "key": "rpl_16354",
+      "date": "2026-11-29",
+      "kickoff": "2026-11-29T17:30:00Z",
+      "matchday": "Тур 16",
+      "home_id": "Krylya Sovetov",
+      "away_id": "Dynamo Moscow",
+      "home_name": "Krylya Sovetov",
+      "away_name": "Dynamo Moscow",
+      "generated_at": "2026-11-29T13:17:20+00:00",
+      "hours_before": 4.21,
+      "stage": "T-6h",
+      "p_home": 0.2448,
+      "p_draw": 0.2556,
+      "p_away": 0.4996,
+      "extra": {
+        "over25": 0.5663,
+        "xg_home": 1.185,
+        "xg_away": 1.768,
+        "team_games": 351,
+        "verdict_given": false,
+        "verdict_reason": "вероятность исхода 0.50 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "total_verdict_given": false,
+        "total_verdict_reason": "вероятность ТБ 0.57 ниже порога 0.65: тотал около линии, модель его не различает"
+      },
+      "source": "live",
+      "odds_home": null,
+      "odds_draw": null,
+      "odds_away": null,
+      "stake": null,
+      "versions": [
+        {
+          "stage": "T-72h+",
+          "p_home": 0.2462,
+          "p_draw": 0.2538,
+          "p_away": 0.5,
+          "hours_before": 73.89,
+          "generated_at": "2026-11-26T15:36:48+00:00"
+        },
+        {
+          "stage": "T-24h",
+          "p_home": 0.2476,
+          "p_draw": 0.2534,
+          "p_away": 0.499,
+          "hours_before": 13.49,
+          "generated_at": "2026-11-29T04:00:52+00:00"
+        },
+        {
+          "stage": "T-6h",
+          "p_home": 0.2448,
+          "p_draw": 0.2556,
+          "p_away": 0.4996,
+          "hours_before": 4.21,
+          "generated_at": "2026-11-29T13:17:20+00:00"
+        }
+      ],
+      "actual": "D",
+      "score": "0-0",
+      "hit": false,
+      "picked": "A",
+      "picked_p": 0.4996,
+      "verdict_given": false,
+      "verdict_reason": "вероятность исхода 0.50 ниже порога 0.55: исходы почти равны, модель не различает их",
+      "total_hit": false,
+      "total_label": "ТБ 2.5",
+      "total_line": 2.5,
+      "total_given": false,
+      "total_no_reason": "вероятность ТБ 0.57 ниже порога 0.65: тотал около линии, модель его не различает",
+      "total_p": 0.5663,
+      "p_actual": 0.2556,
+      "logloss": 1.3641,
+      "n_versions": 3,
+      "shift": 0.0036,
+      "flipped": false,
+      "profit": null,
+      "roi": null
+    },
     {
       "key": "rpl_16355",
       "date": "2026-11-29",
@@ -59,7 +213,7 @@
         }
       ],
       "actual": "D",
-      "score": "0-0",
+      "score": "1-1",
       "hit": false,
       "picked": "A",
       "picked_p": 0.4231,
@@ -3087,120 +3241,6 @@
   ],
   "pending": [
     {
-      "key": "rpl_16354",
-      "date": "2026-11-29",
-      "kickoff": "2026-11-29T17:30:00Z",
-      "matchday": "Тур 16",
-      "home_id": "Krylya Sovetov",
-      "away_id": "Dynamo Moscow",
-      "home_name": "Krylya Sovetov",
-      "away_name": "Dynamo Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4.21,
-      "stage": "T-6h",
-      "p_home": 0.2448,
-      "p_draw": 0.2556,
-      "p_away": 0.4996,
-      "extra": {
-        "over25": 0.5663,
-        "xg_home": 1.185,
-        "xg_away": 1.768,
-        "team_games": 351,
-        "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.50 ниже порога 0.55: исходы почти равны, модель не различает их",
-        "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.57 ниже порога 0.65: тотал около линии, модель его не различает"
-      },
-      "source": "live",
-      "odds_home": null,
-      "odds_draw": null,
-      "odds_away": null,
-      "stake": null,
-      "versions": [
-        {
-          "stage": "T-72h+",
-          "p_home": 0.2462,
-          "p_draw": 0.2538,
-          "p_away": 0.5,
-          "hours_before": 73.89,
-          "generated_at": "2026-11-26T15:36:48+00:00"
-        },
-        {
-          "stage": "T-24h",
-          "p_home": 0.2476,
-          "p_draw": 0.2534,
-          "p_away": 0.499,
-          "hours_before": 13.49,
-          "generated_at": "2026-11-29T04:00:52+00:00"
-        },
-        {
-          "stage": "T-6h",
-          "p_home": 0.2448,
-          "p_draw": 0.2556,
-          "p_away": 0.4996,
-          "hours_before": 4.21,
-          "generated_at": "2026-11-29T13:17:20+00:00"
-        }
-      ]
-    },
-    {
-      "key": "rpl_16358",
-      "date": "2026-11-29",
-      "kickoff": "2026-11-29T19:45:00Z",
-      "matchday": "Тур 16",
-      "home_id": "Lokomotiv Moscow",
-      "away_id": "Dynamo Makhachkala",
-      "home_name": "Lokomotiv Moscow",
-      "away_name": "Dynamo Makhachkala",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 6.46,
-      "stage": "T-6h",
-      "p_home": 0.5462,
-      "p_draw": 0.2621,
-      "p_away": 0.1917,
-      "extra": {
-        "over25": 0.4875,
-        "xg_home": 1.702,
-        "xg_away": 0.922,
-        "team_games": 75,
-        "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.55 ниже порога 0.55: исходы почти равны, модель не различает их",
-        "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.51 ниже порога 0.65: тотал около линии, модель его не различает"
-      },
-      "source": "live",
-      "odds_home": null,
-      "odds_draw": null,
-      "odds_away": null,
-      "stake": null,
-      "versions": [
-        {
-          "stage": "T-72h+",
-          "p_home": 0.5478,
-          "p_draw": 0.2599,
-          "p_away": 0.1923,
-          "hours_before": 76.14,
-          "generated_at": "2026-11-26T15:36:48+00:00"
-        },
-        {
-          "stage": "T-24h",
-          "p_home": 0.5483,
-          "p_draw": 0.259,
-          "p_away": 0.1927,
-          "hours_before": 15.74,
-          "generated_at": "2026-11-29T04:00:52+00:00"
-        },
-        {
-          "stage": "T-6h",
-          "p_home": 0.5462,
-          "p_draw": 0.2621,
-          "p_away": 0.1917,
-          "hours_before": 6.46,
-          "generated_at": "2026-11-29T13:17:20+00:00"
-        }
-      ]
-    },
-    {
       "key": "rpl_16361",
       "date": "2026-11-30",
       "kickoff": "2026-11-30T19:30:00Z",
@@ -3209,16 +3249,16 @@
       "away_id": "Spartak Moscow",
       "home_name": "Fakel Voronezh",
       "away_name": "Spartak Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 30.21,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 22.04,
       "stage": "T-24h",
-      "p_home": 0.1436,
-      "p_draw": 0.2645,
-      "p_away": 0.5919,
+      "p_home": 0.1428,
+      "p_draw": 0.267,
+      "p_away": 0.5902,
       "extra": {
-        "over25": 0.4119,
-        "xg_home": 0.69,
-        "xg_away": 1.64,
+        "over25": 0.4128,
+        "xg_home": 0.692,
+        "xg_away": 1.641,
         "team_games": 107,
         "verdict_given": true,
         "verdict_reason": "",
@@ -3241,11 +3281,11 @@
         },
         {
           "stage": "T-24h",
-          "p_home": 0.1436,
-          "p_draw": 0.2645,
-          "p_away": 0.5919,
-          "hours_before": 30.21,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.1428,
+          "p_draw": 0.267,
+          "p_away": 0.5902,
+          "hours_before": 22.04,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3258,21 +3298,21 @@
       "away_id": "Krylya Sovetov",
       "home_name": "Dynamo Makhachkala",
       "away_name": "Krylya Sovetov",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 126.21,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 118.04,
       "stage": "T-72h+",
-      "p_home": 0.3681,
-      "p_draw": 0.2907,
-      "p_away": 0.3412,
+      "p_home": 0.361,
+      "p_draw": 0.2991,
+      "p_away": 0.3399,
       "extra": {
-        "over25": 0.4737,
-        "xg_home": 1.313,
-        "xg_away": 1.256,
-        "team_games": 75,
+        "over25": 0.4532,
+        "xg_home": 1.266,
+        "xg_away": 1.222,
+        "team_games": 76,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.37 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.36 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.53 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.55 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -3282,11 +3322,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3681,
-          "p_draw": 0.2907,
-          "p_away": 0.3412,
-          "hours_before": 126.21,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.361,
+          "p_draw": 0.2991,
+          "p_away": 0.3399,
+          "hours_before": 118.04,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3299,15 +3339,15 @@
       "away_id": "Orenburg",
       "home_name": "Akron Togliatti",
       "away_name": "Orenburg",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 143.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 135.54,
       "stage": "T-72h+",
-      "p_home": 0.3719,
-      "p_draw": 0.2985,
-      "p_away": 0.3296,
+      "p_home": 0.3718,
+      "p_draw": 0.3011,
+      "p_away": 0.3271,
       "extra": {
-        "over25": 0.4438,
-        "xg_home": 1.27,
+        "over25": 0.4449,
+        "xg_home": 1.275,
         "xg_away": 1.182,
         "team_games": 78,
         "verdict_given": false,
@@ -3323,11 +3363,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3719,
-          "p_draw": 0.2985,
-          "p_away": 0.3296,
-          "hours_before": 143.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3718,
+          "p_draw": 0.3011,
+          "p_away": 0.3271,
+          "hours_before": 135.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3340,19 +3380,19 @@
       "away_id": "CSKA Moscow",
       "home_name": "Rodina Moscow",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 145.96,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 137.79,
       "stage": "T-72h+",
-      "p_home": 0.2458,
-      "p_draw": 0.2579,
-      "p_away": 0.4963,
+      "p_home": 0.245,
+      "p_draw": 0.2606,
+      "p_away": 0.4944,
       "extra": {
-        "over25": 0.5585,
+        "over25": 0.5582,
         "xg_home": 1.175,
-        "xg_away": 1.745,
+        "xg_away": 1.743,
         "team_games": 18,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.50 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.49 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
         "total_verdict_reason": "вероятность ТБ 0.56 ниже порога 0.65: тотал около линии, модель его не различает"
       },
@@ -3364,11 +3404,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2458,
-          "p_draw": 0.2579,
-          "p_away": 0.4963,
-          "hours_before": 145.96,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.245,
+          "p_draw": 0.2606,
+          "p_away": 0.4944,
+          "hours_before": 137.79,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3381,21 +3421,21 @@
       "away_id": "Baltika",
       "home_name": "Zenit",
       "away_name": "Baltika",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 148.21,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 140.04,
       "stage": "T-72h+",
-      "p_home": 0.5486,
-      "p_draw": 0.2749,
-      "p_away": 0.1764,
+      "p_home": 0.5487,
+      "p_draw": 0.2772,
+      "p_away": 0.1741,
       "extra": {
-        "over25": 0.4249,
-        "xg_home": 1.583,
-        "xg_away": 0.797,
+        "over25": 0.425,
+        "xg_home": 1.586,
+        "xg_away": 0.794,
         "team_games": 76,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.55 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.58 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.57 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -3405,11 +3445,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5486,
-          "p_draw": 0.2749,
-          "p_away": 0.1764,
-          "hours_before": 148.21,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5487,
+          "p_draw": 0.2772,
+          "p_away": 0.1741,
+          "hours_before": 140.04,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3422,19 +3462,19 @@
       "away_id": "Lokomotiv Moscow",
       "home_name": "Akhmat Grozny",
       "away_name": "Lokomotiv Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 150.46,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 142.29,
       "stage": "T-72h+",
-      "p_home": 0.3665,
-      "p_draw": 0.2975,
-      "p_away": 0.336,
+      "p_home": 0.3641,
+      "p_draw": 0.2996,
+      "p_away": 0.3363,
       "extra": {
-        "over25": 0.448,
-        "xg_home": 1.266,
-        "xg_away": 1.202,
-        "team_games": 435,
+        "over25": 0.4514,
+        "xg_home": 1.27,
+        "xg_away": 1.212,
+        "team_games": 436,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.37 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.36 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
         "total_verdict_reason": "вероятность ТМ 0.55 ниже порога 0.65: тотал около линии, модель его не различает"
       },
@@ -3446,11 +3486,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3665,
-          "p_draw": 0.2975,
-          "p_away": 0.336,
-          "hours_before": 150.46,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3641,
+          "p_draw": 0.2996,
+          "p_away": 0.3363,
+          "hours_before": 142.29,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3463,16 +3503,16 @@
       "away_id": "FK Rostov",
       "home_name": "Fakel Voronezh",
       "away_name": "FK Rostov",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 169.21,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 161.04,
       "stage": "T-72h+",
-      "p_home": 0.2223,
-      "p_draw": 0.338,
-      "p_away": 0.4397,
+      "p_home": 0.2226,
+      "p_draw": 0.3351,
+      "p_away": 0.4423,
       "extra": {
-        "over25": 0.2862,
-        "xg_home": 0.728,
-        "xg_away": 1.135,
+        "over25": 0.3014,
+        "xg_home": 0.751,
+        "xg_away": 1.168,
         "team_games": 107,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.44 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -3487,11 +3527,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2223,
-          "p_draw": 0.338,
-          "p_away": 0.4397,
-          "hours_before": 169.21,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.2226,
+          "p_draw": 0.3351,
+          "p_away": 0.4423,
+          "hours_before": 161.04,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3504,21 +3544,21 @@
       "away_id": "Dynamo Moscow",
       "home_name": "Spartak Moscow",
       "away_name": "Dynamo Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 171.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 163.54,
       "stage": "T-72h+",
-      "p_home": 0.4596,
-      "p_draw": 0.2707,
-      "p_away": 0.2697,
+      "p_home": 0.4541,
+      "p_draw": 0.2796,
+      "p_away": 0.2662,
       "extra": {
-        "over25": 0.5258,
-        "xg_home": 1.6,
-        "xg_away": 1.18,
-        "team_games": 405,
+        "over25": 0.5014,
+        "xg_home": 1.544,
+        "xg_away": 1.135,
+        "team_games": 406,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.46 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.45 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.53 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.50 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -3528,11 +3568,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4596,
-          "p_draw": 0.2707,
-          "p_away": 0.2697,
-          "hours_before": 171.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.4541,
+          "p_draw": 0.2796,
+          "p_away": 0.2662,
+          "hours_before": 163.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3545,21 +3585,21 @@
       "away_id": "Rubin Kazan",
       "home_name": "Krasnodar",
       "away_name": "Rubin Kazan",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 174.21,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 166.04,
       "stage": "T-72h+",
-      "p_home": 0.546,
-      "p_draw": 0.2717,
-      "p_away": 0.1823,
+      "p_home": 0.547,
+      "p_draw": 0.2702,
+      "p_away": 0.1828,
       "extra": {
-        "over25": 0.443,
-        "xg_home": 1.613,
-        "xg_away": 0.836,
+        "over25": 0.4592,
+        "xg_home": 1.649,
+        "xg_away": 0.863,
         "team_games": 406,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.55 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.56 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.54 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -3569,11 +3609,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.546,
-          "p_draw": 0.2717,
-          "p_away": 0.1823,
-          "hours_before": 174.21,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.547,
+          "p_draw": 0.2702,
+          "p_away": 0.1828,
+          "hours_before": 166.04,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3586,21 +3626,21 @@
       "away_id": "Rubin Kazan",
       "home_name": "Dynamo Moscow",
       "away_name": "Rubin Kazan",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2170.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2162.54,
       "stage": "T-72h+",
-      "p_home": 0.5124,
-      "p_draw": 0.2817,
-      "p_away": 0.2059,
+      "p_home": 0.5043,
+      "p_draw": 0.2915,
+      "p_away": 0.2042,
       "extra": {
-        "over25": 0.4353,
-        "xg_home": 1.532,
-        "xg_away": 0.887,
-        "team_games": 405,
+        "over25": 0.4122,
+        "xg_home": 1.476,
+        "xg_away": 0.855,
+        "team_games": 406,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.51 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.50 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.56 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.59 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -3610,11 +3650,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5124,
-          "p_draw": 0.2817,
-          "p_away": 0.2059,
-          "hours_before": 2170.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5043,
+          "p_draw": 0.2915,
+          "p_away": 0.2042,
+          "hours_before": 2162.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3627,21 +3667,21 @@
       "away_id": "Lokomotiv Moscow",
       "home_name": "Krylya Sovetov",
       "away_name": "Lokomotiv Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2170.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2162.54,
       "stage": "T-72h+",
-      "p_home": 0.3515,
-      "p_draw": 0.2723,
-      "p_away": 0.3763,
+      "p_home": 0.3487,
+      "p_draw": 0.2801,
+      "p_away": 0.3712,
       "extra": {
-        "over25": 0.5471,
-        "xg_home": 1.408,
-        "xg_away": 1.463,
-        "team_games": 351,
+        "over25": 0.5263,
+        "xg_home": 1.367,
+        "xg_away": 1.416,
+        "team_games": 352,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.38 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.37 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.55 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.53 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -3651,11 +3691,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3515,
-          "p_draw": 0.2723,
-          "p_away": 0.3763,
-          "hours_before": 2170.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3487,
+          "p_draw": 0.2801,
+          "p_away": 0.3712,
+          "hours_before": 2162.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3668,17 +3708,17 @@
       "away_id": "Orenburg",
       "home_name": "Dynamo Makhachkala",
       "away_name": "Orenburg",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2170.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2162.54,
       "stage": "T-72h+",
-      "p_home": 0.369,
-      "p_draw": 0.3284,
-      "p_away": 0.3027,
+      "p_home": 0.3677,
+      "p_draw": 0.3303,
+      "p_away": 0.302,
       "extra": {
-        "over25": 0.3412,
-        "xg_home": 1.097,
-        "xg_away": 0.969,
-        "team_games": 75,
+        "over25": 0.3447,
+        "xg_home": 1.103,
+        "xg_away": 0.976,
+        "team_games": 76,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.37 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": true,
@@ -3692,11 +3732,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.369,
-          "p_draw": 0.3284,
-          "p_away": 0.3027,
-          "hours_before": 2170.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3677,
+          "p_draw": 0.3303,
+          "p_away": 0.302,
+          "hours_before": 2162.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3709,16 +3749,16 @@
       "away_id": "Rodina Moscow",
       "home_name": "Baltika",
       "away_name": "Rodina Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2170.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2162.54,
       "stage": "T-72h+",
-      "p_home": 0.6063,
-      "p_draw": 0.2547,
-      "p_away": 0.139,
+      "p_home": 0.6051,
+      "p_draw": 0.2573,
+      "p_away": 0.1376,
       "extra": {
-        "over25": 0.4361,
-        "xg_home": 1.717,
-        "xg_away": 0.705,
+        "over25": 0.4352,
+        "xg_home": 1.715,
+        "xg_away": 0.704,
         "team_games": 18,
         "verdict_given": true,
         "verdict_reason": "",
@@ -3733,11 +3773,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.6063,
-          "p_draw": 0.2547,
-          "p_away": 0.139,
-          "hours_before": 2170.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.6051,
+          "p_draw": 0.2573,
+          "p_away": 0.1376,
+          "hours_before": 2162.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3750,21 +3790,21 @@
       "away_id": "Spartak Moscow",
       "home_name": "Krasnodar",
       "away_name": "Spartak Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2170.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2162.54,
       "stage": "T-72h+",
-      "p_home": 0.43,
-      "p_draw": 0.2757,
-      "p_away": 0.2943,
+      "p_home": 0.4298,
+      "p_draw": 0.2741,
+      "p_away": 0.2961,
       "extra": {
-        "over25": 0.5195,
-        "xg_home": 1.526,
-        "xg_away": 1.228,
+        "over25": 0.5371,
+        "xg_home": 1.562,
+        "xg_away": 1.265,
         "team_games": 435,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.43 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.52 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.54 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -3774,11 +3814,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.43,
-          "p_draw": 0.2757,
-          "p_away": 0.2943,
-          "hours_before": 2170.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.4298,
+          "p_draw": 0.2741,
+          "p_away": 0.2961,
+          "hours_before": 2162.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3791,15 +3831,15 @@
       "away_id": "Akron Togliatti",
       "home_name": "Akhmat Grozny",
       "away_name": "Akron Togliatti",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2170.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2162.54,
       "stage": "T-72h+",
-      "p_home": 0.521,
-      "p_draw": 0.2636,
-      "p_away": 0.2154,
+      "p_home": 0.52,
+      "p_draw": 0.2662,
+      "p_away": 0.2139,
       "extra": {
-        "over25": 0.5088,
-        "xg_home": 1.693,
+        "over25": 0.5089,
+        "xg_home": 1.694,
         "xg_away": 1.016,
         "team_games": 78,
         "verdict_given": false,
@@ -3815,11 +3855,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.521,
-          "p_draw": 0.2636,
-          "p_away": 0.2154,
-          "hours_before": 2170.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.52,
+          "p_draw": 0.2662,
+          "p_away": 0.2139,
+          "hours_before": 2162.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3832,21 +3872,21 @@
       "away_id": "CSKA Moscow",
       "home_name": "FK Rostov",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2170.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2162.54,
       "stage": "T-72h+",
-      "p_home": 0.3844,
-      "p_draw": 0.3044,
-      "p_away": 0.3112,
+      "p_home": 0.3867,
+      "p_draw": 0.3022,
+      "p_away": 0.3111,
       "extra": {
-        "over25": 0.4195,
-        "xg_home": 1.254,
-        "xg_away": 1.104,
+        "over25": 0.4381,
+        "xg_home": 1.293,
+        "xg_away": 1.136,
         "team_games": 436,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.38 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.39 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.58 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.56 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -3856,11 +3896,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3844,
-          "p_draw": 0.3044,
-          "p_away": 0.3112,
-          "hours_before": 2170.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3867,
+          "p_draw": 0.3022,
+          "p_away": 0.3111,
+          "hours_before": 2162.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3873,15 +3913,15 @@
       "away_id": "Fakel Voronezh",
       "home_name": "Zenit",
       "away_name": "Fakel Voronezh",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2170.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2162.54,
       "stage": "T-72h+",
-      "p_home": 0.7799,
-      "p_draw": 0.1617,
-      "p_away": 0.0584,
+      "p_home": 0.7803,
+      "p_draw": 0.1625,
+      "p_away": 0.0572,
       "extra": {
-        "over25": 0.5581,
-        "xg_home": 2.384,
+        "over25": 0.5597,
+        "xg_home": 2.391,
         "xg_away": 0.534,
         "team_games": 107,
         "verdict_given": true,
@@ -3897,11 +3937,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.7799,
-          "p_draw": 0.1617,
-          "p_away": 0.0584,
-          "hours_before": 2170.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.7803,
+          "p_draw": 0.1625,
+          "p_away": 0.0572,
+          "hours_before": 2162.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3914,17 +3954,17 @@
       "away_id": "Fakel Voronezh",
       "home_name": "Dynamo Makhachkala",
       "away_name": "Fakel Voronezh",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2338.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2330.54,
       "stage": "T-72h+",
-      "p_home": 0.4427,
-      "p_draw": 0.3255,
-      "p_away": 0.2317,
+      "p_home": 0.4419,
+      "p_draw": 0.3274,
+      "p_away": 0.2307,
       "extra": {
-        "over25": 0.323,
-        "xg_home": 1.202,
-        "xg_away": 0.796,
-        "team_games": 75,
+        "over25": 0.3262,
+        "xg_home": 1.209,
+        "xg_away": 0.802,
+        "team_games": 76,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.44 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": true,
@@ -3938,11 +3978,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4427,
-          "p_draw": 0.3255,
-          "p_away": 0.2317,
-          "hours_before": 2338.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.4419,
+          "p_draw": 0.3274,
+          "p_away": 0.2307,
+          "hours_before": 2330.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3955,16 +3995,16 @@
       "away_id": "Baltika",
       "home_name": "FK Rostov",
       "away_name": "Baltika",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2338.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2330.54,
       "stage": "T-72h+",
-      "p_home": 0.3341,
-      "p_draw": 0.3542,
-      "p_away": 0.3116,
+      "p_home": 0.3364,
+      "p_draw": 0.3518,
+      "p_away": 0.3117,
       "extra": {
-        "over25": 0.272,
-        "xg_home": 0.926,
-        "xg_away": 0.884,
+        "over25": 0.286,
+        "xg_home": 0.954,
+        "xg_away": 0.908,
         "team_games": 76,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.35 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -3979,11 +4019,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3341,
-          "p_draw": 0.3542,
-          "p_away": 0.3116,
-          "hours_before": 2338.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3364,
+          "p_draw": 0.3518,
+          "p_away": 0.3117,
+          "hours_before": 2330.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -3996,17 +4036,17 @@
       "away_id": "CSKA Moscow",
       "home_name": "Lokomotiv Moscow",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2338.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2330.54,
       "stage": "T-72h+",
-      "p_home": 0.3917,
-      "p_draw": 0.2738,
-      "p_away": 0.3345,
+      "p_home": 0.3942,
+      "p_draw": 0.2753,
+      "p_away": 0.3305,
       "extra": {
-        "over25": 0.5387,
-        "xg_home": 1.481,
-        "xg_away": 1.354,
-        "team_games": 435,
+        "over25": 0.5431,
+        "xg_home": 1.498,
+        "xg_away": 1.356,
+        "team_games": 436,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.39 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
@@ -4020,11 +4060,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3917,
-          "p_draw": 0.2738,
-          "p_away": 0.3345,
-          "hours_before": 2338.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3942,
+          "p_draw": 0.2753,
+          "p_away": 0.3305,
+          "hours_before": 2330.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4037,21 +4077,21 @@
       "away_id": "Krylya Sovetov",
       "home_name": "Krasnodar",
       "away_name": "Krylya Sovetov",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2338.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2330.54,
       "stage": "T-72h+",
-      "p_home": 0.6751,
-      "p_draw": 0.1988,
-      "p_away": 0.1261,
+      "p_home": 0.6672,
+      "p_draw": 0.2047,
+      "p_away": 0.1281,
       "extra": {
-        "over25": 0.6194,
-        "xg_home": 2.287,
-        "xg_away": 0.909,
-        "team_games": 351,
+        "over25": 0.6103,
+        "xg_home": 2.247,
+        "xg_away": 0.907,
+        "team_games": 352,
         "verdict_given": true,
         "verdict_reason": "",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.62 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.61 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -4061,11 +4101,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.6751,
-          "p_draw": 0.1988,
-          "p_away": 0.1261,
-          "hours_before": 2338.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.6672,
+          "p_draw": 0.2047,
+          "p_away": 0.1281,
+          "hours_before": 2330.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4078,15 +4118,15 @@
       "away_id": "Rubin Kazan",
       "home_name": "Akhmat Grozny",
       "away_name": "Rubin Kazan",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2338.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2330.54,
       "stage": "T-72h+",
-      "p_home": 0.3422,
-      "p_draw": 0.3319,
-      "p_away": 0.3259,
+      "p_home": 0.3409,
+      "p_draw": 0.3349,
+      "p_away": 0.3242,
       "extra": {
-        "over25": 0.3333,
-        "xg_home": 1.034,
+        "over25": 0.3336,
+        "xg_home": 1.035,
         "xg_away": 1.003,
         "team_games": 406,
         "verdict_given": false,
@@ -4102,11 +4142,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3422,
-          "p_draw": 0.3319,
-          "p_away": 0.3259,
-          "hours_before": 2338.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3409,
+          "p_draw": 0.3349,
+          "p_away": 0.3242,
+          "hours_before": 2330.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4119,21 +4159,21 @@
       "away_id": "Dynamo Moscow",
       "home_name": "Rodina Moscow",
       "away_name": "Dynamo Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2338.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2330.54,
       "stage": "T-72h+",
-      "p_home": 0.1844,
-      "p_draw": 0.2356,
-      "p_away": 0.58,
+      "p_home": 0.1842,
+      "p_draw": 0.2452,
+      "p_away": 0.5706,
       "extra": {
-        "over25": 0.5777,
-        "xg_home": 1.037,
-        "xg_away": 1.967,
+        "over25": 0.5514,
+        "xg_home": 0.999,
+        "xg_away": 1.89,
         "team_games": 18,
         "verdict_given": true,
         "verdict_reason": "",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.58 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.55 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -4143,11 +4183,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.1844,
-          "p_draw": 0.2356,
-          "p_away": 0.58,
-          "hours_before": 2338.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.1842,
+          "p_draw": 0.2452,
+          "p_away": 0.5706,
+          "hours_before": 2330.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4160,16 +4200,16 @@
       "away_id": "Spartak Moscow",
       "home_name": "Akron Togliatti",
       "away_name": "Spartak Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2338.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2330.54,
       "stage": "T-72h+",
-      "p_home": 0.168,
-      "p_draw": 0.2249,
-      "p_away": 0.6071,
+      "p_home": 0.1679,
+      "p_draw": 0.2275,
+      "p_away": 0.6046,
       "extra": {
         "over25": 0.595,
-        "xg_home": 1.014,
-        "xg_away": 2.068,
+        "xg_home": 1.017,
+        "xg_away": 2.065,
         "team_games": 78,
         "verdict_given": true,
         "verdict_reason": "",
@@ -4184,11 +4224,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.168,
-          "p_draw": 0.2249,
-          "p_away": 0.6071,
-          "hours_before": 2338.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.1679,
+          "p_draw": 0.2275,
+          "p_away": 0.6046,
+          "hours_before": 2330.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4201,15 +4241,15 @@
       "away_id": "Orenburg",
       "home_name": "Zenit",
       "away_name": "Orenburg",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2338.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2330.54,
       "stage": "T-72h+",
-      "p_home": 0.717,
-      "p_draw": 0.1944,
-      "p_away": 0.0886,
+      "p_home": 0.7172,
+      "p_draw": 0.1955,
+      "p_away": 0.0872,
       "extra": {
-        "over25": 0.5365,
-        "xg_home": 2.176,
+        "over25": 0.5381,
+        "xg_home": 2.182,
         "xg_away": 0.649,
         "team_games": 230,
         "verdict_given": true,
@@ -4225,11 +4265,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.717,
-          "p_draw": 0.1944,
-          "p_away": 0.0886,
-          "hours_before": 2338.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.7172,
+          "p_draw": 0.1955,
+          "p_away": 0.0872,
+          "hours_before": 2330.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4242,21 +4282,21 @@
       "away_id": "Lokomotiv Moscow",
       "home_name": "Dynamo Moscow",
       "away_name": "Lokomotiv Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2506.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2498.54,
       "stage": "T-72h+",
-      "p_home": 0.5531,
-      "p_draw": 0.2452,
-      "p_away": 0.2017,
+      "p_home": 0.5442,
+      "p_draw": 0.2539,
+      "p_away": 0.2019,
       "extra": {
-        "over25": 0.5631,
-        "xg_home": 1.876,
-        "xg_away": 1.063,
-        "team_games": 405,
-        "verdict_given": true,
-        "verdict_reason": "",
+        "over25": 0.541,
+        "xg_home": 1.811,
+        "xg_away": 1.033,
+        "team_games": 406,
+        "verdict_given": false,
+        "verdict_reason": "вероятность исхода 0.54 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.56 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.54 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -4266,11 +4306,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5531,
-          "p_draw": 0.2452,
-          "p_away": 0.2017,
-          "hours_before": 2506.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5442,
+          "p_draw": 0.2539,
+          "p_away": 0.2019,
+          "hours_before": 2498.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4283,15 +4323,15 @@
       "away_id": "Akhmat Grozny",
       "home_name": "Spartak Moscow",
       "away_name": "Akhmat Grozny",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2506.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2498.54,
       "stage": "T-72h+",
-      "p_home": 0.6039,
-      "p_draw": 0.2464,
-      "p_away": 0.1497,
+      "p_home": 0.6034,
+      "p_draw": 0.2485,
+      "p_away": 0.1481,
       "extra": {
-        "over25": 0.483,
-        "xg_home": 1.809,
+        "over25": 0.4836,
+        "xg_home": 1.812,
         "xg_away": 0.796,
         "team_games": 435,
         "verdict_given": true,
@@ -4307,11 +4347,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.6039,
-          "p_draw": 0.2464,
-          "p_away": 0.1497,
-          "hours_before": 2506.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.6034,
+          "p_draw": 0.2485,
+          "p_away": 0.1481,
+          "hours_before": 2498.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4324,21 +4364,21 @@
       "away_id": "Krasnodar",
       "home_name": "Baltika",
       "away_name": "Krasnodar",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2506.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2498.54,
       "stage": "T-72h+",
-      "p_home": 0.3223,
-      "p_draw": 0.3185,
-      "p_away": 0.3592,
+      "p_home": 0.3255,
+      "p_draw": 0.3171,
+      "p_away": 0.3574,
       "extra": {
-        "over25": 0.3744,
-        "xg_home": 1.058,
-        "xg_away": 1.131,
+        "over25": 0.3894,
+        "xg_home": 1.091,
+        "xg_away": 1.155,
         "team_games": 76,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.36 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.63 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.61 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -4348,11 +4388,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3223,
-          "p_draw": 0.3185,
-          "p_away": 0.3592,
-          "hours_before": 2506.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3255,
+          "p_draw": 0.3171,
+          "p_away": 0.3574,
+          "hours_before": 2498.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4365,21 +4405,21 @@
       "away_id": "Krylya Sovetov",
       "home_name": "Orenburg",
       "away_name": "Krylya Sovetov",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2506.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2498.54,
       "stage": "T-72h+",
-      "p_home": 0.3844,
-      "p_draw": 0.3039,
-      "p_away": 0.3117,
+      "p_home": 0.3776,
+      "p_draw": 0.3132,
+      "p_away": 0.3091,
       "extra": {
-        "over25": 0.4215,
-        "xg_home": 1.258,
-        "xg_away": 1.109,
+        "over25": 0.3999,
+        "xg_home": 1.212,
+        "xg_away": 1.073,
         "team_games": 230,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.38 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.58 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.60 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -4389,11 +4429,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3844,
-          "p_draw": 0.3039,
-          "p_away": 0.3117,
-          "hours_before": 2506.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3776,
+          "p_draw": 0.3132,
+          "p_away": 0.3091,
+          "hours_before": 2498.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4406,16 +4446,16 @@
       "away_id": "Zenit",
       "home_name": "Rodina Moscow",
       "away_name": "Zenit",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2506.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2498.54,
       "stage": "T-72h+",
-      "p_home": 0.1194,
-      "p_draw": 0.1917,
-      "p_away": 0.689,
+      "p_home": 0.1186,
+      "p_draw": 0.1938,
+      "p_away": 0.6875,
       "extra": {
-        "over25": 0.6328,
-        "xg_home": 0.905,
-        "xg_away": 2.357,
+        "over25": 0.632,
+        "xg_home": 0.904,
+        "xg_away": 2.353,
         "team_games": 18,
         "verdict_given": true,
         "verdict_reason": "",
@@ -4430,11 +4470,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.1194,
-          "p_draw": 0.1917,
-          "p_away": 0.689,
-          "hours_before": 2506.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.1186,
+          "p_draw": 0.1938,
+          "p_away": 0.6875,
+          "hours_before": 2498.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4447,16 +4487,16 @@
       "away_id": "FK Rostov",
       "home_name": "Rubin Kazan",
       "away_name": "FK Rostov",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2506.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2498.54,
       "stage": "T-72h+",
-      "p_home": 0.3783,
-      "p_draw": 0.34,
-      "p_away": 0.2817,
+      "p_home": 0.3818,
+      "p_draw": 0.3373,
+      "p_away": 0.2809,
       "extra": {
-        "over25": 0.3042,
-        "xg_home": 1.056,
-        "xg_away": 0.874,
+        "over25": 0.32,
+        "xg_home": 1.09,
+        "xg_away": 0.898,
         "team_games": 406,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.38 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -4471,11 +4511,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3783,
-          "p_draw": 0.34,
-          "p_away": 0.2817,
-          "hours_before": 2506.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3818,
+          "p_draw": 0.3373,
+          "p_away": 0.2809,
+          "hours_before": 2498.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4488,21 +4528,21 @@
       "away_id": "Dynamo Makhachkala",
       "home_name": "Akron Togliatti",
       "away_name": "Dynamo Makhachkala",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2506.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2498.54,
       "stage": "T-72h+",
-      "p_home": 0.4061,
-      "p_draw": 0.2824,
-      "p_away": 0.3114,
+      "p_home": 0.4079,
+      "p_draw": 0.2842,
+      "p_away": 0.308,
       "extra": {
-        "over25": 0.4995,
-        "xg_home": 1.439,
-        "xg_away": 1.234,
-        "team_games": 75,
+        "over25": 0.503,
+        "xg_home": 1.451,
+        "xg_away": 1.235,
+        "team_games": 76,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.41 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.50 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.50 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -4512,11 +4552,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4061,
-          "p_draw": 0.2824,
-          "p_away": 0.3114,
-          "hours_before": 2506.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.4079,
+          "p_draw": 0.2842,
+          "p_away": 0.308,
+          "hours_before": 2498.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4529,19 +4569,19 @@
       "away_id": "CSKA Moscow",
       "home_name": "Fakel Voronezh",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2506.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2498.54,
       "stage": "T-72h+",
-      "p_home": 0.2107,
-      "p_draw": 0.2938,
-      "p_away": 0.4956,
+      "p_home": 0.2098,
+      "p_draw": 0.2964,
+      "p_away": 0.4937,
       "extra": {
-        "over25": 0.4007,
-        "xg_home": 0.852,
-        "xg_away": 1.436,
+        "over25": 0.4018,
+        "xg_home": 0.854,
+        "xg_away": 1.437,
         "team_games": 107,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.50 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.49 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
         "total_verdict_reason": "вероятность ТМ 0.60 ниже порога 0.65: тотал около линии, модель его не различает"
       },
@@ -4553,11 +4593,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2107,
-          "p_draw": 0.2938,
-          "p_away": 0.4956,
-          "hours_before": 2506.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.2098,
+          "p_draw": 0.2964,
+          "p_away": 0.4937,
+          "hours_before": 2498.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4570,21 +4610,21 @@
       "away_id": "Akhmat Grozny",
       "home_name": "Krylya Sovetov",
       "away_name": "Akhmat Grozny",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2674.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2666.54,
       "stage": "T-72h+",
-      "p_home": 0.3887,
-      "p_draw": 0.2922,
-      "p_away": 0.3191,
+      "p_home": 0.3864,
+      "p_draw": 0.3013,
+      "p_away": 0.3123,
       "extra": {
-        "over25": 0.4648,
-        "xg_home": 1.34,
-        "xg_away": 1.193,
-        "team_games": 351,
+        "over25": 0.4415,
+        "xg_home": 1.299,
+        "xg_away": 1.144,
+        "team_games": 352,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.39 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.54 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.56 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -4594,11 +4634,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3887,
-          "p_draw": 0.2922,
-          "p_away": 0.3191,
-          "hours_before": 2674.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3864,
+          "p_draw": 0.3013,
+          "p_away": 0.3123,
+          "hours_before": 2666.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4611,17 +4651,17 @@
       "away_id": "Baltika",
       "home_name": "Dynamo Makhachkala",
       "away_name": "Baltika",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2674.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2666.54,
       "stage": "T-72h+",
-      "p_home": 0.2345,
-      "p_draw": 0.3273,
-      "p_away": 0.4381,
+      "p_home": 0.2333,
+      "p_draw": 0.3296,
+      "p_away": 0.4372,
       "extra": {
-        "over25": 0.3197,
-        "xg_home": 0.798,
-        "xg_away": 1.189,
-        "team_games": 75,
+        "over25": 0.3219,
+        "xg_home": 0.802,
+        "xg_away": 1.193,
+        "team_games": 76,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.44 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": true,
@@ -4635,11 +4675,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2345,
-          "p_draw": 0.3273,
-          "p_away": 0.4381,
-          "hours_before": 2674.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.2333,
+          "p_draw": 0.3296,
+          "p_away": 0.4372,
+          "hours_before": 2666.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4652,21 +4692,21 @@
       "away_id": "Rodina Moscow",
       "home_name": "FK Rostov",
       "away_name": "Rodina Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2674.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2666.54,
       "stage": "T-72h+",
-      "p_home": 0.5712,
-      "p_draw": 0.2612,
-      "p_away": 0.1676,
+      "p_home": 0.5763,
+      "p_draw": 0.2582,
+      "p_away": 0.1655,
       "extra": {
-        "over25": 0.4591,
-        "xg_home": 1.694,
-        "xg_away": 0.817,
+        "over25": 0.4773,
+        "xg_home": 1.744,
+        "xg_away": 0.839,
         "team_games": 18,
         "verdict_given": true,
         "verdict_reason": "",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.54 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.52 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -4676,11 +4716,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5712,
-          "p_draw": 0.2612,
-          "p_away": 0.1676,
-          "hours_before": 2674.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5763,
+          "p_draw": 0.2582,
+          "p_away": 0.1655,
+          "hours_before": 2666.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4693,21 +4733,21 @@
       "away_id": "Fakel Voronezh",
       "home_name": "Lokomotiv Moscow",
       "away_name": "Fakel Voronezh",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2674.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2666.54,
       "stage": "T-72h+",
-      "p_home": 0.5835,
+      "p_home": 0.5866,
       "p_draw": 0.2649,
-      "p_away": 0.1516,
+      "p_away": 0.1485,
       "extra": {
-        "over25": 0.423,
-        "xg_home": 1.646,
-        "xg_away": 0.726,
+        "over25": 0.4285,
+        "xg_home": 1.665,
+        "xg_away": 0.728,
         "team_games": 107,
         "verdict_given": true,
         "verdict_reason": "",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.58 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.57 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -4717,11 +4757,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5835,
+          "p_home": 0.5866,
           "p_draw": 0.2649,
-          "p_away": 0.1516,
-          "hours_before": 2674.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_away": 0.1485,
+          "hours_before": 2666.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4734,21 +4774,21 @@
       "away_id": "Dynamo Moscow",
       "home_name": "Krasnodar",
       "away_name": "Dynamo Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2674.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2666.54,
       "stage": "T-72h+",
-      "p_home": 0.4678,
-      "p_draw": 0.2646,
-      "p_away": 0.2676,
+      "p_home": 0.4629,
+      "p_draw": 0.2695,
+      "p_away": 0.2675,
       "extra": {
-        "over25": 0.5482,
-        "xg_home": 1.663,
-        "xg_away": 1.212,
-        "team_games": 405,
+        "over25": 0.5401,
+        "xg_home": 1.639,
+        "xg_away": 1.202,
+        "team_games": 406,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.47 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.46 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.55 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.54 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -4758,11 +4798,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4678,
-          "p_draw": 0.2646,
-          "p_away": 0.2676,
-          "hours_before": 2674.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.4629,
+          "p_draw": 0.2695,
+          "p_away": 0.2675,
+          "hours_before": 2666.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4775,21 +4815,21 @@
       "away_id": "Orenburg",
       "home_name": "CSKA Moscow",
       "away_name": "Orenburg",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2674.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2666.54,
       "stage": "T-72h+",
-      "p_home": 0.5437,
-      "p_draw": 0.272,
-      "p_away": 0.1843,
+      "p_home": 0.5434,
+      "p_draw": 0.274,
+      "p_away": 0.1825,
       "extra": {
-        "over25": 0.4443,
-        "xg_home": 1.611,
-        "xg_away": 0.843,
+        "over25": 0.4459,
+        "xg_home": 1.616,
+        "xg_away": 0.844,
         "team_games": 230,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.54 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.56 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.55 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -4799,11 +4839,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5437,
-          "p_draw": 0.272,
-          "p_away": 0.1843,
-          "hours_before": 2674.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5434,
+          "p_draw": 0.274,
+          "p_away": 0.1825,
+          "hours_before": 2666.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4816,16 +4856,16 @@
       "away_id": "Spartak Moscow",
       "home_name": "Rubin Kazan",
       "away_name": "Spartak Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2674.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2666.54,
       "stage": "T-72h+",
-      "p_home": 0.2802,
-      "p_draw": 0.3093,
-      "p_away": 0.4105,
+      "p_home": 0.28,
+      "p_draw": 0.3122,
+      "p_away": 0.4077,
       "extra": {
-        "over25": 0.3942,
-        "xg_home": 1.0,
-        "xg_away": 1.263,
+        "over25": 0.3949,
+        "xg_home": 1.004,
+        "xg_away": 1.262,
         "team_games": 406,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.41 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -4840,11 +4880,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2802,
-          "p_draw": 0.3093,
-          "p_away": 0.4105,
-          "hours_before": 2674.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.28,
+          "p_draw": 0.3122,
+          "p_away": 0.4077,
+          "hours_before": 2666.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4857,16 +4897,16 @@
       "away_id": "Akron Togliatti",
       "home_name": "Zenit",
       "away_name": "Akron Togliatti",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 2674.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 2666.54,
       "stage": "T-72h+",
-      "p_home": 0.8111,
-      "p_draw": 0.1274,
-      "p_away": 0.0615,
+      "p_home": 0.8109,
+      "p_draw": 0.1283,
+      "p_away": 0.0607,
       "extra": {
-        "over25": 0.7296,
-        "xg_home": 3.006,
-        "xg_away": 0.785,
+        "over25": 0.7299,
+        "xg_home": 3.009,
+        "xg_away": 0.784,
         "team_games": 78,
         "verdict_given": true,
         "verdict_reason": "",
@@ -4881,11 +4921,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.8111,
-          "p_draw": 0.1274,
-          "p_away": 0.0615,
-          "hours_before": 2674.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.8109,
+          "p_draw": 0.1283,
+          "p_away": 0.0607,
+          "hours_before": 2666.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4898,21 +4938,21 @@
       "away_id": "Baltika",
       "home_name": "Dynamo Moscow",
       "away_name": "Baltika",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3010.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3002.54,
       "stage": "T-72h+",
-      "p_home": 0.448,
-      "p_draw": 0.3065,
-      "p_away": 0.2455,
+      "p_home": 0.4418,
+      "p_draw": 0.3164,
+      "p_away": 0.2419,
       "extra": {
-        "over25": 0.3863,
-        "xg_home": 1.321,
-        "xg_away": 0.913,
+        "over25": 0.364,
+        "xg_home": 1.273,
+        "xg_away": 0.877,
         "team_games": 76,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.45 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.44 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.61 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.64 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -4922,11 +4962,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.448,
-          "p_draw": 0.3065,
-          "p_away": 0.2455,
-          "hours_before": 3010.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.4418,
+          "p_draw": 0.3164,
+          "p_away": 0.2419,
+          "hours_before": 3002.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4939,17 +4979,17 @@
       "away_id": "Dynamo Makhachkala",
       "home_name": "Spartak Moscow",
       "away_name": "Dynamo Makhachkala",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3010.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3002.54,
       "stage": "T-72h+",
-      "p_home": 0.6837,
-      "p_draw": 0.2094,
-      "p_away": 0.1069,
+      "p_home": 0.6856,
+      "p_draw": 0.2095,
+      "p_away": 0.1048,
       "extra": {
-        "over25": 0.5297,
-        "xg_home": 2.084,
-        "xg_away": 0.713,
-        "team_games": 75,
+        "over25": 0.5343,
+        "xg_home": 2.101,
+        "xg_away": 0.715,
+        "team_games": 76,
         "verdict_given": true,
         "verdict_reason": "",
         "total_verdict_given": false,
@@ -4963,11 +5003,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.6837,
-          "p_draw": 0.2094,
-          "p_away": 0.1069,
-          "hours_before": 3010.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.6856,
+          "p_draw": 0.2095,
+          "p_away": 0.1048,
+          "hours_before": 3002.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -4980,21 +5020,21 @@
       "away_id": "Zenit",
       "home_name": "FK Rostov",
       "away_name": "Zenit",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3010.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3002.54,
       "stage": "T-72h+",
-      "p_home": 0.2325,
-      "p_draw": 0.2857,
-      "p_away": 0.4818,
+      "p_home": 0.2319,
+      "p_draw": 0.2834,
+      "p_away": 0.4847,
       "extra": {
-        "over25": 0.4454,
-        "xg_home": 0.966,
-        "xg_away": 1.492,
+        "over25": 0.4638,
+        "xg_home": 0.995,
+        "xg_away": 1.535,
         "team_games": 436,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.48 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.55 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.54 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -5004,11 +5044,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2325,
-          "p_draw": 0.2857,
-          "p_away": 0.4818,
-          "hours_before": 3010.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.2319,
+          "p_draw": 0.2834,
+          "p_away": 0.4847,
+          "hours_before": 3002.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5021,16 +5061,16 @@
       "away_id": "Rubin Kazan",
       "home_name": "Orenburg",
       "away_name": "Rubin Kazan",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3010.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3002.54,
       "stage": "T-72h+",
-      "p_home": 0.2931,
-      "p_draw": 0.3432,
-      "p_away": 0.3637,
+      "p_home": 0.2919,
+      "p_draw": 0.3459,
+      "p_away": 0.3622,
       "extra": {
-        "over25": 0.298,
-        "xg_home": 0.887,
-        "xg_away": 1.019,
+        "over25": 0.2991,
+        "xg_home": 0.889,
+        "xg_away": 1.021,
         "team_games": 230,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.36 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -5045,11 +5085,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2931,
-          "p_draw": 0.3432,
-          "p_away": 0.3637,
-          "hours_before": 3010.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.2919,
+          "p_draw": 0.3459,
+          "p_away": 0.3622,
+          "hours_before": 3002.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5062,16 +5102,16 @@
       "away_id": "Fakel Voronezh",
       "home_name": "Akhmat Grozny",
       "away_name": "Fakel Voronezh",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3010.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3002.54,
       "stage": "T-72h+",
-      "p_home": 0.5122,
-      "p_draw": 0.3075,
-      "p_away": 0.1803,
+      "p_home": 0.5118,
+      "p_draw": 0.3098,
+      "p_away": 0.1784,
       "extra": {
-        "over25": 0.3326,
-        "xg_home": 1.343,
-        "xg_away": 0.692,
+        "over25": 0.3335,
+        "xg_home": 1.346,
+        "xg_away": 0.691,
         "team_games": 107,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.51 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -5086,11 +5126,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5122,
-          "p_draw": 0.3075,
-          "p_away": 0.1803,
-          "hours_before": 3010.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5118,
+          "p_draw": 0.3098,
+          "p_away": 0.1784,
+          "hours_before": 3002.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5103,21 +5143,21 @@
       "away_id": "Krasnodar",
       "home_name": "CSKA Moscow",
       "away_name": "Krasnodar",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3010.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3002.54,
       "stage": "T-72h+",
-      "p_home": 0.3167,
-      "p_draw": 0.2716,
-      "p_away": 0.4117,
+      "p_home": 0.3205,
+      "p_draw": 0.2701,
+      "p_away": 0.4094,
       "extra": {
-        "over25": 0.5434,
-        "xg_home": 1.321,
-        "xg_away": 1.533,
+        "over25": 0.5611,
+        "xg_home": 1.365,
+        "xg_away": 1.566,
         "team_games": 436,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.41 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.54 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.56 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -5127,11 +5167,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3167,
-          "p_draw": 0.2716,
-          "p_away": 0.4117,
-          "hours_before": 3010.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3205,
+          "p_draw": 0.2701,
+          "p_away": 0.4094,
+          "hours_before": 3002.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5144,21 +5184,21 @@
       "away_id": "Krylya Sovetov",
       "home_name": "Rodina Moscow",
       "away_name": "Krylya Sovetov",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3010.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3002.54,
       "stage": "T-72h+",
-      "p_home": 0.3536,
-      "p_draw": 0.2705,
-      "p_away": 0.3759,
+      "p_home": 0.3475,
+      "p_draw": 0.2793,
+      "p_away": 0.3732,
       "extra": {
-        "over25": 0.5545,
-        "xg_home": 1.426,
-        "xg_away": 1.476,
+        "over25": 0.5294,
+        "xg_home": 1.369,
+        "xg_away": 1.426,
         "team_games": 18,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.38 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.37 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.55 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.53 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -5168,11 +5208,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3536,
-          "p_draw": 0.2705,
-          "p_away": 0.3759,
-          "hours_before": 3010.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3475,
+          "p_draw": 0.2793,
+          "p_away": 0.3732,
+          "hours_before": 3002.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5185,16 +5225,16 @@
       "away_id": "Lokomotiv Moscow",
       "home_name": "Akron Togliatti",
       "away_name": "Lokomotiv Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3010.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3002.54,
       "stage": "T-72h+",
-      "p_home": 0.2875,
-      "p_draw": 0.2602,
-      "p_away": 0.4524,
+      "p_home": 0.2855,
+      "p_draw": 0.2616,
+      "p_away": 0.4529,
       "extra": {
-        "over25": 0.577,
-        "xg_home": 1.312,
-        "xg_away": 1.689,
+        "over25": 0.5809,
+        "xg_home": 1.317,
+        "xg_away": 1.701,
         "team_games": 78,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.45 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -5209,11 +5249,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2875,
-          "p_draw": 0.2602,
-          "p_away": 0.4524,
-          "hours_before": 3010.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.2855,
+          "p_draw": 0.2616,
+          "p_away": 0.4529,
+          "hours_before": 3002.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5226,21 +5266,21 @@
       "away_id": "FK Rostov",
       "home_name": "Krylya Sovetov",
       "away_name": "FK Rostov",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3178.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3170.54,
       "stage": "T-72h+",
-      "p_home": 0.3264,
-      "p_draw": 0.303,
-      "p_away": 0.3706,
+      "p_home": 0.3274,
+      "p_draw": 0.3075,
+      "p_away": 0.3651,
       "extra": {
-        "over25": 0.427,
-        "xg_home": 1.148,
-        "xg_away": 1.239,
-        "team_games": 351,
+        "over25": 0.422,
+        "xg_home": 1.146,
+        "xg_away": 1.223,
+        "team_games": 352,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.37 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.57 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.58 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -5250,11 +5290,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3264,
-          "p_draw": 0.303,
-          "p_away": 0.3706,
-          "hours_before": 3178.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3274,
+          "p_draw": 0.3075,
+          "p_away": 0.3651,
+          "hours_before": 3170.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5267,17 +5307,17 @@
       "away_id": "Rubin Kazan",
       "home_name": "Dynamo Makhachkala",
       "away_name": "Rubin Kazan",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3178.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3170.54,
       "stage": "T-72h+",
-      "p_home": 0.2787,
-      "p_draw": 0.325,
-      "p_away": 0.3963,
+      "p_home": 0.2767,
+      "p_draw": 0.327,
+      "p_away": 0.3964,
       "extra": {
-        "over25": 0.3451,
-        "xg_home": 0.926,
-        "xg_away": 1.155,
-        "team_games": 75,
+        "over25": 0.3483,
+        "xg_home": 0.929,
+        "xg_away": 1.163,
+        "team_games": 76,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.40 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": true,
@@ -5291,11 +5331,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2787,
-          "p_draw": 0.325,
-          "p_away": 0.3963,
-          "hours_before": 3178.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.2767,
+          "p_draw": 0.327,
+          "p_away": 0.3964,
+          "hours_before": 3170.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5308,15 +5348,15 @@
       "away_id": "CSKA Moscow",
       "home_name": "Baltika",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3178.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3170.54,
       "stage": "T-72h+",
-      "p_home": 0.424,
-      "p_draw": 0.3106,
-      "p_away": 0.2654,
+      "p_home": 0.4228,
+      "p_draw": 0.3135,
+      "p_away": 0.2637,
       "extra": {
-        "over25": 0.3839,
-        "xg_home": 1.271,
+        "over25": 0.384,
+        "xg_home": 1.272,
         "xg_away": 0.953,
         "team_games": 76,
         "verdict_given": false,
@@ -5332,11 +5372,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.424,
-          "p_draw": 0.3106,
-          "p_away": 0.2654,
-          "hours_before": 3178.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.4228,
+          "p_draw": 0.3135,
+          "p_away": 0.2637,
+          "hours_before": 3170.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5349,19 +5389,19 @@
       "away_id": "Spartak Moscow",
       "home_name": "Orenburg",
       "away_name": "Spartak Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3178.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3170.54,
       "stage": "T-72h+",
-      "p_home": 0.1987,
-      "p_draw": 0.2862,
-      "p_away": 0.5151,
+      "p_home": 0.198,
+      "p_draw": 0.2889,
+      "p_away": 0.5132,
       "extra": {
-        "over25": 0.4135,
-        "xg_home": 0.839,
-        "xg_away": 1.497,
+        "over25": 0.4146,
+        "xg_home": 0.842,
+        "xg_away": 1.498,
         "team_games": 230,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.52 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.51 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
         "total_verdict_reason": "вероятность ТМ 0.59 ниже порога 0.65: тотал около линии, модель его не различает"
       },
@@ -5373,11 +5413,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.1987,
-          "p_draw": 0.2862,
-          "p_away": 0.5151,
-          "hours_before": 3178.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.198,
+          "p_draw": 0.2889,
+          "p_away": 0.5132,
+          "hours_before": 3170.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5390,17 +5430,17 @@
       "away_id": "Zenit",
       "home_name": "Lokomotiv Moscow",
       "away_name": "Zenit",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3178.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3170.54,
       "stage": "T-72h+",
-      "p_home": 0.2256,
-      "p_draw": 0.2503,
-      "p_away": 0.5241,
+      "p_home": 0.2267,
+      "p_draw": 0.2525,
+      "p_away": 0.5207,
       "extra": {
-        "over25": 0.5699,
-        "xg_home": 1.141,
-        "xg_away": 1.829,
-        "team_games": 435,
+        "over25": 0.5729,
+        "xg_home": 1.152,
+        "xg_away": 1.831,
+        "team_games": 436,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.52 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
@@ -5414,11 +5454,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2256,
-          "p_draw": 0.2503,
-          "p_away": 0.5241,
-          "hours_before": 3178.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.2267,
+          "p_draw": 0.2525,
+          "p_away": 0.5207,
+          "hours_before": 3170.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5431,21 +5471,21 @@
       "away_id": "Rodina Moscow",
       "home_name": "Krasnodar",
       "away_name": "Rodina Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3178.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3170.54,
       "stage": "T-72h+",
-      "p_home": 0.7452,
-      "p_draw": 0.167,
-      "p_away": 0.0879,
+      "p_home": 0.7482,
+      "p_draw": 0.1649,
+      "p_away": 0.0868,
       "extra": {
-        "over25": 0.6485,
-        "xg_home": 2.544,
-        "xg_away": 0.795,
+        "over25": 0.6639,
+        "xg_home": 2.601,
+        "xg_away": 0.818,
         "team_games": 18,
         "verdict_given": true,
         "verdict_reason": "",
-        "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.65 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_given": true,
+        "total_verdict_reason": ""
       },
       "source": "live",
       "odds_home": null,
@@ -5455,11 +5495,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.7452,
-          "p_draw": 0.167,
-          "p_away": 0.0879,
-          "hours_before": 3178.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.7482,
+          "p_draw": 0.1649,
+          "p_away": 0.0868,
+          "hours_before": 3170.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5472,21 +5512,21 @@
       "away_id": "Dynamo Moscow",
       "home_name": "Akhmat Grozny",
       "away_name": "Dynamo Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3178.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3170.54,
       "stage": "T-72h+",
-      "p_home": 0.2649,
-      "p_draw": 0.2874,
-      "p_away": 0.4477,
+      "p_home": 0.2629,
+      "p_draw": 0.2972,
+      "p_away": 0.4399,
       "extra": {
-        "over25": 0.4612,
-        "xg_home": 1.066,
-        "xg_away": 1.454,
-        "team_games": 405,
+        "over25": 0.4369,
+        "xg_home": 1.028,
+        "xg_away": 1.397,
+        "team_games": 406,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.45 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.44 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.54 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.56 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -5496,11 +5536,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2649,
-          "p_draw": 0.2874,
-          "p_away": 0.4477,
-          "hours_before": 3178.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.2629,
+          "p_draw": 0.2972,
+          "p_away": 0.4399,
+          "hours_before": 3170.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5513,16 +5553,16 @@
       "away_id": "Akron Togliatti",
       "home_name": "Fakel Voronezh",
       "away_name": "Akron Togliatti",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3178.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3170.54,
       "stage": "T-72h+",
-      "p_home": 0.3612,
-      "p_draw": 0.3078,
-      "p_away": 0.331,
+      "p_home": 0.36,
+      "p_draw": 0.3106,
+      "p_away": 0.3294,
       "extra": {
-        "over25": 0.4109,
-        "xg_home": 1.194,
-        "xg_away": 1.132,
+        "over25": 0.4118,
+        "xg_home": 1.196,
+        "xg_away": 1.134,
         "team_games": 78,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.36 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -5537,11 +5577,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3612,
-          "p_draw": 0.3078,
-          "p_away": 0.331,
-          "hours_before": 3178.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.36,
+          "p_draw": 0.3106,
+          "p_away": 0.3294,
+          "hours_before": 3170.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5554,21 +5594,21 @@
       "away_id": "Fakel Voronezh",
       "home_name": "Dynamo Moscow",
       "away_name": "Fakel Voronezh",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3346.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3338.54,
       "stage": "T-72h+",
-      "p_home": 0.6912,
-      "p_draw": 0.2138,
-      "p_away": 0.095,
+      "p_home": 0.6819,
+      "p_draw": 0.2232,
+      "p_away": 0.0949,
       "extra": {
-        "over25": 0.482,
-        "xg_home": 1.99,
-        "xg_away": 0.612,
+        "over25": 0.4587,
+        "xg_home": 1.921,
+        "xg_away": 0.589,
         "team_games": 107,
         "verdict_given": true,
         "verdict_reason": "",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.52 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.54 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -5578,11 +5618,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.6912,
-          "p_draw": 0.2138,
-          "p_away": 0.095,
-          "hours_before": 3346.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.6819,
+          "p_draw": 0.2232,
+          "p_away": 0.0949,
+          "hours_before": 3338.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5595,21 +5635,21 @@
       "away_id": "CSKA Moscow",
       "home_name": "Spartak Moscow",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3346.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3338.54,
       "stage": "T-72h+",
-      "p_home": 0.5426,
-      "p_draw": 0.2514,
-      "p_away": 0.2061,
+      "p_home": 0.5424,
+      "p_draw": 0.2534,
+      "p_away": 0.2042,
       "extra": {
-        "over25": 0.5446,
-        "xg_home": 1.813,
-        "xg_away": 1.046,
+        "over25": 0.5459,
+        "xg_home": 1.818,
+        "xg_away": 1.047,
         "team_games": 435,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.54 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.54 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.55 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -5619,11 +5659,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5426,
-          "p_draw": 0.2514,
-          "p_away": 0.2061,
-          "hours_before": 3346.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5424,
+          "p_draw": 0.2534,
+          "p_away": 0.2042,
+          "hours_before": 3338.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5636,21 +5676,21 @@
       "away_id": "Akhmat Grozny",
       "home_name": "FK Rostov",
       "away_name": "Akhmat Grozny",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3346.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3338.54,
       "stage": "T-72h+",
-      "p_home": 0.4462,
-      "p_draw": 0.3174,
-      "p_away": 0.2364,
+      "p_home": 0.4497,
+      "p_draw": 0.3148,
+      "p_away": 0.2355,
       "extra": {
-        "over25": 0.3482,
-        "xg_home": 1.252,
-        "xg_away": 0.84,
+        "over25": 0.3647,
+        "xg_home": 1.289,
+        "xg_away": 0.864,
         "team_games": 436,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.45 ниже порога 0.55: исходы почти равны, модель не различает их",
-        "total_verdict_given": true,
-        "total_verdict_reason": ""
+        "total_verdict_given": false,
+        "total_verdict_reason": "вероятность ТМ 0.64 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -5660,11 +5700,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4462,
-          "p_draw": 0.3174,
-          "p_away": 0.2364,
-          "hours_before": 3346.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.4497,
+          "p_draw": 0.3148,
+          "p_away": 0.2355,
+          "hours_before": 3338.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5677,16 +5717,16 @@
       "away_id": "Orenburg",
       "home_name": "Lokomotiv Moscow",
       "away_name": "Orenburg",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3346.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3338.54,
       "stage": "T-72h+",
-      "p_home": 0.5052,
-      "p_draw": 0.2854,
-      "p_away": 0.2094,
+      "p_home": 0.508,
+      "p_draw": 0.286,
+      "p_away": 0.206,
       "extra": {
-        "over25": 0.4265,
-        "xg_home": 1.502,
-        "xg_away": 0.884,
+        "over25": 0.4317,
+        "xg_home": 1.52,
+        "xg_away": 0.886,
         "team_games": 230,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.51 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -5701,11 +5741,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5052,
-          "p_draw": 0.2854,
-          "p_away": 0.2094,
-          "hours_before": 3346.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.508,
+          "p_draw": 0.286,
+          "p_away": 0.206,
+          "hours_before": 3338.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5718,16 +5758,16 @@
       "away_id": "Dynamo Makhachkala",
       "home_name": "Rodina Moscow",
       "away_name": "Dynamo Makhachkala",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3346.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3338.54,
       "stage": "T-72h+",
-      "p_home": 0.3923,
-      "p_draw": 0.2917,
-      "p_away": 0.316,
+      "p_home": 0.3929,
+      "p_draw": 0.2938,
+      "p_away": 0.3132,
       "extra": {
-        "over25": 0.466,
-        "xg_home": 1.35,
-        "xg_away": 1.189,
+        "over25": 0.4685,
+        "xg_home": 1.359,
+        "xg_away": 1.19,
         "team_games": 18,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.39 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -5742,11 +5782,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3923,
-          "p_draw": 0.2917,
-          "p_away": 0.316,
-          "hours_before": 3346.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3929,
+          "p_draw": 0.2938,
+          "p_away": 0.3132,
+          "hours_before": 3338.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5759,16 +5799,16 @@
       "away_id": "Baltika",
       "home_name": "Rubin Kazan",
       "away_name": "Baltika",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3346.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3338.54,
       "stage": "T-72h+",
       "p_home": 0.3292,
-      "p_draw": 0.3557,
-      "p_away": 0.3151,
+      "p_draw": 0.3588,
+      "p_away": 0.3121,
       "extra": {
-        "over25": 0.2685,
-        "xg_home": 0.911,
-        "xg_away": 0.886,
+        "over25": 0.2686,
+        "xg_home": 0.914,
+        "xg_away": 0.883,
         "team_games": 76,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.36 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -5784,10 +5824,10 @@
         {
           "stage": "T-72h+",
           "p_home": 0.3292,
-          "p_draw": 0.3557,
-          "p_away": 0.3151,
-          "hours_before": 3346.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_draw": 0.3588,
+          "p_away": 0.3121,
+          "hours_before": 3338.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5800,21 +5840,21 @@
       "away_id": "Krasnodar",
       "home_name": "Akron Togliatti",
       "away_name": "Krasnodar",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3346.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3338.54,
       "stage": "T-72h+",
-      "p_home": 0.1648,
-      "p_draw": 0.2179,
-      "p_away": 0.6173,
+      "p_home": 0.1662,
+      "p_draw": 0.217,
+      "p_away": 0.6168,
       "extra": {
-        "over25": 0.6181,
-        "xg_home": 1.042,
-        "xg_away": 2.149,
+        "over25": 0.634,
+        "xg_home": 1.077,
+        "xg_away": 2.191,
         "team_games": 78,
         "verdict_given": true,
         "verdict_reason": "",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.62 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.63 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -5824,11 +5864,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.1648,
-          "p_draw": 0.2179,
-          "p_away": 0.6173,
-          "hours_before": 3346.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.1662,
+          "p_draw": 0.217,
+          "p_away": 0.6168,
+          "hours_before": 3338.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5841,21 +5881,21 @@
       "away_id": "Krylya Sovetov",
       "home_name": "Zenit",
       "away_name": "Krylya Sovetov",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3346.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3338.54,
       "stage": "T-72h+",
-      "p_home": 0.7443,
-      "p_draw": 0.1647,
-      "p_away": 0.091,
+      "p_home": 0.734,
+      "p_draw": 0.1736,
+      "p_away": 0.0924,
       "extra": {
-        "over25": 0.6689,
-        "xg_home": 2.604,
-        "xg_away": 0.842,
-        "team_games": 351,
+        "over25": 0.6441,
+        "xg_home": 2.505,
+        "xg_away": 0.813,
+        "team_games": 352,
         "verdict_given": true,
         "verdict_reason": "",
-        "total_verdict_given": true,
-        "total_verdict_reason": ""
+        "total_verdict_given": false,
+        "total_verdict_reason": "вероятность ТБ 0.64 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -5865,11 +5905,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.7443,
-          "p_draw": 0.1647,
-          "p_away": 0.091,
-          "hours_before": 3346.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.734,
+          "p_draw": 0.1736,
+          "p_away": 0.0924,
+          "hours_before": 3338.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5882,21 +5922,21 @@
       "away_id": "Krylya Sovetov",
       "home_name": "Baltika",
       "away_name": "Krylya Sovetov",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3514.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3506.54,
       "stage": "T-72h+",
-      "p_home": 0.536,
-      "p_draw": 0.2801,
+      "p_home": 0.5254,
+      "p_draw": 0.2908,
       "p_away": 0.1839,
       "extra": {
-        "over25": 0.4171,
-        "xg_home": 1.543,
-        "xg_away": 0.806,
+        "over25": 0.3937,
+        "xg_home": 1.482,
+        "xg_away": 0.78,
         "team_games": 76,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.54 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.53 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.58 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.61 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -5906,11 +5946,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.536,
-          "p_draw": 0.2801,
+          "p_home": 0.5254,
+          "p_draw": 0.2908,
           "p_away": 0.1839,
-          "hours_before": 3514.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "hours_before": 3506.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5923,16 +5963,16 @@
       "away_id": "Fakel Voronezh",
       "home_name": "Orenburg",
       "away_name": "Fakel Voronezh",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3514.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3506.54,
       "stage": "T-72h+",
-      "p_home": 0.4518,
-      "p_draw": 0.3364,
-      "p_away": 0.2118,
+      "p_home": 0.4516,
+      "p_draw": 0.3385,
+      "p_away": 0.2099,
       "extra": {
-        "over25": 0.2841,
-        "xg_home": 1.152,
-        "xg_away": 0.703,
+        "over25": 0.2857,
+        "xg_home": 1.157,
+        "xg_away": 0.704,
         "team_games": 107,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.45 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -5947,11 +5987,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4518,
-          "p_draw": 0.3364,
-          "p_away": 0.2118,
-          "hours_before": 3514.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.4516,
+          "p_draw": 0.3385,
+          "p_away": 0.2099,
+          "hours_before": 3506.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -5964,21 +6004,21 @@
       "away_id": "Dynamo Makhachkala",
       "home_name": "Krasnodar",
       "away_name": "Dynamo Makhachkala",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3514.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3506.54,
       "stage": "T-72h+",
-      "p_home": 0.6944,
-      "p_draw": 0.2014,
-      "p_away": 0.1041,
+      "p_home": 0.6996,
+      "p_draw": 0.1979,
+      "p_away": 0.1025,
       "extra": {
-        "over25": 0.5534,
-        "xg_home": 2.165,
-        "xg_away": 0.732,
-        "team_games": 75,
+        "over25": 0.5736,
+        "xg_home": 2.229,
+        "xg_away": 0.756,
+        "team_games": 76,
         "verdict_given": true,
         "verdict_reason": "",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.55 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.57 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -5988,11 +6028,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.6944,
-          "p_draw": 0.2014,
-          "p_away": 0.1041,
-          "hours_before": 3514.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.6996,
+          "p_draw": 0.1979,
+          "p_away": 0.1025,
+          "hours_before": 3506.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6005,16 +6045,16 @@
       "away_id": "Zenit",
       "home_name": "Akhmat Grozny",
       "away_name": "Zenit",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3514.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3506.54,
       "stage": "T-72h+",
-      "p_home": 0.1885,
-      "p_draw": 0.2577,
-      "p_away": 0.5538,
+      "p_home": 0.1876,
+      "p_draw": 0.2605,
+      "p_away": 0.5519,
       "extra": {
-        "over25": 0.4995,
-        "xg_home": 0.93,
-        "xg_away": 1.741,
+        "over25": 0.4992,
+        "xg_home": 0.931,
+        "xg_away": 1.74,
         "team_games": 436,
         "verdict_given": true,
         "verdict_reason": "",
@@ -6029,11 +6069,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.1885,
-          "p_draw": 0.2577,
-          "p_away": 0.5538,
-          "hours_before": 3514.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.1876,
+          "p_draw": 0.2605,
+          "p_away": 0.5519,
+          "hours_before": 3506.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6046,21 +6086,21 @@
       "away_id": "Dynamo Moscow",
       "home_name": "CSKA Moscow",
       "away_name": "Dynamo Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3514.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3506.54,
       "stage": "T-72h+",
-      "p_home": 0.351,
-      "p_draw": 0.273,
-      "p_away": 0.376,
+      "p_home": 0.3479,
+      "p_draw": 0.2818,
+      "p_away": 0.3703,
       "extra": {
-        "over25": 0.5442,
-        "xg_home": 1.401,
-        "xg_away": 1.457,
-        "team_games": 405,
+        "over25": 0.5196,
+        "xg_home": 1.353,
+        "xg_away": 1.402,
+        "team_games": 406,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.38 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.37 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.54 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.52 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -6070,11 +6110,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.351,
-          "p_draw": 0.273,
-          "p_away": 0.376,
-          "hours_before": 3514.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3479,
+          "p_draw": 0.2818,
+          "p_away": 0.3703,
+          "hours_before": 3506.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6087,16 +6127,16 @@
       "away_id": "Spartak Moscow",
       "home_name": "Rodina Moscow",
       "away_name": "Spartak Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3514.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3506.54,
       "stage": "T-72h+",
-      "p_home": 0.1633,
-      "p_draw": 0.2308,
-      "p_away": 0.6059,
+      "p_home": 0.1626,
+      "p_draw": 0.2334,
+      "p_away": 0.604,
       "extra": {
-        "over25": 0.5642,
+        "over25": 0.5637,
         "xg_home": 0.952,
-        "xg_away": 1.993,
+        "xg_away": 1.99,
         "team_games": 18,
         "verdict_given": true,
         "verdict_reason": "",
@@ -6111,11 +6151,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.1633,
-          "p_draw": 0.2308,
-          "p_away": 0.6059,
-          "hours_before": 3514.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.1626,
+          "p_draw": 0.2334,
+          "p_away": 0.604,
+          "hours_before": 3506.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6128,16 +6168,16 @@
       "away_id": "Lokomotiv Moscow",
       "home_name": "Rubin Kazan",
       "away_name": "Lokomotiv Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3514.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3506.54,
       "stage": "T-72h+",
-      "p_home": 0.4121,
-      "p_draw": 0.3046,
-      "p_away": 0.2833,
+      "p_home": 0.4105,
+      "p_draw": 0.3066,
+      "p_away": 0.2829,
       "extra": {
-        "over25": 0.4107,
-        "xg_home": 1.294,
-        "xg_away": 1.031,
+        "over25": 0.4144,
+        "xg_home": 1.3,
+        "xg_away": 1.039,
         "team_games": 406,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.41 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -6152,11 +6192,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4121,
-          "p_draw": 0.3046,
-          "p_away": 0.2833,
-          "hours_before": 3514.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.4105,
+          "p_draw": 0.3066,
+          "p_away": 0.2829,
+          "hours_before": 3506.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6169,21 +6209,21 @@
       "away_id": "FK Rostov",
       "home_name": "Akron Togliatti",
       "away_name": "FK Rostov",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3514.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3506.54,
       "stage": "T-72h+",
-      "p_home": 0.2698,
-      "p_draw": 0.2895,
-      "p_away": 0.4407,
+      "p_home": 0.2708,
+      "p_draw": 0.2876,
+      "p_away": 0.4416,
       "extra": {
-        "over25": 0.4564,
-        "xg_home": 1.07,
-        "xg_away": 1.431,
+        "over25": 0.4749,
+        "xg_home": 1.104,
+        "xg_away": 1.469,
         "team_games": 78,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.44 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.54 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.53 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -6193,11 +6233,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2698,
-          "p_draw": 0.2895,
-          "p_away": 0.4407,
-          "hours_before": 3514.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.2708,
+          "p_draw": 0.2876,
+          "p_away": 0.4416,
+          "hours_before": 3506.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6210,21 +6250,21 @@
       "away_id": "Akron Togliatti",
       "home_name": "Dynamo Moscow",
       "away_name": "Akron Togliatti",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3682.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3674.54,
       "stage": "T-72h+",
-      "p_home": 0.7167,
-      "p_draw": 0.1768,
-      "p_away": 0.1064,
+      "p_home": 0.7075,
+      "p_draw": 0.1854,
+      "p_away": 0.1071,
       "extra": {
-        "over25": 0.6618,
-        "xg_home": 2.509,
-        "xg_away": 0.899,
+        "over25": 0.6371,
+        "xg_home": 2.417,
+        "xg_away": 0.866,
         "team_games": 78,
         "verdict_given": true,
         "verdict_reason": "",
-        "total_verdict_given": true,
-        "total_verdict_reason": ""
+        "total_verdict_given": false,
+        "total_verdict_reason": "вероятность ТБ 0.64 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -6234,11 +6274,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.7167,
-          "p_draw": 0.1768,
-          "p_away": 0.1064,
-          "hours_before": 3682.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.7075,
+          "p_draw": 0.1854,
+          "p_away": 0.1071,
+          "hours_before": 3674.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6251,16 +6291,16 @@
       "away_id": "Baltika",
       "home_name": "Spartak Moscow",
       "away_name": "Baltika",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3682.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3674.54,
       "stage": "T-72h+",
-      "p_home": 0.4718,
-      "p_draw": 0.3064,
-      "p_away": 0.2218,
+      "p_home": 0.4715,
+      "p_draw": 0.309,
+      "p_away": 0.2195,
       "extra": {
-        "over25": 0.3708,
-        "xg_home": 1.338,
-        "xg_away": 0.838,
+        "over25": 0.3711,
+        "xg_home": 1.341,
+        "xg_away": 0.836,
         "team_games": 76,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.47 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -6275,11 +6315,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4718,
-          "p_draw": 0.3064,
-          "p_away": 0.2218,
-          "hours_before": 3682.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.4715,
+          "p_draw": 0.309,
+          "p_away": 0.2195,
+          "hours_before": 3674.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6292,21 +6332,21 @@
       "away_id": "CSKA Moscow",
       "home_name": "Krylya Sovetov",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3682.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3674.54,
       "stage": "T-72h+",
-      "p_home": 0.3158,
-      "p_draw": 0.2682,
-      "p_away": 0.416,
+      "p_home": 0.3156,
+      "p_draw": 0.2771,
+      "p_away": 0.4073,
       "extra": {
-        "over25": 0.5567,
-        "xg_home": 1.343,
-        "xg_away": 1.568,
-        "team_games": 351,
+        "over25": 0.5325,
+        "xg_home": 1.303,
+        "xg_away": 1.505,
+        "team_games": 352,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.42 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.41 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.56 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.53 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -6316,11 +6356,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3158,
-          "p_draw": 0.2682,
-          "p_away": 0.416,
-          "hours_before": 3682.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3156,
+          "p_draw": 0.2771,
+          "p_away": 0.4073,
+          "hours_before": 3674.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6333,17 +6373,17 @@
       "away_id": "Akhmat Grozny",
       "home_name": "Dynamo Makhachkala",
       "away_name": "Akhmat Grozny",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3682.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3674.54,
       "stage": "T-72h+",
-      "p_home": 0.3289,
-      "p_draw": 0.317,
-      "p_away": 0.3541,
+      "p_home": 0.3273,
+      "p_draw": 0.3193,
+      "p_away": 0.3534,
       "extra": {
-        "over25": 0.3797,
-        "xg_home": 1.079,
-        "xg_away": 1.13,
-        "team_games": 75,
+        "over25": 0.3824,
+        "xg_home": 1.084,
+        "xg_away": 1.136,
+        "team_games": 76,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.35 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
@@ -6357,11 +6397,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3289,
-          "p_draw": 0.317,
-          "p_away": 0.3541,
-          "hours_before": 3682.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3273,
+          "p_draw": 0.3193,
+          "p_away": 0.3534,
+          "hours_before": 3674.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6374,19 +6414,19 @@
       "away_id": "Orenburg",
       "home_name": "FK Rostov",
       "away_name": "Orenburg",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3682.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3674.54,
       "stage": "T-72h+",
-      "p_home": 0.4837,
-      "p_draw": 0.3177,
-      "p_away": 0.1986,
+      "p_home": 0.4882,
+      "p_draw": 0.3144,
+      "p_away": 0.1974,
       "extra": {
-        "over25": 0.3215,
-        "xg_home": 1.273,
-        "xg_away": 0.721,
+        "over25": 0.3383,
+        "xg_home": 1.313,
+        "xg_away": 0.742,
         "team_games": 230,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.48 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.49 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": true,
         "total_verdict_reason": ""
       },
@@ -6398,11 +6438,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4837,
-          "p_draw": 0.3177,
-          "p_away": 0.1986,
-          "hours_before": 3682.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.4882,
+          "p_draw": 0.3144,
+          "p_away": 0.1974,
+          "hours_before": 3674.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6415,16 +6455,16 @@
       "away_id": "Rodina Moscow",
       "home_name": "Lokomotiv Moscow",
       "away_name": "Rodina Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3682.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3674.54,
       "stage": "T-72h+",
-      "p_home": 0.5954,
-      "p_draw": 0.2315,
-      "p_away": 0.1731,
+      "p_home": 0.5987,
+      "p_draw": 0.2318,
+      "p_away": 0.1696,
       "extra": {
-        "over25": 0.5771,
-        "xg_home": 2.0,
-        "xg_away": 1.002,
+        "over25": 0.5813,
+        "xg_home": 2.019,
+        "xg_away": 1.001,
         "team_games": 18,
         "verdict_given": true,
         "verdict_reason": "",
@@ -6439,11 +6479,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5954,
-          "p_draw": 0.2315,
-          "p_away": 0.1731,
-          "hours_before": 3682.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5987,
+          "p_draw": 0.2318,
+          "p_away": 0.1696,
+          "hours_before": 3674.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6456,21 +6496,21 @@
       "away_id": "Krasnodar",
       "home_name": "Zenit",
       "away_name": "Krasnodar",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3682.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3674.54,
       "stage": "T-72h+",
-      "p_home": 0.5045,
-      "p_draw": 0.2542,
-      "p_away": 0.2413,
+      "p_home": 0.5118,
+      "p_draw": 0.2513,
+      "p_away": 0.237,
       "extra": {
-        "over25": 0.569,
-        "xg_home": 1.785,
-        "xg_away": 1.181,
+        "over25": 0.5874,
+        "xg_home": 1.843,
+        "xg_away": 1.204,
         "team_games": 436,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.50 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.51 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.57 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.59 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -6480,11 +6520,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5045,
-          "p_draw": 0.2542,
-          "p_away": 0.2413,
-          "hours_before": 3682.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5118,
+          "p_draw": 0.2513,
+          "p_away": 0.237,
+          "hours_before": 3674.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6497,16 +6537,16 @@
       "away_id": "Rubin Kazan",
       "home_name": "Fakel Voronezh",
       "away_name": "Rubin Kazan",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3682.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3674.54,
       "stage": "T-72h+",
-      "p_home": 0.2256,
-      "p_draw": 0.3406,
-      "p_away": 0.4339,
+      "p_home": 0.2242,
+      "p_draw": 0.3431,
+      "p_away": 0.4326,
       "extra": {
-        "over25": 0.2817,
-        "xg_home": 0.729,
-        "xg_away": 1.117,
+        "over25": 0.2827,
+        "xg_home": 0.731,
+        "xg_away": 1.119,
         "team_games": 107,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.43 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -6521,11 +6561,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2256,
-          "p_draw": 0.3406,
-          "p_away": 0.4339,
-          "hours_before": 3682.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.2242,
+          "p_draw": 0.3431,
+          "p_away": 0.4326,
+          "hours_before": 3674.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6538,21 +6578,21 @@
       "away_id": "FK Rostov",
       "home_name": "Dynamo Moscow",
       "away_name": "FK Rostov",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3850.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3842.54,
       "stage": "T-72h+",
-      "p_home": 0.5083,
-      "p_draw": 0.2819,
-      "p_away": 0.2098,
+      "p_home": 0.506,
+      "p_draw": 0.2862,
+      "p_away": 0.2078,
       "extra": {
-        "over25": 0.4384,
-        "xg_home": 1.53,
-        "xg_away": 0.901,
-        "team_games": 405,
+        "over25": 0.433,
+        "xg_home": 1.519,
+        "xg_away": 0.892,
+        "team_games": 406,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.51 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.56 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.57 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -6562,11 +6602,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5083,
-          "p_draw": 0.2819,
-          "p_away": 0.2098,
-          "hours_before": 3850.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.506,
+          "p_draw": 0.2862,
+          "p_away": 0.2078,
+          "hours_before": 3842.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6579,16 +6619,16 @@
       "away_id": "Lokomotiv Moscow",
       "home_name": "Spartak Moscow",
       "away_name": "Lokomotiv Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3850.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3842.54,
       "stage": "T-72h+",
-      "p_home": 0.5795,
-      "p_draw": 0.2413,
-      "p_away": 0.1792,
+      "p_home": 0.5779,
+      "p_draw": 0.2431,
+      "p_away": 0.179,
       "extra": {
-        "over25": 0.5485,
-        "xg_home": 1.9,
-        "xg_away": 0.976,
+        "over25": 0.5521,
+        "xg_home": 1.907,
+        "xg_away": 0.985,
         "team_games": 435,
         "verdict_given": true,
         "verdict_reason": "",
@@ -6603,11 +6643,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5795,
-          "p_draw": 0.2413,
-          "p_away": 0.1792,
-          "hours_before": 3850.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5779,
+          "p_draw": 0.2431,
+          "p_away": 0.179,
+          "hours_before": 3842.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6620,21 +6660,21 @@
       "away_id": "Rubin Kazan",
       "home_name": "Krylya Sovetov",
       "away_name": "Rubin Kazan",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3850.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3842.54,
       "stage": "T-72h+",
-      "p_home": 0.3307,
-      "p_draw": 0.3045,
-      "p_away": 0.3648,
+      "p_home": 0.3286,
+      "p_draw": 0.314,
+      "p_away": 0.3574,
       "extra": {
-        "over25": 0.4223,
-        "xg_home": 1.15,
-        "xg_away": 1.22,
-        "team_games": 351,
+        "over25": 0.4002,
+        "xg_home": 1.114,
+        "xg_away": 1.172,
+        "team_games": 352,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.36 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.58 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.60 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -6644,11 +6684,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3307,
-          "p_draw": 0.3045,
-          "p_away": 0.3648,
-          "hours_before": 3850.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3286,
+          "p_draw": 0.314,
+          "p_away": 0.3574,
+          "hours_before": 3842.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6661,17 +6701,17 @@
       "away_id": "Zenit",
       "home_name": "Dynamo Makhachkala",
       "away_name": "Zenit",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3850.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3842.54,
       "stage": "T-72h+",
-      "p_home": 0.1375,
-      "p_draw": 0.2249,
-      "p_away": 0.6376,
+      "p_home": 0.1358,
+      "p_draw": 0.226,
+      "p_away": 0.6382,
       "extra": {
-        "over25": 0.5396,
-        "xg_home": 0.833,
-        "xg_away": 2.005,
-        "team_games": 75,
+        "over25": 0.5431,
+        "xg_home": 0.836,
+        "xg_away": 2.017,
+        "team_games": 76,
         "verdict_given": true,
         "verdict_reason": "",
         "total_verdict_given": false,
@@ -6685,11 +6725,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.1375,
-          "p_draw": 0.2249,
-          "p_away": 0.6376,
-          "hours_before": 3850.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.1358,
+          "p_draw": 0.226,
+          "p_away": 0.6382,
+          "hours_before": 3842.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6702,15 +6742,15 @@
       "away_id": "Fakel Voronezh",
       "home_name": "Baltika",
       "away_name": "Fakel Voronezh",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3850.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3842.54,
       "stage": "T-72h+",
-      "p_home": 0.5839,
-      "p_draw": 0.293,
-      "p_away": 0.1231,
+      "p_home": 0.5831,
+      "p_draw": 0.2951,
+      "p_away": 0.1218,
       "extra": {
-        "over25": 0.3029,
-        "xg_home": 1.413,
+        "over25": 0.3034,
+        "xg_home": 1.415,
         "xg_away": 0.511,
         "team_games": 76,
         "verdict_given": true,
@@ -6726,11 +6766,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5839,
-          "p_draw": 0.293,
-          "p_away": 0.1231,
-          "hours_before": 3850.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5831,
+          "p_draw": 0.2951,
+          "p_away": 0.1218,
+          "hours_before": 3842.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6743,21 +6783,21 @@
       "away_id": "Orenburg",
       "home_name": "Krasnodar",
       "away_name": "Orenburg",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3850.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3842.54,
       "stage": "T-72h+",
-      "p_home": 0.6512,
-      "p_draw": 0.2295,
-      "p_away": 0.1194,
+      "p_home": 0.6542,
+      "p_draw": 0.2272,
+      "p_away": 0.1186,
       "extra": {
-        "over25": 0.4848,
-        "xg_home": 1.911,
-        "xg_away": 0.702,
+        "over25": 0.5018,
+        "xg_home": 1.958,
+        "xg_away": 0.724,
         "team_games": 230,
         "verdict_given": true,
         "verdict_reason": "",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.52 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.50 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -6767,11 +6807,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.6512,
-          "p_draw": 0.2295,
-          "p_away": 0.1194,
-          "hours_before": 3850.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.6542,
+          "p_draw": 0.2272,
+          "p_away": 0.1186,
+          "hours_before": 3842.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6784,15 +6824,15 @@
       "away_id": "Akron Togliatti",
       "home_name": "CSKA Moscow",
       "away_name": "Akron Togliatti",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3850.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3842.54,
       "stage": "T-72h+",
-      "p_home": 0.6381,
-      "p_draw": 0.2096,
-      "p_away": 0.1523,
+      "p_home": 0.6375,
+      "p_draw": 0.2114,
+      "p_away": 0.1511,
       "extra": {
-        "over25": 0.6292,
-        "xg_home": 2.226,
+        "over25": 0.6299,
+        "xg_home": 2.228,
         "xg_away": 1.019,
         "team_games": 78,
         "verdict_given": true,
@@ -6808,11 +6848,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.6381,
-          "p_draw": 0.2096,
-          "p_away": 0.1523,
-          "hours_before": 3850.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.6375,
+          "p_draw": 0.2114,
+          "p_away": 0.1511,
+          "hours_before": 3842.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6825,16 +6865,16 @@
       "away_id": "Akhmat Grozny",
       "home_name": "Rodina Moscow",
       "away_name": "Akhmat Grozny",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 3850.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 3842.54,
       "stage": "T-72h+",
-      "p_home": 0.3158,
-      "p_draw": 0.2944,
-      "p_away": 0.3898,
+      "p_home": 0.3148,
+      "p_draw": 0.2976,
+      "p_away": 0.3877,
       "extra": {
-        "over25": 0.4561,
+        "over25": 0.4553,
         "xg_home": 1.172,
-        "xg_away": 1.328,
+        "xg_away": 1.325,
         "team_games": 18,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.39 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -6849,11 +6889,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3158,
-          "p_draw": 0.2944,
-          "p_away": 0.3898,
-          "hours_before": 3850.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3148,
+          "p_draw": 0.2976,
+          "p_away": 0.3877,
+          "hours_before": 3842.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6866,21 +6906,21 @@
       "away_id": "Dynamo Makhachkala",
       "home_name": "FK Rostov",
       "away_name": "Dynamo Makhachkala",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4018.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4010.54,
       "stage": "T-72h+",
-      "p_home": 0.5231,
-      "p_draw": 0.2934,
-      "p_away": 0.1835,
+      "p_home": 0.5299,
+      "p_draw": 0.289,
+      "p_away": 0.1811,
       "extra": {
-        "over25": 0.3756,
-        "xg_home": 1.441,
-        "xg_away": 0.752,
-        "team_games": 75,
+        "over25": 0.3962,
+        "xg_home": 1.495,
+        "xg_away": 0.776,
+        "team_games": 76,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.52 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.53 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.62 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.60 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -6890,11 +6930,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5231,
-          "p_draw": 0.2934,
-          "p_away": 0.1835,
-          "hours_before": 4018.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5299,
+          "p_draw": 0.289,
+          "p_away": 0.1811,
+          "hours_before": 4010.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6907,21 +6947,21 @@
       "away_id": "Dynamo Moscow",
       "home_name": "Orenburg",
       "away_name": "Dynamo Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4018.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4010.54,
       "stage": "T-72h+",
-      "p_home": 0.2211,
-      "p_draw": 0.288,
-      "p_away": 0.4909,
+      "p_home": 0.2198,
+      "p_draw": 0.2979,
+      "p_away": 0.4823,
       "extra": {
-        "over25": 0.4282,
-        "xg_home": 0.914,
-        "xg_away": 1.478,
+        "over25": 0.4056,
+        "xg_home": 0.884,
+        "xg_away": 1.423,
         "team_games": 230,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.49 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.48 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.57 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.59 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -6931,11 +6971,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2211,
-          "p_draw": 0.288,
-          "p_away": 0.4909,
-          "hours_before": 4018.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.2198,
+          "p_draw": 0.2979,
+          "p_away": 0.4823,
+          "hours_before": 4010.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6948,16 +6988,16 @@
       "away_id": "Baltika",
       "home_name": "Lokomotiv Moscow",
       "away_name": "Baltika",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4018.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4010.54,
       "stage": "T-72h+",
-      "p_home": 0.3423,
-      "p_draw": 0.3198,
-      "p_away": 0.3379,
+      "p_home": 0.3444,
+      "p_draw": 0.322,
+      "p_away": 0.3336,
       "extra": {
-        "over25": 0.371,
-        "xg_home": 1.093,
-        "xg_away": 1.084,
+        "over25": 0.3739,
+        "xg_home": 1.104,
+        "xg_away": 1.083,
         "team_games": 76,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.34 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -6972,11 +7012,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3423,
-          "p_draw": 0.3198,
-          "p_away": 0.3379,
-          "hours_before": 4018.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3444,
+          "p_draw": 0.322,
+          "p_away": 0.3336,
+          "hours_before": 4010.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -6989,21 +7029,21 @@
       "away_id": "Krasnodar",
       "home_name": "Akhmat Grozny",
       "away_name": "Krasnodar",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4018.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4010.54,
       "stage": "T-72h+",
-      "p_home": 0.2368,
-      "p_draw": 0.281,
-      "p_away": 0.4823,
+      "p_home": 0.2389,
+      "p_draw": 0.28,
+      "p_away": 0.4811,
       "extra": {
-        "over25": 0.4651,
-        "xg_home": 1.005,
-        "xg_away": 1.53,
+        "over25": 0.4812,
+        "xg_home": 1.038,
+        "xg_away": 1.561,
         "team_games": 436,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.48 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.53 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.52 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -7013,11 +7053,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2368,
-          "p_draw": 0.281,
-          "p_away": 0.4823,
-          "hours_before": 4018.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.2389,
+          "p_draw": 0.28,
+          "p_away": 0.4811,
+          "hours_before": 4010.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7030,21 +7070,21 @@
       "away_id": "CSKA Moscow",
       "home_name": "Rubin Kazan",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4018.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4010.54,
       "stage": "T-72h+",
       "p_home": 0.3786,
-      "p_draw": 0.3061,
-      "p_away": 0.3154,
+      "p_draw": 0.3087,
+      "p_away": 0.3127,
       "extra": {
-        "over25": 0.4147,
-        "xg_home": 1.235,
-        "xg_away": 1.106,
+        "over25": 0.4157,
+        "xg_home": 1.24,
+        "xg_away": 1.105,
         "team_games": 406,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.38 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.59 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.58 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -7055,10 +7095,10 @@
         {
           "stage": "T-72h+",
           "p_home": 0.3786,
-          "p_draw": 0.3061,
-          "p_away": 0.3154,
-          "hours_before": 4018.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_draw": 0.3087,
+          "p_away": 0.3127,
+          "hours_before": 4010.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7071,16 +7111,16 @@
       "away_id": "Rodina Moscow",
       "home_name": "Akron Togliatti",
       "away_name": "Rodina Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4018.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4010.54,
       "stage": "T-72h+",
-      "p_home": 0.4468,
-      "p_draw": 0.2593,
-      "p_away": 0.2939,
+      "p_home": 0.4472,
+      "p_draw": 0.2618,
+      "p_away": 0.2911,
       "extra": {
-        "over25": 0.5836,
-        "xg_home": 1.691,
-        "xg_away": 1.34,
+        "over25": 0.5832,
+        "xg_home": 1.693,
+        "xg_away": 1.335,
         "team_games": 18,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.45 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -7095,11 +7135,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4468,
-          "p_draw": 0.2593,
-          "p_away": 0.2939,
-          "hours_before": 4018.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.4472,
+          "p_draw": 0.2618,
+          "p_away": 0.2911,
+          "hours_before": 4010.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7112,16 +7152,16 @@
       "away_id": "Spartak Moscow",
       "home_name": "Zenit",
       "away_name": "Spartak Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4018.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4010.54,
       "stage": "T-72h+",
-      "p_home": 0.5033,
-      "p_draw": 0.2589,
-      "p_away": 0.2378,
+      "p_home": 0.5034,
+      "p_draw": 0.261,
+      "p_away": 0.2356,
       "extra": {
-        "over25": 0.5479,
-        "xg_home": 1.737,
-        "xg_away": 1.136,
+        "over25": 0.5486,
+        "xg_home": 1.742,
+        "xg_away": 1.135,
         "team_games": 435,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.50 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -7136,11 +7176,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5033,
-          "p_draw": 0.2589,
-          "p_away": 0.2378,
-          "hours_before": 4018.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5034,
+          "p_draw": 0.261,
+          "p_away": 0.2356,
+          "hours_before": 4010.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7153,21 +7193,21 @@
       "away_id": "Krylya Sovetov",
       "home_name": "Fakel Voronezh",
       "away_name": "Krylya Sovetov",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4018.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4010.54,
       "stage": "T-72h+",
-      "p_home": 0.2988,
-      "p_draw": 0.3123,
-      "p_away": 0.389,
+      "p_home": 0.2936,
+      "p_draw": 0.3215,
+      "p_away": 0.3849,
       "extra": {
-        "over25": 0.3903,
-        "xg_home": 1.034,
-        "xg_away": 1.215,
+        "over25": 0.3696,
+        "xg_home": 0.995,
+        "xg_away": 1.176,
         "team_games": 107,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.39 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.38 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.61 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.63 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -7177,11 +7217,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2988,
-          "p_draw": 0.3123,
-          "p_away": 0.389,
-          "hours_before": 4018.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.2936,
+          "p_draw": 0.3215,
+          "p_away": 0.3849,
+          "hours_before": 4010.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7194,21 +7234,21 @@
       "away_id": "Zenit",
       "home_name": "Dynamo Moscow",
       "away_name": "Zenit",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4186.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4178.54,
       "stage": "T-72h+",
-      "p_home": 0.3298,
-      "p_draw": 0.2687,
-      "p_away": 0.4015,
+      "p_home": 0.3263,
+      "p_draw": 0.2776,
+      "p_away": 0.3961,
       "extra": {
-        "over25": 0.5584,
-        "xg_home": 1.379,
-        "xg_away": 1.54,
-        "team_games": 405,
+        "over25": 0.5331,
+        "xg_home": 1.328,
+        "xg_away": 1.483,
+        "team_games": 406,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.40 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.56 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.53 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -7218,11 +7258,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3298,
-          "p_draw": 0.2687,
-          "p_away": 0.4015,
-          "hours_before": 4186.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3263,
+          "p_draw": 0.2776,
+          "p_away": 0.3961,
+          "hours_before": 4178.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7235,21 +7275,21 @@
       "away_id": "Krylya Sovetov",
       "home_name": "Spartak Moscow",
       "away_name": "Krylya Sovetov",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4186.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4178.54,
       "stage": "T-72h+",
-      "p_home": 0.6645,
-      "p_draw": 0.2062,
-      "p_away": 0.1293,
+      "p_home": 0.6539,
+      "p_draw": 0.2158,
+      "p_away": 0.1303,
       "extra": {
-        "over25": 0.5959,
-        "xg_home": 2.201,
-        "xg_away": 0.885,
-        "team_games": 351,
+        "over25": 0.571,
+        "xg_home": 2.118,
+        "xg_away": 0.856,
+        "team_games": 352,
         "verdict_given": true,
         "verdict_reason": "",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.60 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.57 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -7259,11 +7299,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.6645,
-          "p_draw": 0.2062,
-          "p_away": 0.1293,
-          "hours_before": 4186.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.6539,
+          "p_draw": 0.2158,
+          "p_away": 0.1303,
+          "hours_before": 4178.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7276,15 +7316,15 @@
       "away_id": "Akhmat Grozny",
       "home_name": "Orenburg",
       "away_name": "Akhmat Grozny",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4186.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4178.54,
       "stage": "T-72h+",
-      "p_home": 0.3434,
-      "p_draw": 0.3324,
-      "p_away": 0.3242,
+      "p_home": 0.3427,
+      "p_draw": 0.3352,
+      "p_away": 0.3221,
       "extra": {
-        "over25": 0.3317,
-        "xg_home": 1.034,
+        "over25": 0.3325,
+        "xg_home": 1.037,
         "xg_away": 0.997,
         "team_games": 230,
         "verdict_given": false,
@@ -7300,11 +7340,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3434,
-          "p_draw": 0.3324,
-          "p_away": 0.3242,
-          "hours_before": 4186.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3427,
+          "p_draw": 0.3352,
+          "p_away": 0.3221,
+          "hours_before": 4178.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7317,21 +7357,21 @@
       "away_id": "FK Rostov",
       "home_name": "Lokomotiv Moscow",
       "away_name": "FK Rostov",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4186.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4178.54,
       "stage": "T-72h+",
-      "p_home": 0.3954,
-      "p_draw": 0.3054,
-      "p_away": 0.2992,
+      "p_home": 0.4011,
+      "p_draw": 0.302,
+      "p_away": 0.297,
       "extra": {
-        "over25": 0.4133,
-        "xg_home": 1.266,
-        "xg_away": 1.07,
-        "team_games": 435,
+        "over25": 0.435,
+        "xg_home": 1.317,
+        "xg_away": 1.101,
+        "team_games": 436,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.40 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.59 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.56 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -7341,11 +7381,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3954,
-          "p_draw": 0.3054,
-          "p_away": 0.2992,
-          "hours_before": 4186.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.4011,
+          "p_draw": 0.302,
+          "p_away": 0.297,
+          "hours_before": 4178.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7358,17 +7398,17 @@
       "away_id": "Dynamo Makhachkala",
       "home_name": "CSKA Moscow",
       "away_name": "Dynamo Makhachkala",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4186.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4178.54,
       "stage": "T-72h+",
-      "p_home": 0.5859,
-      "p_draw": 0.2473,
-      "p_away": 0.1668,
+      "p_home": 0.5878,
+      "p_draw": 0.248,
+      "p_away": 0.1642,
       "extra": {
-        "over25": 0.5075,
-        "xg_home": 1.824,
-        "xg_away": 0.88,
-        "team_games": 75,
+        "over25": 0.5119,
+        "xg_home": 1.84,
+        "xg_away": 0.882,
+        "team_games": 76,
         "verdict_given": true,
         "verdict_reason": "",
         "total_verdict_given": false,
@@ -7382,11 +7422,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5859,
-          "p_draw": 0.2473,
-          "p_away": 0.1668,
-          "hours_before": 4186.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5878,
+          "p_draw": 0.248,
+          "p_away": 0.1642,
+          "hours_before": 4178.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7399,16 +7439,16 @@
       "away_id": "Rodina Moscow",
       "home_name": "Rubin Kazan",
       "away_name": "Rodina Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4186.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4178.54,
       "stage": "T-72h+",
-      "p_home": 0.5644,
-      "p_draw": 0.2645,
-      "p_away": 0.1711,
+      "p_home": 0.5647,
+      "p_draw": 0.2666,
+      "p_away": 0.1687,
       "extra": {
-        "over25": 0.4526,
-        "xg_home": 1.668,
-        "xg_away": 0.818,
+        "over25": 0.4529,
+        "xg_home": 1.672,
+        "xg_away": 0.816,
         "team_games": 18,
         "verdict_given": true,
         "verdict_reason": "",
@@ -7423,11 +7463,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5644,
-          "p_draw": 0.2645,
-          "p_away": 0.1711,
-          "hours_before": 4186.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5647,
+          "p_draw": 0.2666,
+          "p_away": 0.1687,
+          "hours_before": 4178.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7440,16 +7480,16 @@
       "away_id": "Baltika",
       "home_name": "Akron Togliatti",
       "away_name": "Baltika",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4186.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4178.54,
       "stage": "T-72h+",
-      "p_home": 0.2278,
-      "p_draw": 0.2911,
-      "p_away": 0.4811,
+      "p_home": 0.2277,
+      "p_draw": 0.2946,
+      "p_away": 0.4777,
       "extra": {
-        "over25": 0.4234,
-        "xg_home": 0.924,
-        "xg_away": 1.45,
+        "over25": 0.4227,
+        "xg_home": 0.926,
+        "xg_away": 1.445,
         "team_games": 76,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.48 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -7464,11 +7504,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2278,
-          "p_draw": 0.2911,
-          "p_away": 0.4811,
-          "hours_before": 4186.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.2277,
+          "p_draw": 0.2946,
+          "p_away": 0.4777,
+          "hours_before": 4178.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7481,21 +7521,21 @@
       "away_id": "Krasnodar",
       "home_name": "Fakel Voronezh",
       "away_name": "Krasnodar",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4186.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4178.54,
       "stage": "T-72h+",
-      "p_home": 0.1412,
-      "p_draw": 0.2566,
-      "p_away": 0.6023,
+      "p_home": 0.1415,
+      "p_draw": 0.2551,
+      "p_away": 0.6035,
       "extra": {
-        "over25": 0.4336,
-        "xg_home": 0.709,
-        "xg_away": 1.704,
+        "over25": 0.4494,
+        "xg_home": 0.733,
+        "xg_away": 1.741,
         "team_games": 107,
         "verdict_given": true,
         "verdict_reason": "",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.57 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.55 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -7505,11 +7545,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.1412,
-          "p_draw": 0.2566,
-          "p_away": 0.6023,
-          "hours_before": 4186.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.1415,
+          "p_draw": 0.2551,
+          "p_away": 0.6035,
+          "hours_before": 4178.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7522,21 +7562,21 @@
       "away_id": "Akron Togliatti",
       "home_name": "Krylya Sovetov",
       "away_name": "Akron Togliatti",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4330.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4322.54,
       "stage": "T-72h+",
-      "p_home": 0.5148,
-      "p_draw": 0.2453,
-      "p_away": 0.2399,
+      "p_home": 0.5109,
+      "p_draw": 0.2532,
+      "p_away": 0.236,
       "extra": {
-        "over25": 0.603,
-        "xg_home": 1.883,
-        "xg_away": 1.237,
+        "over25": 0.5792,
+        "xg_home": 1.823,
+        "xg_away": 1.187,
         "team_games": 78,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.51 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.60 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.58 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -7546,11 +7586,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5148,
-          "p_draw": 0.2453,
-          "p_away": 0.2399,
-          "hours_before": 4330.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5109,
+          "p_draw": 0.2532,
+          "p_away": 0.236,
+          "hours_before": 4322.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7563,21 +7603,21 @@
       "away_id": "Dynamo Moscow",
       "home_name": "Dynamo Makhachkala",
       "away_name": "Dynamo Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4330.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4322.54,
       "stage": "T-72h+",
-      "p_home": 0.2031,
-      "p_draw": 0.2655,
-      "p_away": 0.5313,
+      "p_home": 0.2015,
+      "p_draw": 0.2742,
+      "p_away": 0.5243,
       "extra": {
-        "over25": 0.4887,
-        "xg_home": 0.955,
-        "xg_away": 1.674,
-        "team_games": 75,
+        "over25": 0.4673,
+        "xg_home": 0.923,
+        "xg_away": 1.62,
+        "team_games": 76,
         "verdict_given": false,
-        "verdict_reason": "вероятность исхода 0.53 ниже порога 0.55: исходы почти равны, модель не различает их",
+        "verdict_reason": "вероятность исхода 0.52 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.51 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.53 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -7587,11 +7627,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2031,
-          "p_draw": 0.2655,
-          "p_away": 0.5313,
-          "hours_before": 4330.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.2015,
+          "p_draw": 0.2742,
+          "p_away": 0.5243,
+          "hours_before": 4322.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7604,21 +7644,21 @@
       "away_id": "Spartak Moscow",
       "home_name": "FK Rostov",
       "away_name": "Spartak Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4330.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4322.54,
       "stage": "T-72h+",
-      "p_home": 0.285,
-      "p_draw": 0.3086,
-      "p_away": 0.4063,
+      "p_home": 0.2857,
+      "p_draw": 0.3065,
+      "p_away": 0.4079,
       "extra": {
-        "over25": 0.398,
-        "xg_home": 1.016,
-        "xg_away": 1.261,
+        "over25": 0.416,
+        "xg_home": 1.048,
+        "xg_away": 1.298,
         "team_games": 435,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.41 ниже порога 0.55: исходы почти равны, модель не различает их",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТМ 0.60 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТМ 0.58 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -7628,11 +7668,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.285,
-          "p_draw": 0.3086,
-          "p_away": 0.4063,
-          "hours_before": 4330.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.2857,
+          "p_draw": 0.3065,
+          "p_away": 0.4079,
+          "hours_before": 4322.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7645,16 +7685,16 @@
       "away_id": "Orenburg",
       "home_name": "Baltika",
       "away_name": "Orenburg",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4330.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4322.54,
       "stage": "T-72h+",
-      "p_home": 0.5162,
-      "p_draw": 0.3159,
-      "p_away": 0.1679,
+      "p_home": 0.5151,
+      "p_draw": 0.3184,
+      "p_away": 0.1665,
       "extra": {
-        "over25": 0.2995,
-        "xg_home": 1.29,
-        "xg_away": 0.622,
+        "over25": 0.3,
+        "xg_home": 1.291,
+        "xg_away": 0.623,
         "team_games": 76,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.52 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -7669,11 +7709,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5162,
-          "p_draw": 0.3159,
-          "p_away": 0.1679,
-          "hours_before": 4330.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5151,
+          "p_draw": 0.3184,
+          "p_away": 0.1665,
+          "hours_before": 4322.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7686,21 +7726,21 @@
       "away_id": "Lokomotiv Moscow",
       "home_name": "Krasnodar",
       "away_name": "Lokomotiv Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4330.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4322.54,
       "stage": "T-72h+",
-      "p_home": 0.5896,
-      "p_draw": 0.2342,
-      "p_away": 0.1763,
+      "p_home": 0.5898,
+      "p_draw": 0.2324,
+      "p_away": 0.1778,
       "extra": {
-        "over25": 0.5716,
-        "xg_home": 1.974,
-        "xg_away": 1.003,
-        "team_games": 435,
+        "over25": 0.5913,
+        "xg_home": 2.023,
+        "xg_away": 1.042,
+        "team_games": 436,
         "verdict_given": true,
         "verdict_reason": "",
         "total_verdict_given": false,
-        "total_verdict_reason": "вероятность ТБ 0.57 ниже порога 0.65: тотал около линии, модель его не различает"
+        "total_verdict_reason": "вероятность ТБ 0.59 ниже порога 0.65: тотал около линии, модель его не различает"
       },
       "source": "live",
       "odds_home": null,
@@ -7710,11 +7750,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5896,
-          "p_draw": 0.2342,
-          "p_away": 0.1763,
-          "hours_before": 4330.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.5898,
+          "p_draw": 0.2324,
+          "p_away": 0.1778,
+          "hours_before": 4322.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7727,16 +7767,16 @@
       "away_id": "Fakel Voronezh",
       "home_name": "Rodina Moscow",
       "away_name": "Fakel Voronezh",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4330.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4322.54,
       "stage": "T-72h+",
-      "p_home": 0.4381,
-      "p_draw": 0.3074,
-      "p_away": 0.2545,
+      "p_home": 0.4372,
+      "p_draw": 0.3102,
+      "p_away": 0.2526,
       "extra": {
-        "over25": 0.3885,
-        "xg_home": 1.306,
-        "xg_away": 0.936,
+        "over25": 0.3887,
+        "xg_home": 1.307,
+        "xg_away": 0.935,
         "team_games": 18,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.44 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -7751,11 +7791,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4381,
-          "p_draw": 0.3074,
-          "p_away": 0.2545,
-          "hours_before": 4330.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.4372,
+          "p_draw": 0.3102,
+          "p_away": 0.2526,
+          "hours_before": 4322.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7768,15 +7808,15 @@
       "away_id": "Rubin Kazan",
       "home_name": "Zenit",
       "away_name": "Rubin Kazan",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4330.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4322.54,
       "stage": "T-72h+",
-      "p_home": 0.6157,
-      "p_draw": 0.2423,
-      "p_away": 0.142,
+      "p_home": 0.6151,
+      "p_draw": 0.2444,
+      "p_away": 0.1405,
       "extra": {
-        "over25": 0.484,
-        "xg_home": 1.836,
+        "over25": 0.4847,
+        "xg_home": 1.838,
         "xg_away": 0.774,
         "team_games": 406,
         "verdict_given": true,
@@ -7792,11 +7832,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.6157,
-          "p_draw": 0.2423,
-          "p_away": 0.142,
-          "hours_before": 4330.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.6151,
+          "p_draw": 0.2444,
+          "p_away": 0.1405,
+          "hours_before": 4322.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     },
@@ -7809,16 +7849,16 @@
       "away_id": "CSKA Moscow",
       "home_name": "Akhmat Grozny",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-11-29T13:17:20+00:00",
-      "hours_before": 4330.71,
+      "generated_at": "2026-11-29T21:27:33+00:00",
+      "hours_before": 4322.54,
       "stage": "T-72h+",
-      "p_home": 0.333,
-      "p_draw": 0.2954,
-      "p_away": 0.3716,
+      "p_home": 0.3323,
+      "p_draw": 0.2982,
+      "p_away": 0.3694,
       "extra": {
-        "over25": 0.4554,
-        "xg_home": 1.208,
-        "xg_away": 1.289,
+        "over25": 0.4559,
+        "xg_home": 1.21,
+        "xg_away": 1.288,
         "team_games": 436,
         "verdict_given": false,
         "verdict_reason": "вероятность исхода 0.37 ниже порога 0.55: исходы почти равны, модель не различает их",
@@ -7833,22 +7873,22 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.333,
-          "p_draw": 0.2954,
-          "p_away": 0.3716,
-          "hours_before": 4330.71,
-          "generated_at": "2026-11-29T13:17:20+00:00"
+          "p_home": 0.3323,
+          "p_draw": 0.2982,
+          "p_away": 0.3694,
+          "hours_before": 4322.54,
+          "generated_at": "2026-11-29T21:27:33+00:00"
         }
       ]
     }
   ],
   "summary": {
-    "total": 42,
+    "total": 44,
     "overall": {
-      "n": 42,
+      "n": 44,
       "accuracy": 0.5,
-      "logloss": 1.06709,
-      "avg_p_actual": 0.3789,
+      "logloss": 1.06334,
+      "avg_p_actual": 0.3799,
       "roi": null,
       "total_staked": null,
       "total_profit": null
@@ -7856,14 +7896,14 @@
     "outcome_market": {
       "n": 13,
       "hits": 7,
-      "withheld": 29,
+      "withheld": 31,
       "accuracy": 0.5385,
       "no_flag": 0
     },
     "total_market": {
       "n": 7,
       "hits": 6,
-      "withheld": 35,
+      "withheld": 37,
       "no_flag": 0,
       "line": 2.5,
       "accuracy": 0.8571
@@ -7879,10 +7919,10 @@
         "total_profit": null
       },
       "T-6h": {
-        "n": 22,
-        "accuracy": 0.5909,
-        "logloss": 1.06651,
-        "avg_p_actual": 0.3839,
+        "n": 24,
+        "accuracy": 0.5833,
+        "logloss": 1.05968,
+        "avg_p_actual": 0.3853,
         "roi": null,
         "total_staked": null,
         "total_profit": null
@@ -7897,8 +7937,8 @@
         "total_profit": null
       }
     },
-    "multi_stage": 42,
+    "multi_stage": 44,
     "flipped": 2,
-    "avg_shift": 0.0264
+    "avg_shift": 0.0254
   }
 }
