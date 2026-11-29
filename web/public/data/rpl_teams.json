@@ -1,59 +1,59 @@
 {
- "n_matches": 3523,
+ "n_matches": 3525,
  "teams": [
   {
    "team": "Zenit",
-   "attack": 0.53,
-   "defence": 0.241,
-   "overall": 0.771
+   "attack": 0.532,
+   "defence": 0.236,
+   "overall": 0.768
   },
   {
    "team": "Krasnodar",
-   "attack": 0.431,
-   "defence": 0.126,
-   "overall": 0.557
+   "attack": 0.402,
+   "defence": 0.159,
+   "overall": 0.561
   },
   {
    "team": "Spartak Moscow",
-   "attack": 0.363,
-   "defence": 0.19,
-   "overall": 0.553
+   "attack": 0.364,
+   "defence": 0.186,
+   "overall": 0.55
   },
   {
    "team": "Dynamo Moscow",
-   "attack": 0.35,
-   "defence": 0.104,
-   "overall": 0.454
+   "attack": 0.351,
+   "defence": 0.1,
+   "overall": 0.452
   },
   {
    "team": "Baltika",
    "attack": 0.009,
-   "defence": 0.284,
-   "overall": 0.293
+   "defence": 0.279,
+   "overall": 0.288
   },
   {
    "team": "CSKA Moscow",
-   "attack": 0.23,
-   "defence": -0.021,
-   "overall": 0.209
+   "attack": 0.231,
+   "defence": -0.025,
+   "overall": 0.206
   },
   {
    "team": "FK Rostov",
-   "attack": 0.029,
-   "defence": 0.094,
-   "overall": 0.123
+   "attack": -0.004,
+   "defence": 0.132,
+   "overall": 0.128
   },
   {
    "team": "Rubin Kazan",
-   "attack": -0.021,
-   "defence": 0.132,
-   "overall": 0.112
+   "attack": -0.02,
+   "defence": 0.131,
+   "overall": 0.111
   },
   {
    "team": "Lokomotiv Moscow",
-   "attack": 0.161,
-   "defence": -0.07,
-   "overall": 0.091
+   "attack": 0.162,
+   "defence": -0.072,
+   "overall": 0.09
   },
   {
    "team": "Amkar",
@@ -69,25 +69,25 @@
   },
   {
    "team": "Kuban",
-   "attack": -0.05,
+   "attack": -0.051,
    "defence": 0.051,
    "overall": 0.0
   },
   {
    "team": "M. Saransk",
-   "attack": -0.05,
+   "attack": -0.051,
    "defence": 0.051,
    "overall": 0.0
   },
   {
    "team": "Spartak Nalchik",
-   "attack": -0.05,
+   "attack": -0.051,
    "defence": 0.051,
    "overall": 0.0
   },
   {
    "team": "T. Moscow",
-   "attack": -0.05,
+   "attack": -0.051,
    "defence": 0.051,
    "overall": 0.0
   },
@@ -105,19 +105,19 @@
   },
   {
    "team": "Vladikavkaz",
-   "attack": -0.05,
+   "attack": -0.051,
    "defence": 0.051,
    "overall": 0.0
   },
   {
    "team": "Volga N. Novgorod",
-   "attack": -0.05,
+   "attack": -0.051,
    "defence": 0.051,
    "overall": 0.0
   },
   {
    "team": "Volgar-Astrakhan",
-   "attack": -0.05,
+   "attack": -0.051,
    "defence": 0.051,
    "overall": 0.0
   },
@@ -130,7 +130,7 @@
   {
    "team": "R. Volgograd",
    "attack": -0.052,
-   "defence": 0.049,
+   "defence": 0.05,
    "overall": -0.002
   },
   {
@@ -166,68 +166,68 @@
   {
    "team": "Akhmat Grozny",
    "attack": -0.042,
-   "defence": -0.02,
-   "overall": -0.062
+   "defence": -0.023,
+   "overall": -0.065
   },
   {
    "team": "Ural",
    "attack": -0.065,
-   "defence": -0.002,
-   "overall": -0.067
+   "defence": -0.003,
+   "overall": -0.068
   },
   {
    "team": "Krylya Sovetov",
-   "attack": 0.063,
-   "defence": -0.214,
-   "overall": -0.151
-  },
-  {
-   "team": "Orenburg",
-   "attack": -0.183,
-   "defence": -0.005,
-   "overall": -0.188
+   "attack": 0.064,
+   "defence": -0.219,
+   "overall": -0.155
   },
   {
    "team": "Khimki",
    "attack": -0.037,
-   "defence": -0.194,
-   "overall": -0.231
+   "defence": -0.196,
+   "overall": -0.233
+  },
+  {
+   "team": "Orenburg",
+   "attack": -0.195,
+   "defence": -0.039,
+   "overall": -0.235
   },
   {
    "team": "Dynamo Makhachkala",
-   "attack": -0.154,
-   "defence": -0.16,
-   "overall": -0.314
+   "attack": -0.153,
+   "defence": -0.164,
+   "overall": -0.316
   },
   {
    "team": "Sochi",
    "attack": -0.055,
-   "defence": -0.266,
-   "overall": -0.321
+   "defence": -0.269,
+   "overall": -0.324
   },
   {
    "team": "Akron Togliatti",
-   "attack": -0.008,
-   "defence": -0.359,
-   "overall": -0.367
+   "attack": -0.006,
+   "defence": -0.363,
+   "overall": -0.369
   },
   {
    "team": "Pari NN",
    "attack": -0.138,
-   "defence": -0.243,
-   "overall": -0.381
+   "defence": -0.247,
+   "overall": -0.385
   },
   {
    "team": "Rodina Moscow",
-   "attack": -0.135,
-   "defence": -0.338,
-   "overall": -0.473
+   "attack": -0.07,
+   "defence": -0.325,
+   "overall": -0.395
   },
   {
    "team": "Fakel Voronezh",
    "attack": -0.392,
-   "defence": -0.127,
-   "overall": -0.519
+   "defence": -0.131,
+   "overall": -0.522
   }
  ]
 }
