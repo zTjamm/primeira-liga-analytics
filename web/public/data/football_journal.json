@@ -1,6 +1,6 @@
 {
   "sport": "football",
-  "generated_at": "2026-11-28T23:40:12+00:00",
+  "generated_at": "2026-11-29T04:00:56+00:00",
   "resolved": [
     {
       "key": "567356",
@@ -3195,8 +3195,8 @@
           "p_home": 0.5484,
           "p_draw": 0.2075,
           "p_away": 0.2441,
-          "hours_before": 884.58,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 880.23,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         },
         {
           "stage": "T-24h",
@@ -3225,8 +3225,8 @@
       "away_id": "estoril",
       "home_name": "Gil Vicente FC",
       "away_name": "GD Estoril Praia",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 18.33,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 13.98,
       "stage": "T-24h",
       "p_home": 0.537,
       "p_draw": 0.2361,
@@ -3236,13 +3236,13 @@
         "xg_home": 1.549,
         "xg_away": 0.892,
         "weather": {
-          "temp_c": 12.07,
-          "humidity": 91.33,
+          "temp_c": 12.9,
+          "humidity": 93.33,
           "precip_mm": 0.0,
           "precip_prob": 0.0,
-          "wind_kmh": 3.7,
-          "gusts_kmh": 6.83,
-          "cloud_pct": 32.67,
+          "wind_kmh": 2.57,
+          "gusts_kmh": 4.9,
+          "cloud_pct": 52.0,
           "stadium": "Estádio Cidade de Barcelos",
           "island": "континент"
         },
@@ -3273,8 +3273,8 @@
           "p_home": 0.537,
           "p_draw": 0.2361,
           "p_away": 0.2269,
-          "hours_before": 18.33,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 13.98,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -3287,8 +3287,8 @@
       "away_id": "sp Lisbon",
       "home_name": "FC Porto",
       "away_name": "Sporting Clube de Portugal",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 20.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 16.48,
       "stage": "T-24h",
       "p_home": 0.4672,
       "p_draw": 0.2325,
@@ -3298,13 +3298,13 @@
         "xg_home": 1.542,
         "xg_away": 1.176,
         "weather": {
-          "temp_c": 12.0,
-          "humidity": 90.0,
+          "temp_c": 10.9,
+          "humidity": 97.0,
           "precip_mm": 0.0,
           "precip_prob": 0.0,
-          "wind_kmh": 2.6,
-          "gusts_kmh": 3.25,
-          "cloud_pct": 9.0,
+          "wind_kmh": 4.1,
+          "gusts_kmh": 8.8,
+          "cloud_pct": 47.5,
           "stadium": "Estádio do Dragão",
           "island": "континент"
         },
@@ -3335,8 +3335,8 @@
           "p_home": 0.4672,
           "p_draw": 0.2325,
           "p_away": 0.3002,
-          "hours_before": 20.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 16.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -3349,8 +3349,8 @@
       "away_id": "braga",
       "home_name": "Casa Pia AC",
       "away_name": "Sporting Clube de Braga",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 44.58,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 40.23,
       "stage": "T-24h",
       "p_home": 0.1877,
       "p_draw": 0.2288,
@@ -3360,12 +3360,12 @@
         "xg_home": 0.774,
         "xg_away": 1.615,
         "weather": {
-          "temp_c": 10.75,
-          "humidity": 77.0,
+          "temp_c": 11.9,
+          "humidity": 89.0,
           "precip_mm": 0.0,
           "precip_prob": 0.0,
-          "wind_kmh": 5.45,
-          "gusts_kmh": 14.75,
+          "wind_kmh": 3.9,
+          "gusts_kmh": 10.6,
           "cloud_pct": 45.5,
           "stadium": "Estádio Pina Manique",
           "island": "континент"
@@ -3397,8 +3397,8 @@
           "p_home": 0.1877,
           "p_draw": 0.2288,
           "p_away": 0.5835,
-          "hours_before": 44.58,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 40.23,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -3411,8 +3411,8 @@
       "away_id": "famalicao",
       "home_name": "Sport Lisboa e Benfica",
       "away_name": "FC Famalicão",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 44.58,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 40.23,
       "stage": "T-24h",
       "p_home": 0.6666,
       "p_draw": 0.1833,
@@ -3422,13 +3422,13 @@
         "xg_home": 2.076,
         "xg_away": 0.844,
         "weather": {
-          "temp_c": 10.6,
-          "humidity": 83.0,
+          "temp_c": 11.8,
+          "humidity": 92.0,
           "precip_mm": 0.0,
           "precip_prob": 0.0,
-          "wind_kmh": 3.9,
-          "gusts_kmh": 10.05,
-          "cloud_pct": 37.5,
+          "wind_kmh": 5.8,
+          "gusts_kmh": 15.1,
+          "cloud_pct": 72.0,
           "stadium": "Estádio da Luz",
           "island": "континент"
         },
@@ -3459,8 +3459,8 @@
           "p_home": 0.6666,
           "p_draw": 0.1833,
           "p_away": 0.1501,
-          "hours_before": 44.58,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 40.23,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -3473,8 +3473,8 @@
       "away_id": "maritimo",
       "home_name": "Sporting Clube de Portugal",
       "away_name": "CS Marítimo",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 140.58,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 136.23,
       "stage": "T-72h+",
       "p_home": 0.8917,
       "p_draw": 0.07,
@@ -3513,8 +3513,8 @@
           "p_home": 0.8917,
           "p_draw": 0.07,
           "p_away": 0.0383,
-          "hours_before": 140.58,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 136.23,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -3527,8 +3527,8 @@
       "away_id": "benfica",
       "home_name": "CD Nacional",
       "away_name": "Sport Lisboa e Benfica",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 159.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 155.48,
       "stage": "T-72h+",
       "p_home": 0.1259,
       "p_draw": 0.1625,
@@ -3567,8 +3567,8 @@
           "p_home": 0.1259,
           "p_draw": 0.1625,
           "p_away": 0.7116,
-          "hours_before": 159.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 155.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -3581,8 +3581,8 @@
       "away_id": "porto",
       "home_name": "CD Santa Clara",
       "away_name": "FC Porto",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 162.33,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 157.98,
       "stage": "T-72h+",
       "p_home": 0.2088,
       "p_draw": 0.258,
@@ -3621,8 +3621,8 @@
           "p_home": 0.2088,
           "p_draw": 0.258,
           "p_away": 0.5333,
-          "hours_before": 162.33,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 157.98,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -3635,8 +3635,8 @@
       "away_id": "arouca",
       "home_name": "Sporting Clube de Braga",
       "away_name": "FC Arouca",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 164.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 160.48,
       "stage": "T-72h+",
       "p_home": 0.5239,
       "p_draw": 0.238,
@@ -3675,8 +3675,8 @@
           "p_home": 0.5239,
           "p_draw": 0.238,
           "p_away": 0.238,
-          "hours_before": 164.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 160.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -3689,8 +3689,8 @@
       "away_id": "gil_vicente",
       "home_name": "CF Estrela da Amadora",
       "away_name": "Gil Vicente FC",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 183.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 179.48,
       "stage": "T-72h+",
       "p_home": 0.3107,
       "p_draw": 0.2517,
@@ -3699,7 +3699,17 @@
         "over25": 0.4331,
         "xg_home": 1.074,
         "xg_away": 1.337,
-        "weather": null,
+        "weather": {
+          "temp_c": 12.7,
+          "humidity": 76.0,
+          "precip_mm": 0.0,
+          "precip_prob": 0.0,
+          "wind_kmh": 6.75,
+          "gusts_kmh": 26.1,
+          "cloud_pct": 3.5,
+          "stadium": "Estádio José Gomes",
+          "island": "континент"
+        },
         "ah_fair_line": -0.0,
         "ah_cover_home": 0.3107,
         "ah_cover_away": 0.4376,
@@ -3719,8 +3729,8 @@
           "p_home": 0.3107,
           "p_draw": 0.2517,
           "p_away": 0.4376,
-          "hours_before": 183.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 179.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -3733,8 +3743,8 @@
       "away_id": "casa_pia",
       "home_name": "Rio Ave FC",
       "away_name": "Casa Pia AC",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 183.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 179.48,
       "stage": "T-72h+",
       "p_home": 0.4144,
       "p_draw": 0.2654,
@@ -3743,7 +3753,17 @@
         "over25": 0.3856,
         "xg_home": 1.21,
         "xg_away": 1.021,
-        "weather": null,
+        "weather": {
+          "temp_c": 12.35,
+          "humidity": 70.0,
+          "precip_mm": 0.0,
+          "precip_prob": 0.0,
+          "wind_kmh": 7.9,
+          "gusts_kmh": 29.35,
+          "cloud_pct": 0.0,
+          "stadium": "Estádio dos Arcos",
+          "island": "континент"
+        },
         "ah_fair_line": -0.0,
         "ah_cover_home": 0.4144,
         "ah_cover_away": 0.3202,
@@ -3763,8 +3783,8 @@
           "p_home": 0.4144,
           "p_draw": 0.2654,
           "p_away": 0.3202,
-          "hours_before": 183.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 179.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -3777,8 +3797,8 @@
       "away_id": "guimaraes",
       "home_name": "GD Estoril Praia",
       "away_name": "Vitória SC",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 186.33,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 181.98,
       "stage": "T-72h+",
       "p_home": 0.3438,
       "p_draw": 0.2469,
@@ -3787,7 +3807,17 @@
         "over25": 0.4618,
         "xg_home": 1.192,
         "xg_away": 1.33,
-        "weather": null,
+        "weather": {
+          "temp_c": 12.13,
+          "humidity": 78.0,
+          "precip_mm": 0.0,
+          "precip_prob": 0.0,
+          "wind_kmh": 9.0,
+          "gusts_kmh": 33.0,
+          "cloud_pct": 69.33,
+          "stadium": "Estádio António da Mota",
+          "island": "континент"
+        },
         "ah_fair_line": -0.0,
         "ah_cover_home": 0.3438,
         "ah_cover_away": 0.4092,
@@ -3807,8 +3837,8 @@
           "p_home": 0.3438,
           "p_draw": 0.2469,
           "p_away": 0.4092,
-          "hours_before": 186.33,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 181.98,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -3821,8 +3851,8 @@
       "away_id": "academico",
       "home_name": "FC Famalicão",
       "away_name": "Académico de Viseu FC",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 188.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 184.48,
       "stage": "T-72h+",
       "p_home": 0.427,
       "p_draw": 0.2649,
@@ -3831,7 +3861,17 @@
         "over25": 0.3839,
         "xg_home": 1.231,
         "xg_away": 0.993,
-        "weather": null,
+        "weather": {
+          "temp_c": 8.15,
+          "humidity": 85.0,
+          "precip_mm": 0.0,
+          "precip_prob": 1.0,
+          "wind_kmh": 6.85,
+          "gusts_kmh": 21.6,
+          "cloud_pct": 0.0,
+          "stadium": "Estádio Municipal de Famalicão",
+          "island": "континент"
+        },
         "ah_fair_line": -0.0,
         "ah_cover_home": 0.427,
         "ah_cover_away": 0.3081,
@@ -3851,8 +3891,8 @@
           "p_home": 0.427,
           "p_draw": 0.2649,
           "p_away": 0.3081,
-          "hours_before": 188.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 184.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -3865,8 +3905,8 @@
       "away_id": "moreirense",
       "home_name": "FC Alverca",
       "away_name": "Moreirense FC",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 212.58,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 208.23,
       "stage": "T-72h+",
       "p_home": 0.4802,
       "p_draw": 0.2466,
@@ -3895,8 +3935,8 @@
           "p_home": 0.4802,
           "p_draw": 0.2466,
           "p_away": 0.2732,
-          "hours_before": 212.58,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 208.23,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -3909,8 +3949,8 @@
       "away_id": "arouca",
       "home_name": "Académico de Viseu FC",
       "away_name": "FC Arouca",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 308.58,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 304.23,
       "stage": "T-72h+",
       "p_home": 0.4389,
       "p_draw": 0.2599,
@@ -3939,8 +3979,8 @@
           "p_home": 0.4389,
           "p_draw": 0.2599,
           "p_away": 0.3012,
-          "hours_before": 308.58,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 304.23,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -3953,8 +3993,8 @@
       "away_id": "santa_clara",
       "home_name": "GD Estoril Praia",
       "away_name": "CD Santa Clara",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 327.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 323.48,
       "stage": "T-72h+",
       "p_home": 0.2719,
       "p_draw": 0.2493,
@@ -3983,8 +4023,8 @@
           "p_home": 0.2719,
           "p_draw": 0.2493,
           "p_away": 0.4788,
-          "hours_before": 327.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 323.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -3997,8 +4037,8 @@
       "away_id": "rio_ave",
       "home_name": "CS Marítimo",
       "away_name": "Rio Ave FC",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 330.33,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 325.98,
       "stage": "T-72h+",
       "p_home": 0.3901,
       "p_draw": 0.2371,
@@ -4027,8 +4067,8 @@
           "p_home": 0.3901,
           "p_draw": 0.2371,
           "p_away": 0.3729,
-          "hours_before": 330.33,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 325.98,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4041,8 +4081,8 @@
       "away_id": "sp Lisbon",
       "home_name": "Gil Vicente FC",
       "away_name": "Sporting Clube de Portugal",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 332.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 328.48,
       "stage": "T-72h+",
       "p_home": 0.208,
       "p_draw": 0.2204,
@@ -4071,8 +4111,8 @@
           "p_home": 0.208,
           "p_draw": 0.2204,
           "p_away": 0.5716,
-          "hours_before": 332.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 328.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4085,8 +4125,8 @@
       "away_id": "nacional",
       "home_name": "Casa Pia AC",
       "away_name": "CD Nacional",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 351.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 347.48,
       "stage": "T-72h+",
       "p_home": 0.3327,
       "p_draw": 0.2714,
@@ -4115,8 +4155,8 @@
           "p_home": 0.3327,
           "p_draw": 0.2714,
           "p_away": 0.396,
-          "hours_before": 351.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 347.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4129,8 +4169,8 @@
       "away_id": "famalicao",
       "home_name": "Moreirense FC",
       "away_name": "FC Famalicão",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 351.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 347.48,
       "stage": "T-72h+",
       "p_home": 0.2949,
       "p_draw": 0.2604,
@@ -4159,8 +4199,8 @@
           "p_home": 0.2949,
           "p_draw": 0.2604,
           "p_away": 0.4447,
-          "hours_before": 351.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 347.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4173,8 +4213,8 @@
       "away_id": "alverca",
       "home_name": "Vitória SC",
       "away_name": "FC Alverca",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 354.33,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 349.98,
       "stage": "T-72h+",
       "p_home": 0.4107,
       "p_draw": 0.2625,
@@ -4203,8 +4243,8 @@
           "p_home": 0.4107,
           "p_draw": 0.2625,
           "p_away": 0.3268,
-          "hours_before": 354.33,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 349.98,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4217,8 +4257,8 @@
       "away_id": "estrela",
       "home_name": "FC Porto",
       "away_name": "CF Estrela da Amadora",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 356.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 352.48,
       "stage": "T-72h+",
       "p_home": 0.8065,
       "p_draw": 0.1223,
@@ -4247,8 +4287,8 @@
           "p_home": 0.8065,
           "p_draw": 0.1223,
           "p_away": 0.0713,
-          "hours_before": 356.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 352.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4261,8 +4301,8 @@
       "away_id": "braga",
       "home_name": "Sport Lisboa e Benfica",
       "away_name": "Sporting Clube de Braga",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 380.58,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 376.23,
       "stage": "T-72h+",
       "p_home": 0.6199,
       "p_draw": 0.1923,
@@ -4291,8 +4331,8 @@
           "p_home": 0.6199,
           "p_draw": 0.1923,
           "p_away": 0.1877,
-          "hours_before": 380.58,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 376.23,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4305,8 +4345,8 @@
       "away_id": "gil_vicente",
       "home_name": "FC Alverca",
       "away_name": "Gil Vicente FC",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 498.33,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 493.98,
       "stage": "T-72h+",
       "p_home": 0.367,
       "p_draw": 0.2759,
@@ -4335,8 +4375,8 @@
           "p_home": 0.367,
           "p_draw": 0.2759,
           "p_away": 0.3572,
-          "hours_before": 498.33,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 493.98,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4349,8 +4389,8 @@
       "away_id": "casa_pia",
       "home_name": "FC Arouca",
       "away_name": "Casa Pia AC",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 500.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 496.48,
       "stage": "T-72h+",
       "p_home": 0.559,
       "p_draw": 0.2433,
@@ -4379,8 +4419,8 @@
           "p_home": 0.559,
           "p_draw": 0.2433,
           "p_away": 0.1977,
-          "hours_before": 500.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 496.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4393,8 +4433,8 @@
       "away_id": "moreirense",
       "home_name": "CD Nacional",
       "away_name": "Moreirense FC",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 519.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 515.48,
       "stage": "T-72h+",
       "p_home": 0.4145,
       "p_draw": 0.2567,
@@ -4423,8 +4463,8 @@
           "p_home": 0.4145,
           "p_draw": 0.2567,
           "p_away": 0.3288,
-          "hours_before": 519.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 515.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4437,8 +4477,8 @@
       "away_id": "maritimo",
       "home_name": "CF Estrela da Amadora",
       "away_name": "CS Marítimo",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 522.33,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 517.98,
       "stage": "T-72h+",
       "p_home": 0.5608,
       "p_draw": 0.2029,
@@ -4467,8 +4507,8 @@
           "p_home": 0.5608,
           "p_draw": 0.2029,
           "p_away": 0.2363,
-          "hours_before": 522.33,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 517.98,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4481,8 +4521,8 @@
       "away_id": "guimaraes",
       "home_name": "CD Santa Clara",
       "away_name": "Vitória SC",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 524.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 520.48,
       "stage": "T-72h+",
       "p_home": 0.467,
       "p_draw": 0.2761,
@@ -4511,8 +4551,8 @@
           "p_home": 0.467,
           "p_draw": 0.2761,
           "p_away": 0.2569,
-          "hours_before": 524.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 520.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4525,8 +4565,8 @@
       "away_id": "benfica",
       "home_name": "Rio Ave FC",
       "away_name": "Sport Lisboa e Benfica",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 547.08,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 542.73,
       "stage": "T-72h+",
       "p_home": 0.0853,
       "p_draw": 0.1275,
@@ -4555,8 +4595,8 @@
           "p_home": 0.0853,
           "p_draw": 0.1275,
           "p_away": 0.7872,
-          "hours_before": 547.08,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 542.73,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4569,8 +4609,8 @@
       "away_id": "porto",
       "home_name": "FC Famalicão",
       "away_name": "FC Porto",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 549.08,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 544.73,
       "stage": "T-72h+",
       "p_home": 0.2008,
       "p_draw": 0.2405,
@@ -4599,8 +4639,8 @@
           "p_home": 0.2008,
           "p_draw": 0.2405,
           "p_away": 0.5588,
-          "hours_before": 549.08,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 544.73,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4613,8 +4653,8 @@
       "away_id": "academico",
       "home_name": "Sporting Clube de Braga",
       "away_name": "Académico de Viseu FC",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 571.08,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 566.73,
       "stage": "T-72h+",
       "p_home": 0.4963,
       "p_draw": 0.2428,
@@ -4643,8 +4683,8 @@
           "p_home": 0.4963,
           "p_draw": 0.2428,
           "p_away": 0.2608,
-          "hours_before": 571.08,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 566.73,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4657,8 +4697,8 @@
       "away_id": "estoril",
       "home_name": "Sporting Clube de Portugal",
       "away_name": "GD Estoril Praia",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 573.08,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 568.73,
       "stage": "T-72h+",
       "p_home": 0.823,
       "p_draw": 0.1062,
@@ -4687,8 +4727,8 @@
           "p_home": 0.823,
           "p_draw": 0.1062,
           "p_away": 0.0708,
-          "hours_before": 573.08,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 568.73,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4701,8 +4741,8 @@
       "away_id": "estrela",
       "home_name": "CD Santa Clara",
       "away_name": "CF Estrela da Amadora",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 687.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 683.48,
       "stage": "T-72h+",
       "p_home": 0.567,
       "p_draw": 0.2264,
@@ -4731,8 +4771,8 @@
           "p_home": 0.567,
           "p_draw": 0.2264,
           "p_away": 0.2066,
-          "hours_before": 687.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 683.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4745,8 +4785,8 @@
       "away_id": "braga",
       "home_name": "CS Marítimo",
       "away_name": "Sporting Clube de Braga",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 714.33,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 709.98,
       "stage": "T-72h+",
       "p_home": 0.1599,
       "p_draw": 0.1848,
@@ -4775,8 +4815,8 @@
           "p_home": 0.1599,
           "p_draw": 0.1848,
           "p_away": 0.6553,
-          "hours_before": 714.33,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 709.98,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4789,8 +4829,8 @@
       "away_id": "arouca",
       "home_name": "Gil Vicente FC",
       "away_name": "FC Arouca",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 715.08,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 710.73,
       "stage": "T-72h+",
       "p_home": 0.4217,
       "p_draw": 0.2783,
@@ -4819,8 +4859,8 @@
           "p_home": 0.4217,
           "p_draw": 0.2783,
           "p_away": 0.3,
-          "hours_before": 715.08,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 710.73,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4833,8 +4873,8 @@
       "away_id": "nacional",
       "home_name": "FC Porto",
       "away_name": "CD Nacional",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 717.08,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 712.73,
       "stage": "T-72h+",
       "p_home": 0.7703,
       "p_draw": 0.1483,
@@ -4863,8 +4903,8 @@
           "p_home": 0.7703,
           "p_draw": 0.1483,
           "p_away": 0.0814,
-          "hours_before": 717.08,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 712.73,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4877,8 +4917,8 @@
       "away_id": "famalicao",
       "home_name": "Casa Pia AC",
       "away_name": "FC Famalicão",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 739.08,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 734.73,
       "stage": "T-72h+",
       "p_home": 0.2286,
       "p_draw": 0.26,
@@ -4907,8 +4947,8 @@
           "p_home": 0.2286,
           "p_draw": 0.26,
           "p_away": 0.5114,
-          "hours_before": 739.08,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 734.73,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4921,8 +4961,8 @@
       "away_id": "sp Lisbon",
       "home_name": "Sport Lisboa e Benfica",
       "away_name": "Sporting Clube de Portugal",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 741.08,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 736.73,
       "stage": "T-72h+",
       "p_home": 0.4616,
       "p_draw": 0.2106,
@@ -4951,8 +4991,8 @@
           "p_home": 0.4616,
           "p_draw": 0.2106,
           "p_away": 0.3278,
-          "hours_before": 741.08,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 736.73,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -4965,8 +5005,8 @@
       "away_id": "alverca",
       "home_name": "GD Estoril Praia",
       "away_name": "FC Alverca",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 764.58,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 760.23,
       "stage": "T-72h+",
       "p_home": 0.346,
       "p_draw": 0.2384,
@@ -4995,8 +5035,8 @@
           "p_home": 0.346,
           "p_draw": 0.2384,
           "p_away": 0.4156,
-          "hours_before": 764.58,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 760.23,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -5009,8 +5049,8 @@
       "away_id": "santa_clara",
       "home_name": "Sporting Clube de Portugal",
       "away_name": "CD Santa Clara",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 836.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 832.48,
       "stage": "T-72h+",
       "p_home": 0.6285,
       "p_draw": 0.2031,
@@ -5039,8 +5079,8 @@
           "p_home": 0.6285,
           "p_draw": 0.2031,
           "p_away": 0.1685,
-          "hours_before": 836.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 832.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -5053,8 +5093,8 @@
       "away_id": "academico",
       "home_name": "Moreirense FC",
       "away_name": "Académico de Viseu FC",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 855.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 851.48,
       "stage": "T-72h+",
       "p_home": 0.3128,
       "p_draw": 0.2573,
@@ -5083,8 +5123,8 @@
           "p_home": 0.3128,
           "p_draw": 0.2573,
           "p_away": 0.43,
-          "hours_before": 855.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 851.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -5097,8 +5137,8 @@
       "away_id": "rio_ave",
       "home_name": "Vitória SC",
       "away_name": "Rio Ave FC",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 860.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 856.48,
       "stage": "T-72h+",
       "p_home": 0.5518,
       "p_draw": 0.2348,
@@ -5127,8 +5167,8 @@
           "p_home": 0.5518,
           "p_draw": 0.2348,
           "p_away": 0.2134,
-          "hours_before": 860.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 856.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -5141,8 +5181,8 @@
       "away_id": "porto",
       "home_name": "Sporting Clube de Braga",
       "away_name": "FC Porto",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 1008.33,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 1003.98,
       "stage": "T-72h+",
       "p_home": 0.2443,
       "p_draw": 0.2421,
@@ -5171,8 +5211,8 @@
           "p_home": 0.2443,
           "p_draw": 0.2421,
           "p_away": 0.5136,
-          "hours_before": 1008.33,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 1003.98,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -5185,8 +5225,8 @@
       "away_id": "moreirense",
       "home_name": "Rio Ave FC",
       "away_name": "Moreirense FC",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 1008.33,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 1003.98,
       "stage": "T-72h+",
       "p_home": 0.3437,
       "p_draw": 0.2532,
@@ -5215,8 +5255,8 @@
           "p_home": 0.3437,
           "p_draw": 0.2532,
           "p_away": 0.4031,
-          "hours_before": 1008.33,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 1003.98,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -5229,8 +5269,8 @@
       "away_id": "benfica",
       "home_name": "FC Arouca",
       "away_name": "Sport Lisboa e Benfica",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 1008.33,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 1003.98,
       "stage": "T-72h+",
       "p_home": 0.1793,
       "p_draw": 0.1957,
@@ -5259,8 +5299,8 @@
           "p_home": 0.1793,
           "p_draw": 0.1957,
           "p_away": 0.625,
-          "hours_before": 1008.33,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 1003.98,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -5273,8 +5313,8 @@
       "away_id": "casa_pia",
       "home_name": "Académico de Viseu FC",
       "away_name": "Casa Pia AC",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 1008.33,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 1003.98,
       "stage": "T-72h+",
       "p_home": 0.5878,
       "p_draw": 0.2329,
@@ -5303,8 +5343,8 @@
           "p_home": 0.5878,
           "p_draw": 0.2329,
           "p_away": 0.1793,
-          "hours_before": 1008.33,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 1003.98,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -5317,8 +5357,8 @@
       "away_id": "gil_vicente",
       "home_name": "CD Nacional",
       "away_name": "Gil Vicente FC",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 1023.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 1019.48,
       "stage": "T-72h+",
       "p_home": 0.3104,
       "p_draw": 0.2755,
@@ -5347,8 +5387,8 @@
           "p_home": 0.3104,
           "p_draw": 0.2755,
           "p_away": 0.4141,
-          "hours_before": 1023.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 1019.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -5361,8 +5401,8 @@
       "away_id": "maritimo",
       "home_name": "FC Alverca",
       "away_name": "CS Marítimo",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 1023.83,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 1019.48,
       "stage": "T-72h+",
       "p_home": 0.6188,
       "p_draw": 0.1988,
@@ -5391,8 +5431,8 @@
           "p_home": 0.6188,
           "p_draw": 0.1988,
           "p_away": 0.1824,
-          "hours_before": 1023.83,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 1019.48,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -5405,8 +5445,8 @@
       "away_id": "estoril",
       "home_name": "CF Estrela da Amadora",
       "away_name": "GD Estoril Praia",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 1032.33,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 1027.98,
       "stage": "T-72h+",
       "p_home": 0.449,
       "p_draw": 0.2208,
@@ -5435,8 +5475,8 @@
           "p_home": 0.449,
           "p_draw": 0.2208,
           "p_away": 0.3301,
-          "hours_before": 1032.33,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 1027.98,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     },
@@ -5449,8 +5489,8 @@
       "away_id": "guimaraes",
       "home_name": "FC Famalicão",
       "away_name": "Vitória SC",
-      "generated_at": "2026-11-28T23:40:12+00:00",
-      "hours_before": 1032.33,
+      "generated_at": "2026-11-29T04:00:56+00:00",
+      "hours_before": 1027.98,
       "stage": "T-72h+",
       "p_home": 0.4671,
       "p_draw": 0.2644,
@@ -5479,8 +5519,8 @@
           "p_home": 0.4671,
           "p_draw": 0.2644,
           "p_away": 0.2686,
-          "hours_before": 1032.33,
-          "generated_at": "2026-11-28T23:40:12+00:00"
+          "hours_before": 1027.98,
+          "generated_at": "2026-11-29T04:00:56+00:00"
         }
       ]
     }
