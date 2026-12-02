@@ -1,6 +1,6 @@
 {
   "sport": "rpl",
-  "generated_at": "2026-12-01T22:34:56+00:00",
+  "generated_at": "2026-12-02T17:54:54+00:00",
   "resolved": [
     {
       "key": "rpl_16361",
@@ -3326,8 +3326,8 @@
       "away_id": "Krylya Sovetov",
       "home_name": "Dynamo Makhachkala",
       "away_name": "Krylya Sovetov",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 68.92,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 49.58,
       "stage": "T-24h",
       "p_home": 0.3608,
       "p_draw": 0.3006,
@@ -3361,8 +3361,8 @@
           "p_home": 0.3608,
           "p_draw": 0.3006,
           "p_away": 0.3386,
-          "hours_before": 68.92,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 49.58,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -3375,11 +3375,11 @@
       "away_id": "Orenburg",
       "home_name": "Akron Togliatti",
       "away_name": "Orenburg",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 86.42,
-      "stage": "T-72h+",
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 67.08,
+      "stage": "T-24h",
       "p_home": 0.3722,
-      "p_draw": 0.3025,
+      "p_draw": 0.3026,
       "p_away": 0.3253,
       "extra": {
         "over25": 0.4476,
@@ -3404,6 +3404,14 @@
           "p_away": 0.3253,
           "hours_before": 86.42,
           "generated_at": "2026-12-01T22:34:56+00:00"
+        },
+        {
+          "stage": "T-24h",
+          "p_home": 0.3722,
+          "p_draw": 0.3026,
+          "p_away": 0.3253,
+          "hours_before": 67.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -3416,10 +3424,10 @@
       "away_id": "CSKA Moscow",
       "home_name": "Rodina Moscow",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 88.67,
-      "stage": "T-72h+",
-      "p_home": 0.2449,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 69.33,
+      "stage": "T-24h",
+      "p_home": 0.2448,
       "p_draw": 0.2621,
       "p_away": 0.4931,
       "extra": {
@@ -3445,6 +3453,14 @@
           "p_away": 0.4931,
           "hours_before": 88.67,
           "generated_at": "2026-12-01T22:34:56+00:00"
+        },
+        {
+          "stage": "T-24h",
+          "p_home": 0.2448,
+          "p_draw": 0.2621,
+          "p_away": 0.4931,
+          "hours_before": 69.33,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -3457,9 +3473,9 @@
       "away_id": "Baltika",
       "home_name": "Zenit",
       "away_name": "Baltika",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 90.92,
-      "stage": "T-72h+",
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 71.58,
+      "stage": "T-24h",
       "p_home": 0.5495,
       "p_draw": 0.2783,
       "p_away": 0.1722,
@@ -3486,6 +3502,14 @@
           "p_away": 0.1722,
           "hours_before": 90.92,
           "generated_at": "2026-12-01T22:34:56+00:00"
+        },
+        {
+          "stage": "T-24h",
+          "p_home": 0.5495,
+          "p_draw": 0.2783,
+          "p_away": 0.1722,
+          "hours_before": 71.58,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -3498,8 +3522,8 @@
       "away_id": "Lokomotiv Moscow",
       "home_name": "Akhmat Grozny",
       "away_name": "Lokomotiv Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 93.17,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 73.83,
       "stage": "T-72h+",
       "p_home": 0.3637,
       "p_draw": 0.3014,
@@ -3525,8 +3549,8 @@
           "p_home": 0.3637,
           "p_draw": 0.3014,
           "p_away": 0.3349,
-          "hours_before": 93.17,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 73.83,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -3539,8 +3563,8 @@
       "away_id": "FK Rostov",
       "home_name": "Fakel Voronezh",
       "away_name": "FK Rostov",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 111.92,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 92.58,
       "stage": "T-72h+",
       "p_home": 0.2244,
       "p_draw": 0.3482,
@@ -3566,8 +3590,8 @@
           "p_home": 0.2244,
           "p_draw": 0.3482,
           "p_away": 0.4274,
-          "hours_before": 111.92,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 92.58,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -3580,8 +3604,8 @@
       "away_id": "Dynamo Moscow",
       "home_name": "Spartak Moscow",
       "away_name": "Dynamo Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 114.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 95.08,
       "stage": "T-72h+",
       "p_home": 0.4464,
       "p_draw": 0.2867,
@@ -3607,8 +3631,8 @@
           "p_home": 0.4464,
           "p_draw": 0.2867,
           "p_away": 0.2669,
-          "hours_before": 114.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 95.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -3621,14 +3645,14 @@
       "away_id": "Rubin Kazan",
       "home_name": "Krasnodar",
       "away_name": "Rubin Kazan",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 116.92,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 97.58,
       "stage": "T-72h+",
       "p_home": 0.5474,
       "p_draw": 0.2713,
       "p_away": 0.1813,
       "extra": {
-        "over25": 0.4617,
+        "over25": 0.4616,
         "xg_home": 1.657,
         "xg_away": 0.865,
         "team_games": 406,
@@ -3648,8 +3672,8 @@
           "p_home": 0.5474,
           "p_draw": 0.2713,
           "p_away": 0.1813,
-          "hours_before": 116.92,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 97.58,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -3662,12 +3686,12 @@
       "away_id": "Rubin Kazan",
       "home_name": "Dynamo Moscow",
       "away_name": "Rubin Kazan",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2113.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2094.08,
       "stage": "T-72h+",
       "p_home": 0.5045,
       "p_draw": 0.2928,
-      "p_away": 0.2027,
+      "p_away": 0.2028,
       "extra": {
         "over25": 0.4147,
         "xg_home": 1.483,
@@ -3688,9 +3712,9 @@
           "stage": "T-72h+",
           "p_home": 0.5045,
           "p_draw": 0.2928,
-          "p_away": 0.2027,
-          "hours_before": 2113.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "p_away": 0.2028,
+          "hours_before": 2094.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -3703,8 +3727,8 @@
       "away_id": "Lokomotiv Moscow",
       "home_name": "Krylya Sovetov",
       "away_name": "Lokomotiv Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2113.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2094.08,
       "stage": "T-72h+",
       "p_home": 0.3487,
       "p_draw": 0.2815,
@@ -3730,8 +3754,8 @@
           "p_home": 0.3487,
           "p_draw": 0.2815,
           "p_away": 0.3698,
-          "hours_before": 2113.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2094.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -3744,11 +3768,11 @@
       "away_id": "Orenburg",
       "home_name": "Dynamo Makhachkala",
       "away_name": "Orenburg",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2113.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2094.08,
       "stage": "T-72h+",
-      "p_home": 0.3676,
-      "p_draw": 0.332,
+      "p_home": 0.3675,
+      "p_draw": 0.3321,
       "p_away": 0.3004,
       "extra": {
         "over25": 0.3465,
@@ -3768,11 +3792,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3676,
-          "p_draw": 0.332,
+          "p_home": 0.3675,
+          "p_draw": 0.3321,
           "p_away": 0.3004,
-          "hours_before": 2113.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2094.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -3785,12 +3809,12 @@
       "away_id": "Rodina Moscow",
       "home_name": "Baltika",
       "away_name": "Rodina Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2113.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2094.08,
       "stage": "T-72h+",
       "p_home": 0.6049,
       "p_draw": 0.2586,
-      "p_away": 0.1366,
+      "p_away": 0.1365,
       "extra": {
         "over25": 0.4371,
         "xg_home": 1.721,
@@ -3811,9 +3835,9 @@
           "stage": "T-72h+",
           "p_home": 0.6049,
           "p_draw": 0.2586,
-          "p_away": 0.1366,
-          "hours_before": 2113.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "p_away": 0.1365,
+          "hours_before": 2094.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -3826,8 +3850,8 @@
       "away_id": "Spartak Moscow",
       "home_name": "Krasnodar",
       "away_name": "Spartak Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2113.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2094.08,
       "stage": "T-72h+",
       "p_home": 0.4305,
       "p_draw": 0.2799,
@@ -3853,8 +3877,8 @@
           "p_home": 0.4305,
           "p_draw": 0.2799,
           "p_away": 0.2896,
-          "hours_before": 2113.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2094.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -3867,15 +3891,15 @@
       "away_id": "Akron Togliatti",
       "home_name": "Akhmat Grozny",
       "away_name": "Akron Togliatti",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2113.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2094.08,
       "stage": "T-72h+",
       "p_home": 0.5198,
       "p_draw": 0.2675,
       "p_away": 0.2127,
       "extra": {
         "over25": 0.5111,
-        "xg_home": 1.701,
+        "xg_home": 1.7,
         "xg_away": 1.019,
         "team_games": 78,
         "verdict_given": false,
@@ -3894,8 +3918,8 @@
           "p_home": 0.5198,
           "p_draw": 0.2675,
           "p_away": 0.2127,
-          "hours_before": 2113.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2094.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -3908,14 +3932,14 @@
       "away_id": "CSKA Moscow",
       "home_name": "FK Rostov",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2113.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2094.08,
       "stage": "T-72h+",
       "p_home": 0.3865,
       "p_draw": 0.3038,
       "p_away": 0.3097,
       "extra": {
-        "over25": 0.4403,
+        "over25": 0.4402,
         "xg_home": 1.299,
         "xg_away": 1.139,
         "team_games": 436,
@@ -3935,8 +3959,8 @@
           "p_home": 0.3865,
           "p_draw": 0.3038,
           "p_away": 0.3097,
-          "hours_before": 2113.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2094.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -3949,8 +3973,8 @@
       "away_id": "Fakel Voronezh",
       "home_name": "Zenit",
       "away_name": "Fakel Voronezh",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2113.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2094.08,
       "stage": "T-72h+",
       "p_home": 0.7642,
       "p_draw": 0.1759,
@@ -3976,8 +4000,8 @@
           "p_home": 0.7642,
           "p_draw": 0.1759,
           "p_away": 0.06,
-          "hours_before": 2113.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2094.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -3990,11 +4014,11 @@
       "away_id": "Fakel Voronezh",
       "home_name": "Dynamo Makhachkala",
       "away_name": "Fakel Voronezh",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2281.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2262.08,
       "stage": "T-72h+",
-      "p_home": 0.4285,
-      "p_draw": 0.3399,
+      "p_home": 0.4284,
+      "p_draw": 0.34,
       "p_away": 0.2316,
       "extra": {
         "over25": 0.3005,
@@ -4014,11 +4038,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4285,
-          "p_draw": 0.3399,
+          "p_home": 0.4284,
+          "p_draw": 0.34,
           "p_away": 0.2316,
-          "hours_before": 2281.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2262.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4031,8 +4055,8 @@
       "away_id": "Baltika",
       "home_name": "FK Rostov",
       "away_name": "Baltika",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2281.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2262.08,
       "stage": "T-72h+",
       "p_home": 0.3364,
       "p_draw": 0.3537,
@@ -4058,8 +4082,8 @@
           "p_home": 0.3364,
           "p_draw": 0.3537,
           "p_away": 0.3099,
-          "hours_before": 2281.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2262.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4072,8 +4096,8 @@
       "away_id": "CSKA Moscow",
       "home_name": "Lokomotiv Moscow",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2281.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2262.08,
       "stage": "T-72h+",
       "p_home": 0.3945,
       "p_draw": 0.2767,
@@ -4099,8 +4123,8 @@
           "p_home": 0.3945,
           "p_draw": 0.2767,
           "p_away": 0.3288,
-          "hours_before": 2281.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2262.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4113,8 +4137,8 @@
       "away_id": "Krylya Sovetov",
       "home_name": "Krasnodar",
       "away_name": "Krylya Sovetov",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2281.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2262.08,
       "stage": "T-72h+",
       "p_home": 0.6683,
       "p_draw": 0.205,
@@ -4140,8 +4164,8 @@
           "p_home": 0.6683,
           "p_draw": 0.205,
           "p_away": 0.1267,
-          "hours_before": 2281.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2262.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4154,8 +4178,8 @@
       "away_id": "Rubin Kazan",
       "home_name": "Akhmat Grozny",
       "away_name": "Rubin Kazan",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2281.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2262.08,
       "stage": "T-72h+",
       "p_home": 0.3403,
       "p_draw": 0.3367,
@@ -4181,8 +4205,8 @@
           "p_home": 0.3403,
           "p_draw": 0.3367,
           "p_away": 0.323,
-          "hours_before": 2281.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2262.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4195,8 +4219,8 @@
       "away_id": "Dynamo Moscow",
       "home_name": "Rodina Moscow",
       "away_name": "Dynamo Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2281.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2262.08,
       "stage": "T-72h+",
       "p_home": 0.1837,
       "p_draw": 0.2466,
@@ -4222,8 +4246,8 @@
           "p_home": 0.1837,
           "p_draw": 0.2466,
           "p_away": 0.5697,
-          "hours_before": 2281.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2262.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4236,8 +4260,8 @@
       "away_id": "Spartak Moscow",
       "home_name": "Akron Togliatti",
       "away_name": "Spartak Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2281.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2262.08,
       "stage": "T-72h+",
       "p_home": 0.1706,
       "p_draw": 0.2354,
@@ -4263,8 +4287,8 @@
           "p_home": 0.1706,
           "p_draw": 0.2354,
           "p_away": 0.5939,
-          "hours_before": 2281.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2262.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4277,8 +4301,8 @@
       "away_id": "Orenburg",
       "home_name": "Zenit",
       "away_name": "Orenburg",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2281.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2262.08,
       "stage": "T-72h+",
       "p_home": 0.7179,
       "p_draw": 0.196,
@@ -4304,8 +4328,8 @@
           "p_home": 0.7179,
           "p_draw": 0.196,
           "p_away": 0.0861,
-          "hours_before": 2281.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2262.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4318,8 +4342,8 @@
       "away_id": "Lokomotiv Moscow",
       "home_name": "Dynamo Moscow",
       "away_name": "Lokomotiv Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2449.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2430.08,
       "stage": "T-72h+",
       "p_home": 0.5447,
       "p_draw": 0.255,
@@ -4345,8 +4369,8 @@
           "p_home": 0.5447,
           "p_draw": 0.255,
           "p_away": 0.2003,
-          "hours_before": 2449.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2430.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4359,8 +4383,8 @@
       "away_id": "Akhmat Grozny",
       "home_name": "Spartak Moscow",
       "away_name": "Akhmat Grozny",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2449.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2430.08,
       "stage": "T-72h+",
       "p_home": 0.5942,
       "p_draw": 0.2566,
@@ -4386,8 +4410,8 @@
           "p_home": 0.5942,
           "p_draw": 0.2566,
           "p_away": 0.1492,
-          "hours_before": 2449.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2430.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4400,8 +4424,8 @@
       "away_id": "Krasnodar",
       "home_name": "Baltika",
       "away_name": "Krasnodar",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2449.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2430.08,
       "stage": "T-72h+",
       "p_home": 0.3244,
       "p_draw": 0.319,
@@ -4427,8 +4451,8 @@
           "p_home": 0.3244,
           "p_draw": 0.319,
           "p_away": 0.3567,
-          "hours_before": 2449.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2430.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4441,11 +4465,11 @@
       "away_id": "Krylya Sovetov",
       "home_name": "Orenburg",
       "away_name": "Krylya Sovetov",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2449.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2430.08,
       "stage": "T-72h+",
-      "p_home": 0.3775,
-      "p_draw": 0.3146,
+      "p_home": 0.3774,
+      "p_draw": 0.3147,
       "p_away": 0.3079,
       "extra": {
         "over25": 0.4028,
@@ -4465,11 +4489,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3775,
-          "p_draw": 0.3146,
+          "p_home": 0.3774,
+          "p_draw": 0.3147,
           "p_away": 0.3079,
-          "hours_before": 2449.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2430.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4482,8 +4506,8 @@
       "away_id": "Zenit",
       "home_name": "Rodina Moscow",
       "away_name": "Zenit",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2449.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2430.08,
       "stage": "T-72h+",
       "p_home": 0.1182,
       "p_draw": 0.195,
@@ -4491,7 +4515,7 @@
       "extra": {
         "over25": 0.6339,
         "xg_home": 0.908,
-        "xg_away": 2.358,
+        "xg_away": 2.359,
         "team_games": 18,
         "verdict_given": true,
         "verdict_reason": "",
@@ -4509,8 +4533,8 @@
           "p_home": 0.1182,
           "p_draw": 0.195,
           "p_away": 0.6868,
-          "hours_before": 2449.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2430.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4523,8 +4547,8 @@
       "away_id": "FK Rostov",
       "home_name": "Rubin Kazan",
       "away_name": "FK Rostov",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2449.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2430.08,
       "stage": "T-72h+",
       "p_home": 0.3821,
       "p_draw": 0.3389,
@@ -4550,8 +4574,8 @@
           "p_home": 0.3821,
           "p_draw": 0.3389,
           "p_away": 0.279,
-          "hours_before": 2449.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2430.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4564,8 +4588,8 @@
       "away_id": "Dynamo Makhachkala",
       "home_name": "Akron Togliatti",
       "away_name": "Dynamo Makhachkala",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2449.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2430.08,
       "stage": "T-72h+",
       "p_home": 0.4083,
       "p_draw": 0.2856,
@@ -4591,8 +4615,8 @@
           "p_home": 0.4083,
           "p_draw": 0.2856,
           "p_away": 0.3062,
-          "hours_before": 2449.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2430.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4605,12 +4629,12 @@
       "away_id": "CSKA Moscow",
       "home_name": "Fakel Voronezh",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2449.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2430.08,
       "stage": "T-72h+",
-      "p_home": 0.2128,
+      "p_home": 0.2127,
       "p_draw": 0.3093,
-      "p_away": 0.4779,
+      "p_away": 0.478,
       "extra": {
         "over25": 0.3726,
         "xg_home": 0.825,
@@ -4629,11 +4653,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2128,
+          "p_home": 0.2127,
           "p_draw": 0.3093,
-          "p_away": 0.4779,
-          "hours_before": 2449.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "p_away": 0.478,
+          "hours_before": 2430.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4646,15 +4670,15 @@
       "away_id": "Akhmat Grozny",
       "home_name": "Krylya Sovetov",
       "away_name": "Akhmat Grozny",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2617.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2598.08,
       "stage": "T-72h+",
       "p_home": 0.3866,
       "p_draw": 0.3028,
       "p_away": 0.3106,
       "extra": {
         "over25": 0.444,
-        "xg_home": 1.306,
+        "xg_home": 1.305,
         "xg_away": 1.147,
         "team_games": 352,
         "verdict_given": false,
@@ -4673,8 +4697,8 @@
           "p_home": 0.3866,
           "p_draw": 0.3028,
           "p_away": 0.3106,
-          "hours_before": 2617.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2598.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4687,8 +4711,8 @@
       "away_id": "Baltika",
       "home_name": "Dynamo Makhachkala",
       "away_name": "Baltika",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2617.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2598.08,
       "stage": "T-72h+",
       "p_home": 0.2332,
       "p_draw": 0.3316,
@@ -4714,8 +4738,8 @@
           "p_home": 0.2332,
           "p_draw": 0.3316,
           "p_away": 0.4352,
-          "hours_before": 2617.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2598.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4728,8 +4752,8 @@
       "away_id": "Rodina Moscow",
       "home_name": "FK Rostov",
       "away_name": "Rodina Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2617.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2598.08,
       "stage": "T-72h+",
       "p_home": 0.5764,
       "p_draw": 0.2593,
@@ -4755,8 +4779,8 @@
           "p_home": 0.5764,
           "p_draw": 0.2593,
           "p_away": 0.1643,
-          "hours_before": 2617.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2598.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4769,11 +4793,11 @@
       "away_id": "Fakel Voronezh",
       "home_name": "Lokomotiv Moscow",
       "away_name": "Fakel Voronezh",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2617.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2598.08,
       "stage": "T-72h+",
       "p_home": 0.5706,
-      "p_draw": 0.2783,
+      "p_draw": 0.2784,
       "p_away": 0.1511,
       "extra": {
         "over25": 0.3979,
@@ -4794,10 +4818,10 @@
         {
           "stage": "T-72h+",
           "p_home": 0.5706,
-          "p_draw": 0.2783,
+          "p_draw": 0.2784,
           "p_away": 0.1511,
-          "hours_before": 2617.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2598.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4810,8 +4834,8 @@
       "away_id": "Dynamo Moscow",
       "home_name": "Krasnodar",
       "away_name": "Dynamo Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2617.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2598.08,
       "stage": "T-72h+",
       "p_home": 0.4633,
       "p_draw": 0.2708,
@@ -4837,8 +4861,8 @@
           "p_home": 0.4633,
           "p_draw": 0.2708,
           "p_away": 0.2659,
-          "hours_before": 2617.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2598.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4851,8 +4875,8 @@
       "away_id": "Orenburg",
       "home_name": "CSKA Moscow",
       "away_name": "Orenburg",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2617.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2598.08,
       "stage": "T-72h+",
       "p_home": 0.5438,
       "p_draw": 0.2751,
@@ -4878,8 +4902,8 @@
           "p_home": 0.5438,
           "p_draw": 0.2751,
           "p_away": 0.1811,
-          "hours_before": 2617.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2598.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4892,8 +4916,8 @@
       "away_id": "Spartak Moscow",
       "home_name": "Rubin Kazan",
       "away_name": "Spartak Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2617.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2598.08,
       "stage": "T-72h+",
       "p_home": 0.2812,
       "p_draw": 0.3196,
@@ -4919,8 +4943,8 @@
           "p_home": 0.2812,
           "p_draw": 0.3196,
           "p_away": 0.3992,
-          "hours_before": 2617.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2598.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4933,8 +4957,8 @@
       "away_id": "Akron Togliatti",
       "home_name": "Zenit",
       "away_name": "Akron Togliatti",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2617.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2598.08,
       "stage": "T-72h+",
       "p_home": 0.8116,
       "p_draw": 0.1284,
@@ -4960,8 +4984,8 @@
           "p_home": 0.8116,
           "p_draw": 0.1284,
           "p_away": 0.06,
-          "hours_before": 2617.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2598.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -4974,10 +4998,10 @@
       "away_id": "Baltika",
       "home_name": "Dynamo Moscow",
       "away_name": "Baltika",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2953.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2934.08,
       "stage": "T-72h+",
-      "p_home": 0.4425,
+      "p_home": 0.4424,
       "p_draw": 0.3178,
       "p_away": 0.2397,
       "extra": {
@@ -4998,11 +5022,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4425,
+          "p_home": 0.4424,
           "p_draw": 0.3178,
           "p_away": 0.2397,
-          "hours_before": 2953.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2934.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5015,8 +5039,8 @@
       "away_id": "Dynamo Makhachkala",
       "home_name": "Spartak Moscow",
       "away_name": "Dynamo Makhachkala",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2953.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2934.08,
       "stage": "T-72h+",
       "p_home": 0.6762,
       "p_draw": 0.2176,
@@ -5042,8 +5066,8 @@
           "p_home": 0.6762,
           "p_draw": 0.2176,
           "p_away": 0.1062,
-          "hours_before": 2953.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2934.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5056,8 +5080,8 @@
       "away_id": "Zenit",
       "home_name": "FK Rostov",
       "away_name": "Zenit",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2953.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2934.08,
       "stage": "T-72h+",
       "p_home": 0.2313,
       "p_draw": 0.2851,
@@ -5083,8 +5107,8 @@
           "p_home": 0.2313,
           "p_draw": 0.2851,
           "p_away": 0.4836,
-          "hours_before": 2953.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2934.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5097,10 +5121,10 @@
       "away_id": "Rubin Kazan",
       "home_name": "Orenburg",
       "away_name": "Rubin Kazan",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2953.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2934.08,
       "stage": "T-72h+",
-      "p_home": 0.2913,
+      "p_home": 0.2912,
       "p_draw": 0.3476,
       "p_away": 0.3612,
       "extra": {
@@ -5121,11 +5145,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2913,
+          "p_home": 0.2912,
           "p_draw": 0.3476,
           "p_away": 0.3612,
-          "hours_before": 2953.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2934.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5138,12 +5162,12 @@
       "away_id": "Fakel Voronezh",
       "home_name": "Akhmat Grozny",
       "away_name": "Fakel Voronezh",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2953.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2934.08,
       "stage": "T-72h+",
       "p_home": 0.4965,
       "p_draw": 0.3234,
-      "p_away": 0.1802,
+      "p_away": 0.1801,
       "extra": {
         "over25": 0.3067,
         "xg_home": 1.273,
@@ -5164,9 +5188,9 @@
           "stage": "T-72h+",
           "p_home": 0.4965,
           "p_draw": 0.3234,
-          "p_away": 0.1802,
-          "hours_before": 2953.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "p_away": 0.1801,
+          "hours_before": 2934.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5179,8 +5203,8 @@
       "away_id": "Krasnodar",
       "home_name": "CSKA Moscow",
       "away_name": "Krasnodar",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2953.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2934.08,
       "stage": "T-72h+",
       "p_home": 0.32,
       "p_draw": 0.2716,
@@ -5206,8 +5230,8 @@
           "p_home": 0.32,
           "p_draw": 0.2716,
           "p_away": 0.4084,
-          "hours_before": 2953.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2934.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5220,10 +5244,10 @@
       "away_id": "Krylya Sovetov",
       "home_name": "Rodina Moscow",
       "away_name": "Krylya Sovetov",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2953.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2934.08,
       "stage": "T-72h+",
-      "p_home": 0.3475,
+      "p_home": 0.3474,
       "p_draw": 0.2806,
       "p_away": 0.3719,
       "extra": {
@@ -5244,11 +5268,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3475,
+          "p_home": 0.3474,
           "p_draw": 0.2806,
           "p_away": 0.3719,
-          "hours_before": 2953.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2934.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5261,8 +5285,8 @@
       "away_id": "Lokomotiv Moscow",
       "home_name": "Akron Togliatti",
       "away_name": "Lokomotiv Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 2953.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 2934.08,
       "stage": "T-72h+",
       "p_home": 0.2856,
       "p_draw": 0.263,
@@ -5288,8 +5312,8 @@
           "p_home": 0.2856,
           "p_draw": 0.263,
           "p_away": 0.4514,
-          "hours_before": 2953.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 2934.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5302,8 +5326,8 @@
       "away_id": "FK Rostov",
       "home_name": "Krylya Sovetov",
       "away_name": "FK Rostov",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3121.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3102.08,
       "stage": "T-72h+",
       "p_home": 0.3275,
       "p_draw": 0.3091,
@@ -5329,8 +5353,8 @@
           "p_home": 0.3275,
           "p_draw": 0.3091,
           "p_away": 0.3634,
-          "hours_before": 3121.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3102.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5343,10 +5367,10 @@
       "away_id": "Rubin Kazan",
       "home_name": "Dynamo Makhachkala",
       "away_name": "Rubin Kazan",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3121.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3102.08,
       "stage": "T-72h+",
-      "p_home": 0.2761,
+      "p_home": 0.276,
       "p_draw": 0.3287,
       "p_away": 0.3952,
       "extra": {
@@ -5367,11 +5391,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2761,
+          "p_home": 0.276,
           "p_draw": 0.3287,
           "p_away": 0.3952,
-          "hours_before": 3121.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3102.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5384,8 +5408,8 @@
       "away_id": "CSKA Moscow",
       "home_name": "Baltika",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3121.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3102.08,
       "stage": "T-72h+",
       "p_home": 0.4222,
       "p_draw": 0.3152,
@@ -5411,8 +5435,8 @@
           "p_home": 0.4222,
           "p_draw": 0.3152,
           "p_away": 0.2625,
-          "hours_before": 3121.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3102.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5425,8 +5449,8 @@
       "away_id": "Spartak Moscow",
       "home_name": "Orenburg",
       "away_name": "Spartak Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3121.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3102.08,
       "stage": "T-72h+",
       "p_home": 0.1995,
       "p_draw": 0.2971,
@@ -5452,8 +5476,8 @@
           "p_home": 0.1995,
           "p_draw": 0.2971,
           "p_away": 0.5034,
-          "hours_before": 3121.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3102.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5466,10 +5490,10 @@
       "away_id": "Zenit",
       "home_name": "Lokomotiv Moscow",
       "away_name": "Zenit",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3121.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3102.08,
       "stage": "T-72h+",
-      "p_home": 0.2266,
+      "p_home": 0.2265,
       "p_draw": 0.2541,
       "p_away": 0.5194,
       "extra": {
@@ -5490,11 +5514,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2266,
+          "p_home": 0.2265,
           "p_draw": 0.2541,
           "p_away": 0.5194,
-          "hours_before": 3121.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3102.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5507,8 +5531,8 @@
       "away_id": "Rodina Moscow",
       "home_name": "Krasnodar",
       "away_name": "Rodina Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3121.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3102.08,
       "stage": "T-72h+",
       "p_home": 0.7492,
       "p_draw": 0.1651,
@@ -5516,7 +5540,7 @@
       "extra": {
         "over25": 0.6666,
         "xg_home": 2.614,
-        "xg_away": 0.819,
+        "xg_away": 0.82,
         "team_games": 18,
         "verdict_given": true,
         "verdict_reason": "",
@@ -5534,8 +5558,8 @@
           "p_home": 0.7492,
           "p_draw": 0.1651,
           "p_away": 0.0857,
-          "hours_before": 3121.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3102.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5548,11 +5572,11 @@
       "away_id": "Dynamo Moscow",
       "home_name": "Akhmat Grozny",
       "away_name": "Dynamo Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3121.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3102.08,
       "stage": "T-72h+",
       "p_home": 0.2622,
-      "p_draw": 0.299,
+      "p_draw": 0.2991,
       "p_away": 0.4387,
       "extra": {
         "over25": 0.4385,
@@ -5573,10 +5597,10 @@
         {
           "stage": "T-72h+",
           "p_home": 0.2622,
-          "p_draw": 0.299,
+          "p_draw": 0.2991,
           "p_away": 0.4387,
-          "hours_before": 3121.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3102.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5589,8 +5613,8 @@
       "away_id": "Akron Togliatti",
       "home_name": "Fakel Voronezh",
       "away_name": "Akron Togliatti",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3121.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3102.08,
       "stage": "T-72h+",
       "p_home": 0.3604,
       "p_draw": 0.3208,
@@ -5616,8 +5640,8 @@
           "p_home": 0.3604,
           "p_draw": 0.3208,
           "p_away": 0.3188,
-          "hours_before": 3121.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3102.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5630,11 +5654,11 @@
       "away_id": "Fakel Voronezh",
       "home_name": "Dynamo Moscow",
       "away_name": "Fakel Voronezh",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3289.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3270.08,
       "stage": "T-72h+",
       "p_home": 0.6652,
-      "p_draw": 0.2371,
+      "p_draw": 0.2372,
       "p_away": 0.0977,
       "extra": {
         "over25": 0.4265,
@@ -5655,10 +5679,10 @@
         {
           "stage": "T-72h+",
           "p_home": 0.6652,
-          "p_draw": 0.2371,
+          "p_draw": 0.2372,
           "p_away": 0.0977,
-          "hours_before": 3289.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3270.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5671,11 +5695,11 @@
       "away_id": "CSKA Moscow",
       "home_name": "Spartak Moscow",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3289.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3270.08,
       "stage": "T-72h+",
       "p_home": 0.534,
-      "p_draw": 0.2606,
+      "p_draw": 0.2607,
       "p_away": 0.2054,
       "extra": {
         "over25": 0.5283,
@@ -5696,10 +5720,10 @@
         {
           "stage": "T-72h+",
           "p_home": 0.534,
-          "p_draw": 0.2606,
+          "p_draw": 0.2607,
           "p_away": 0.2054,
-          "hours_before": 3289.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3270.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5712,10 +5736,10 @@
       "away_id": "Akhmat Grozny",
       "home_name": "FK Rostov",
       "away_name": "Akhmat Grozny",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3289.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3270.08,
       "stage": "T-72h+",
-      "p_home": 0.4495,
+      "p_home": 0.4494,
       "p_draw": 0.3165,
       "p_away": 0.234,
       "extra": {
@@ -5736,11 +5760,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4495,
+          "p_home": 0.4494,
           "p_draw": 0.3165,
           "p_away": 0.234,
-          "hours_before": 3289.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3270.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5753,8 +5777,8 @@
       "away_id": "Orenburg",
       "home_name": "Lokomotiv Moscow",
       "away_name": "Orenburg",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3289.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3270.08,
       "stage": "T-72h+",
       "p_home": 0.5084,
       "p_draw": 0.2873,
@@ -5780,8 +5804,8 @@
           "p_home": 0.5084,
           "p_draw": 0.2873,
           "p_away": 0.2043,
-          "hours_before": 3289.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3270.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5794,8 +5818,8 @@
       "away_id": "Dynamo Makhachkala",
       "home_name": "Rodina Moscow",
       "away_name": "Dynamo Makhachkala",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3289.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3270.08,
       "stage": "T-72h+",
       "p_home": 0.3929,
       "p_draw": 0.2954,
@@ -5821,8 +5845,8 @@
           "p_home": 0.3929,
           "p_draw": 0.2954,
           "p_away": 0.3116,
-          "hours_before": 3289.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3270.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5835,8 +5859,8 @@
       "away_id": "Baltika",
       "home_name": "Rubin Kazan",
       "away_name": "Baltika",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3289.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3270.08,
       "stage": "T-72h+",
       "p_home": 0.3296,
       "p_draw": 0.3605,
@@ -5862,8 +5886,8 @@
           "p_home": 0.3296,
           "p_draw": 0.3605,
           "p_away": 0.31,
-          "hours_before": 3289.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3270.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5876,8 +5900,8 @@
       "away_id": "Krasnodar",
       "home_name": "Akron Togliatti",
       "away_name": "Krasnodar",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3289.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3270.08,
       "stage": "T-72h+",
       "p_home": 0.1658,
       "p_draw": 0.2181,
@@ -5903,8 +5927,8 @@
           "p_home": 0.1658,
           "p_draw": 0.2181,
           "p_away": 0.616,
-          "hours_before": 3289.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3270.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5917,8 +5941,8 @@
       "away_id": "Krylya Sovetov",
       "home_name": "Zenit",
       "away_name": "Krylya Sovetov",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3289.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3270.08,
       "stage": "T-72h+",
       "p_home": 0.7349,
       "p_draw": 0.1738,
@@ -5944,8 +5968,8 @@
           "p_home": 0.7349,
           "p_draw": 0.1738,
           "p_away": 0.0913,
-          "hours_before": 3289.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3270.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5958,8 +5982,8 @@
       "away_id": "Krylya Sovetov",
       "home_name": "Baltika",
       "away_name": "Krylya Sovetov",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3457.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3438.08,
       "stage": "T-72h+",
       "p_home": 0.525,
       "p_draw": 0.2921,
@@ -5985,8 +6009,8 @@
           "p_home": 0.525,
           "p_draw": 0.2921,
           "p_away": 0.1829,
-          "hours_before": 3457.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3438.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -5999,14 +6023,14 @@
       "away_id": "Fakel Voronezh",
       "home_name": "Orenburg",
       "away_name": "Fakel Voronezh",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3457.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3438.08,
       "stage": "T-72h+",
-      "p_home": 0.4378,
-      "p_draw": 0.3514,
+      "p_home": 0.4377,
+      "p_draw": 0.3515,
       "p_away": 0.2108,
       "extra": {
-        "over25": 0.2622,
+        "over25": 0.2621,
         "xg_home": 1.095,
         "xg_away": 0.678,
         "team_games": 108,
@@ -6023,11 +6047,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4378,
-          "p_draw": 0.3514,
+          "p_home": 0.4377,
+          "p_draw": 0.3515,
           "p_away": 0.2108,
-          "hours_before": 3457.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3438.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6040,8 +6064,8 @@
       "away_id": "Dynamo Makhachkala",
       "home_name": "Krasnodar",
       "away_name": "Dynamo Makhachkala",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3457.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3438.08,
       "stage": "T-72h+",
       "p_home": 0.7004,
       "p_draw": 0.1984,
@@ -6067,8 +6091,8 @@
           "p_home": 0.7004,
           "p_draw": 0.1984,
           "p_away": 0.1012,
-          "hours_before": 3457.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3438.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6081,8 +6105,8 @@
       "away_id": "Zenit",
       "home_name": "Akhmat Grozny",
       "away_name": "Zenit",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3457.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3438.08,
       "stage": "T-72h+",
       "p_home": 0.187,
       "p_draw": 0.2623,
@@ -6108,8 +6132,8 @@
           "p_home": 0.187,
           "p_draw": 0.2623,
           "p_away": 0.5507,
-          "hours_before": 3457.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3438.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6122,11 +6146,11 @@
       "away_id": "Dynamo Moscow",
       "home_name": "CSKA Moscow",
       "away_name": "Dynamo Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3457.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3438.08,
       "stage": "T-72h+",
       "p_home": 0.3476,
-      "p_draw": 0.2833,
+      "p_draw": 0.2834,
       "p_away": 0.3691,
       "extra": {
         "over25": 0.5219,
@@ -6147,10 +6171,10 @@
         {
           "stage": "T-72h+",
           "p_home": 0.3476,
-          "p_draw": 0.2833,
+          "p_draw": 0.2834,
           "p_away": 0.3691,
-          "hours_before": 3457.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3438.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6163,14 +6187,14 @@
       "away_id": "Spartak Moscow",
       "home_name": "Rodina Moscow",
       "away_name": "Spartak Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3457.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3438.08,
       "stage": "T-72h+",
       "p_home": 0.165,
       "p_draw": 0.2415,
       "p_away": 0.5935,
       "extra": {
-        "over25": 0.5452,
+        "over25": 0.5453,
         "xg_home": 0.935,
         "xg_away": 1.927,
         "team_games": 18,
@@ -6190,8 +6214,8 @@
           "p_home": 0.165,
           "p_draw": 0.2415,
           "p_away": 0.5935,
-          "hours_before": 3457.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3438.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6204,8 +6228,8 @@
       "away_id": "Lokomotiv Moscow",
       "home_name": "Rubin Kazan",
       "away_name": "Lokomotiv Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3457.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3438.08,
       "stage": "T-72h+",
       "p_home": 0.4106,
       "p_draw": 0.3081,
@@ -6231,8 +6255,8 @@
           "p_home": 0.4106,
           "p_draw": 0.3081,
           "p_away": 0.2812,
-          "hours_before": 3457.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3438.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6245,8 +6269,8 @@
       "away_id": "FK Rostov",
       "home_name": "Akron Togliatti",
       "away_name": "FK Rostov",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3457.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3438.08,
       "stage": "T-72h+",
       "p_home": 0.271,
       "p_draw": 0.2893,
@@ -6272,8 +6296,8 @@
           "p_home": 0.271,
           "p_draw": 0.2893,
           "p_away": 0.4398,
-          "hours_before": 3457.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3438.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6286,10 +6310,10 @@
       "away_id": "Akron Togliatti",
       "home_name": "Dynamo Moscow",
       "away_name": "Akron Togliatti",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3625.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3606.08,
       "stage": "T-72h+",
-      "p_home": 0.7083,
+      "p_home": 0.7082,
       "p_draw": 0.1858,
       "p_away": 0.106,
       "extra": {
@@ -6310,11 +6334,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.7083,
+          "p_home": 0.7082,
           "p_draw": 0.1858,
           "p_away": 0.106,
-          "hours_before": 3625.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3606.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6327,8 +6351,8 @@
       "away_id": "Baltika",
       "home_name": "Spartak Moscow",
       "away_name": "Baltika",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3625.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3606.08,
       "stage": "T-72h+",
       "p_home": 0.4639,
       "p_draw": 0.3168,
@@ -6354,8 +6378,8 @@
           "p_home": 0.4639,
           "p_draw": 0.3168,
           "p_away": 0.2193,
-          "hours_before": 3625.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3606.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6368,8 +6392,8 @@
       "away_id": "CSKA Moscow",
       "home_name": "Krylya Sovetov",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3625.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3606.08,
       "stage": "T-72h+",
       "p_home": 0.3158,
       "p_draw": 0.2784,
@@ -6395,8 +6419,8 @@
           "p_home": 0.3158,
           "p_draw": 0.2784,
           "p_away": 0.4058,
-          "hours_before": 3625.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3606.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6409,8 +6433,8 @@
       "away_id": "Akhmat Grozny",
       "home_name": "Dynamo Makhachkala",
       "away_name": "Akhmat Grozny",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3625.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3606.08,
       "stage": "T-72h+",
       "p_home": 0.327,
       "p_draw": 0.3212,
@@ -6436,8 +6460,8 @@
           "p_home": 0.327,
           "p_draw": 0.3212,
           "p_away": 0.3517,
-          "hours_before": 3625.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3606.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6450,8 +6474,8 @@
       "away_id": "Orenburg",
       "home_name": "FK Rostov",
       "away_name": "Orenburg",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3625.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3606.08,
       "stage": "T-72h+",
       "p_home": 0.4882,
       "p_draw": 0.3158,
@@ -6477,8 +6501,8 @@
           "p_home": 0.4882,
           "p_draw": 0.3158,
           "p_away": 0.196,
-          "hours_before": 3625.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3606.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6491,8 +6515,8 @@
       "away_id": "Rodina Moscow",
       "home_name": "Lokomotiv Moscow",
       "away_name": "Rodina Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3625.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3606.08,
       "stage": "T-72h+",
       "p_home": 0.5993,
       "p_draw": 0.2326,
@@ -6518,8 +6542,8 @@
           "p_home": 0.5993,
           "p_draw": 0.2326,
           "p_away": 0.1681,
-          "hours_before": 3625.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3606.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6532,8 +6556,8 @@
       "away_id": "Krasnodar",
       "home_name": "Zenit",
       "away_name": "Krasnodar",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3625.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3606.08,
       "stage": "T-72h+",
       "p_home": 0.5117,
       "p_draw": 0.2525,
@@ -6559,8 +6583,8 @@
           "p_home": 0.5117,
           "p_draw": 0.2525,
           "p_away": 0.2358,
-          "hours_before": 3625.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3606.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6573,8 +6597,8 @@
       "away_id": "Rubin Kazan",
       "home_name": "Fakel Voronezh",
       "away_name": "Rubin Kazan",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3625.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3606.08,
       "stage": "T-72h+",
       "p_home": 0.2256,
       "p_draw": 0.356,
@@ -6600,8 +6624,8 @@
           "p_home": 0.2256,
           "p_draw": 0.356,
           "p_away": 0.4184,
-          "hours_before": 3625.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3606.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6614,8 +6638,8 @@
       "away_id": "FK Rostov",
       "home_name": "Dynamo Moscow",
       "away_name": "FK Rostov",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3793.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3774.08,
       "stage": "T-72h+",
       "p_home": 0.5066,
       "p_draw": 0.2874,
@@ -6641,8 +6665,8 @@
           "p_home": 0.5066,
           "p_draw": 0.2874,
           "p_away": 0.206,
-          "hours_before": 3793.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3774.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6655,15 +6679,15 @@
       "away_id": "Lokomotiv Moscow",
       "home_name": "Spartak Moscow",
       "away_name": "Lokomotiv Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3793.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3774.08,
       "stage": "T-72h+",
       "p_home": 0.5689,
-      "p_draw": 0.2506,
+      "p_draw": 0.2507,
       "p_away": 0.1805,
       "extra": {
         "over25": 0.5341,
-        "xg_home": 1.851,
+        "xg_home": 1.85,
         "xg_away": 0.965,
         "team_games": 436,
         "verdict_given": true,
@@ -6680,10 +6704,10 @@
         {
           "stage": "T-72h+",
           "p_home": 0.5689,
-          "p_draw": 0.2506,
+          "p_draw": 0.2507,
           "p_away": 0.1805,
-          "hours_before": 3793.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3774.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6696,8 +6720,8 @@
       "away_id": "Rubin Kazan",
       "home_name": "Krylya Sovetov",
       "away_name": "Rubin Kazan",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3793.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3774.08,
       "stage": "T-72h+",
       "p_home": 0.3284,
       "p_draw": 0.3154,
@@ -6723,8 +6747,8 @@
           "p_home": 0.3284,
           "p_draw": 0.3154,
           "p_away": 0.3562,
-          "hours_before": 3793.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3774.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6737,16 +6761,16 @@
       "away_id": "Zenit",
       "home_name": "Dynamo Makhachkala",
       "away_name": "Zenit",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3793.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3774.08,
       "stage": "T-72h+",
       "p_home": 0.1353,
       "p_draw": 0.2274,
-      "p_away": 0.6372,
+      "p_away": 0.6373,
       "extra": {
         "over25": 0.5447,
         "xg_home": 0.84,
-        "xg_away": 2.02,
+        "xg_away": 2.021,
         "team_games": 76,
         "verdict_given": true,
         "verdict_reason": "",
@@ -6763,9 +6787,9 @@
           "stage": "T-72h+",
           "p_home": 0.1353,
           "p_draw": 0.2274,
-          "p_away": 0.6372,
-          "hours_before": 3793.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "p_away": 0.6373,
+          "hours_before": 3774.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6778,12 +6802,12 @@
       "away_id": "Fakel Voronezh",
       "home_name": "Baltika",
       "away_name": "Fakel Voronezh",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3793.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3774.08,
       "stage": "T-72h+",
       "p_home": 0.5659,
       "p_draw": 0.3102,
-      "p_away": 0.124,
+      "p_away": 0.1239,
       "extra": {
         "over25": 0.2773,
         "xg_home": 1.337,
@@ -6804,9 +6828,9 @@
           "stage": "T-72h+",
           "p_home": 0.5659,
           "p_draw": 0.3102,
-          "p_away": 0.124,
-          "hours_before": 3793.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "p_away": 0.1239,
+          "hours_before": 3774.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6819,8 +6843,8 @@
       "away_id": "Orenburg",
       "home_name": "Krasnodar",
       "away_name": "Orenburg",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3793.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3774.08,
       "stage": "T-72h+",
       "p_home": 0.6551,
       "p_draw": 0.2278,
@@ -6846,8 +6870,8 @@
           "p_home": 0.6551,
           "p_draw": 0.2278,
           "p_away": 0.1171,
-          "hours_before": 3793.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3774.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6860,8 +6884,8 @@
       "away_id": "Akron Togliatti",
       "home_name": "CSKA Moscow",
       "away_name": "Akron Togliatti",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3793.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3774.08,
       "stage": "T-72h+",
       "p_home": 0.6379,
       "p_draw": 0.2121,
@@ -6887,8 +6911,8 @@
           "p_home": 0.6379,
           "p_draw": 0.2121,
           "p_away": 0.1501,
-          "hours_before": 3793.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3774.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6901,12 +6925,12 @@
       "away_id": "Akhmat Grozny",
       "home_name": "Rodina Moscow",
       "away_name": "Akhmat Grozny",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3793.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3774.08,
       "stage": "T-72h+",
-      "p_home": 0.3146,
+      "p_home": 0.3145,
       "p_draw": 0.2994,
-      "p_away": 0.386,
+      "p_away": 0.3861,
       "extra": {
         "over25": 0.457,
         "xg_home": 1.177,
@@ -6925,11 +6949,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3146,
+          "p_home": 0.3145,
           "p_draw": 0.2994,
-          "p_away": 0.386,
-          "hours_before": 3793.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "p_away": 0.3861,
+          "hours_before": 3774.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6942,10 +6966,10 @@
       "away_id": "Dynamo Makhachkala",
       "home_name": "FK Rostov",
       "away_name": "Dynamo Makhachkala",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3961.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3942.08,
       "stage": "T-72h+",
-      "p_home": 0.5299,
+      "p_home": 0.5298,
       "p_draw": 0.2904,
       "p_away": 0.1798,
       "extra": {
@@ -6966,11 +6990,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5299,
+          "p_home": 0.5298,
           "p_draw": 0.2904,
           "p_away": 0.1798,
-          "hours_before": 3961.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3942.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -6983,11 +7007,11 @@
       "away_id": "Dynamo Moscow",
       "home_name": "Orenburg",
       "away_name": "Dynamo Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3961.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3942.08,
       "stage": "T-72h+",
       "p_home": 0.2191,
-      "p_draw": 0.2995,
+      "p_draw": 0.2996,
       "p_away": 0.4813,
       "extra": {
         "over25": 0.4076,
@@ -7008,10 +7032,10 @@
         {
           "stage": "T-72h+",
           "p_home": 0.2191,
-          "p_draw": 0.2995,
+          "p_draw": 0.2996,
           "p_away": 0.4813,
-          "hours_before": 3961.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3942.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7024,8 +7048,8 @@
       "away_id": "Baltika",
       "home_name": "Lokomotiv Moscow",
       "away_name": "Baltika",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3961.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3942.08,
       "stage": "T-72h+",
       "p_home": 0.3447,
       "p_draw": 0.3238,
@@ -7051,8 +7075,8 @@
           "p_home": 0.3447,
           "p_draw": 0.3238,
           "p_away": 0.3315,
-          "hours_before": 3961.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3942.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7065,8 +7089,8 @@
       "away_id": "Krasnodar",
       "home_name": "Akhmat Grozny",
       "away_name": "Krasnodar",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3961.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3942.08,
       "stage": "T-72h+",
       "p_home": 0.2381,
       "p_draw": 0.2818,
@@ -7092,8 +7116,8 @@
           "p_home": 0.2381,
           "p_draw": 0.2818,
           "p_away": 0.4801,
-          "hours_before": 3961.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3942.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7106,10 +7130,10 @@
       "away_id": "CSKA Moscow",
       "home_name": "Rubin Kazan",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3961.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3942.08,
       "stage": "T-72h+",
-      "p_home": 0.3789,
+      "p_home": 0.3788,
       "p_draw": 0.3103,
       "p_away": 0.3109,
       "extra": {
@@ -7130,11 +7154,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3789,
+          "p_home": 0.3788,
           "p_draw": 0.3103,
           "p_away": 0.3109,
-          "hours_before": 3961.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3942.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7147,14 +7171,14 @@
       "away_id": "Rodina Moscow",
       "home_name": "Akron Togliatti",
       "away_name": "Rodina Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3961.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3942.08,
       "stage": "T-72h+",
       "p_home": 0.4478,
       "p_draw": 0.2628,
       "p_away": 0.2894,
       "extra": {
-        "over25": 0.5862,
+        "over25": 0.5863,
         "xg_home": 1.703,
         "xg_away": 1.339,
         "team_games": 18,
@@ -7174,8 +7198,8 @@
           "p_home": 0.4478,
           "p_draw": 0.2628,
           "p_away": 0.2894,
-          "hours_before": 3961.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3942.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7188,8 +7212,8 @@
       "away_id": "Spartak Moscow",
       "home_name": "Zenit",
       "away_name": "Spartak Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3961.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3942.08,
       "stage": "T-72h+",
       "p_home": 0.503,
       "p_draw": 0.2663,
@@ -7215,8 +7239,8 @@
           "p_home": 0.503,
           "p_draw": 0.2663,
           "p_away": 0.2307,
-          "hours_before": 3961.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3942.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7229,10 +7253,10 @@
       "away_id": "Krylya Sovetov",
       "home_name": "Fakel Voronezh",
       "away_name": "Krylya Sovetov",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 3961.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 3942.08,
       "stage": "T-72h+",
-      "p_home": 0.295,
+      "p_home": 0.2949,
       "p_draw": 0.3327,
       "p_away": 0.3723,
       "extra": {
@@ -7253,11 +7277,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.295,
+          "p_home": 0.2949,
           "p_draw": 0.3327,
           "p_away": 0.3723,
-          "hours_before": 3961.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 3942.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7270,12 +7294,12 @@
       "away_id": "Zenit",
       "home_name": "Dynamo Moscow",
       "away_name": "Zenit",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 4129.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 4110.08,
       "stage": "T-72h+",
       "p_home": 0.3264,
       "p_draw": 0.2792,
-      "p_away": 0.3944,
+      "p_away": 0.3945,
       "extra": {
         "over25": 0.5353,
         "xg_home": 1.335,
@@ -7296,9 +7320,9 @@
           "stage": "T-72h+",
           "p_home": 0.3264,
           "p_draw": 0.2792,
-          "p_away": 0.3944,
-          "hours_before": 4129.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "p_away": 0.3945,
+          "hours_before": 4110.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7311,8 +7335,8 @@
       "away_id": "Krylya Sovetov",
       "home_name": "Spartak Moscow",
       "away_name": "Krylya Sovetov",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 4129.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 4110.08,
       "stage": "T-72h+",
       "p_home": 0.6448,
       "p_draw": 0.2233,
@@ -7338,8 +7362,8 @@
           "p_home": 0.6448,
           "p_draw": 0.2233,
           "p_away": 0.1319,
-          "hours_before": 4129.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 4110.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7352,8 +7376,8 @@
       "away_id": "Akhmat Grozny",
       "home_name": "Orenburg",
       "away_name": "Akhmat Grozny",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 4129.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 4110.08,
       "stage": "T-72h+",
       "p_home": 0.3424,
       "p_draw": 0.3371,
@@ -7379,8 +7403,8 @@
           "p_home": 0.3424,
           "p_draw": 0.3371,
           "p_away": 0.3206,
-          "hours_before": 4129.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 4110.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7393,8 +7417,8 @@
       "away_id": "FK Rostov",
       "home_name": "Lokomotiv Moscow",
       "away_name": "FK Rostov",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 4129.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 4110.08,
       "stage": "T-72h+",
       "p_home": 0.4013,
       "p_draw": 0.3036,
@@ -7420,8 +7444,8 @@
           "p_home": 0.4013,
           "p_draw": 0.3036,
           "p_away": 0.2951,
-          "hours_before": 4129.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 4110.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7434,8 +7458,8 @@
       "away_id": "Dynamo Makhachkala",
       "home_name": "CSKA Moscow",
       "away_name": "Dynamo Makhachkala",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 4129.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 4110.08,
       "stage": "T-72h+",
       "p_home": 0.5881,
       "p_draw": 0.249,
@@ -7461,8 +7485,8 @@
           "p_home": 0.5881,
           "p_draw": 0.249,
           "p_away": 0.1629,
-          "hours_before": 4129.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 4110.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7475,8 +7499,8 @@
       "away_id": "Rodina Moscow",
       "home_name": "Rubin Kazan",
       "away_name": "Rodina Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 4129.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 4110.08,
       "stage": "T-72h+",
       "p_home": 0.5654,
       "p_draw": 0.2675,
@@ -7502,8 +7526,8 @@
           "p_home": 0.5654,
           "p_draw": 0.2675,
           "p_away": 0.1671,
-          "hours_before": 4129.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 4110.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7516,8 +7540,8 @@
       "away_id": "Baltika",
       "home_name": "Akron Togliatti",
       "away_name": "Baltika",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 4129.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 4110.08,
       "stage": "T-72h+",
       "p_home": 0.2279,
       "p_draw": 0.2965,
@@ -7543,8 +7567,8 @@
           "p_home": 0.2279,
           "p_draw": 0.2965,
           "p_away": 0.4756,
-          "hours_before": 4129.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 4110.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7557,8 +7581,8 @@
       "away_id": "Krasnodar",
       "home_name": "Fakel Voronezh",
       "away_name": "Krasnodar",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 4129.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 4110.08,
       "stage": "T-72h+",
       "p_home": 0.1449,
       "p_draw": 0.269,
@@ -7584,8 +7608,8 @@
           "p_home": 0.1449,
           "p_draw": 0.269,
           "p_away": 0.5861,
-          "hours_before": 4129.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 4110.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7598,10 +7622,10 @@
       "away_id": "Akron Togliatti",
       "home_name": "Krylya Sovetov",
       "away_name": "Akron Togliatti",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 4273.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 4254.08,
       "stage": "T-72h+",
-      "p_home": 0.5114,
+      "p_home": 0.5113,
       "p_draw": 0.254,
       "p_away": 0.2347,
       "extra": {
@@ -7622,11 +7646,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5114,
+          "p_home": 0.5113,
           "p_draw": 0.254,
           "p_away": 0.2347,
-          "hours_before": 4273.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 4254.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7639,11 +7663,11 @@
       "away_id": "Dynamo Moscow",
       "home_name": "Dynamo Makhachkala",
       "away_name": "Dynamo Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 4273.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 4254.08,
       "stage": "T-72h+",
       "p_home": 0.2009,
-      "p_draw": 0.2758,
+      "p_draw": 0.2759,
       "p_away": 0.5232,
       "extra": {
         "over25": 0.4691,
@@ -7664,10 +7688,10 @@
         {
           "stage": "T-72h+",
           "p_home": 0.2009,
-          "p_draw": 0.2758,
+          "p_draw": 0.2759,
           "p_away": 0.5232,
-          "hours_before": 4273.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 4254.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7680,8 +7704,8 @@
       "away_id": "Spartak Moscow",
       "home_name": "FK Rostov",
       "away_name": "Spartak Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 4273.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 4254.08,
       "stage": "T-72h+",
       "p_home": 0.2865,
       "p_draw": 0.3138,
@@ -7707,8 +7731,8 @@
           "p_home": 0.2865,
           "p_draw": 0.3138,
           "p_away": 0.3997,
-          "hours_before": 4273.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 4254.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7721,11 +7745,11 @@
       "away_id": "Orenburg",
       "home_name": "Baltika",
       "away_name": "Orenburg",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 4273.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 4254.08,
       "stage": "T-72h+",
       "p_home": 0.5148,
-      "p_draw": 0.3198,
+      "p_draw": 0.3199,
       "p_away": 0.1653,
       "extra": {
         "over25": 0.3015,
@@ -7746,10 +7770,10 @@
         {
           "stage": "T-72h+",
           "p_home": 0.5148,
-          "p_draw": 0.3198,
+          "p_draw": 0.3199,
           "p_away": 0.1653,
-          "hours_before": 4273.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 4254.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7762,14 +7786,14 @@
       "away_id": "Lokomotiv Moscow",
       "home_name": "Krasnodar",
       "away_name": "Lokomotiv Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 4273.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 4254.08,
       "stage": "T-72h+",
-      "p_home": 0.5905,
+      "p_home": 0.5904,
       "p_draw": 0.2333,
       "p_away": 0.1763,
       "extra": {
-        "over25": 0.5937,
+        "over25": 0.5936,
         "xg_home": 2.032,
         "xg_away": 1.044,
         "team_games": 436,
@@ -7786,11 +7810,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5905,
+          "p_home": 0.5904,
           "p_draw": 0.2333,
           "p_away": 0.1763,
-          "hours_before": 4273.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 4254.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7803,11 +7827,11 @@
       "away_id": "Fakel Voronezh",
       "home_name": "Rodina Moscow",
       "away_name": "Fakel Voronezh",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 4273.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 4254.08,
       "stage": "T-72h+",
       "p_home": 0.4242,
-      "p_draw": 0.322,
+      "p_draw": 0.3221,
       "p_away": 0.2537,
       "extra": {
         "over25": 0.3608,
@@ -7828,10 +7852,10 @@
         {
           "stage": "T-72h+",
           "p_home": 0.4242,
-          "p_draw": 0.322,
+          "p_draw": 0.3221,
           "p_away": 0.2537,
-          "hours_before": 4273.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 4254.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7844,14 +7868,14 @@
       "away_id": "Rubin Kazan",
       "home_name": "Zenit",
       "away_name": "Rubin Kazan",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 4273.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 4254.08,
       "stage": "T-72h+",
       "p_home": 0.6153,
-      "p_draw": 0.2453,
+      "p_draw": 0.2454,
       "p_away": 0.1393,
       "extra": {
-        "over25": 0.4872,
+        "over25": 0.4871,
         "xg_home": 1.846,
         "xg_away": 0.776,
         "team_games": 406,
@@ -7869,10 +7893,10 @@
         {
           "stage": "T-72h+",
           "p_home": 0.6153,
-          "p_draw": 0.2453,
+          "p_draw": 0.2454,
           "p_away": 0.1393,
-          "hours_before": 4273.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 4254.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     },
@@ -7885,8 +7909,8 @@
       "away_id": "CSKA Moscow",
       "home_name": "Akhmat Grozny",
       "away_name": "CSKA Moscow",
-      "generated_at": "2026-12-01T22:34:56+00:00",
-      "hours_before": 4273.42,
+      "generated_at": "2026-12-02T17:54:54+00:00",
+      "hours_before": 4254.08,
       "stage": "T-72h+",
       "p_home": 0.3321,
       "p_draw": 0.3,
@@ -7912,8 +7936,8 @@
           "p_home": 0.3321,
           "p_draw": 0.3,
           "p_away": 0.3679,
-          "hours_before": 4273.42,
-          "generated_at": "2026-12-01T22:34:56+00:00"
+          "hours_before": 4254.08,
+          "generated_at": "2026-12-02T17:54:54+00:00"
         }
       ]
     }
