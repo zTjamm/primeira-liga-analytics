@@ -1,7 +1,7 @@
 {
   "league": "Единая лига ВТБ",
   "season": "2026/27",
-  "generated_at": "2026-12-03T19:30:45+00:00",
+  "generated_at": "2026-12-04T10:02:49+00:00",
   "history_matches": 548,
   "model": "лига: 80.8 очков на команду, дома +2.17, σ_разница=18.87, σ_тотал=17.35, сошёлся=True",
   "draws_possible": false,
@@ -37,7 +37,7 @@
       "sigma_margin": 18.87,
       "strength_home": 0.61,
       "strength_away": 6.84,
-      "hours_before": 22.0
+      "hours_before": 7.5
     },
     {
       "match_id": "1081896",
@@ -62,8 +62,8 @@
       "over_155": 0.6371,
       "sigma_margin": 18.87,
       "strength_home": -3.45,
-      "strength_away": 4.75,
-      "hours_before": 44.5
+      "strength_away": 4.74,
+      "hours_before": 30.0
     },
     {
       "match_id": "1081895",
@@ -89,7 +89,7 @@
       "sigma_margin": 18.87,
       "strength_home": -0.56,
       "strength_away": -7.39,
-      "hours_before": 41.0
+      "hours_before": 26.5
     },
     {
       "match_id": "1081897",
@@ -115,7 +115,7 @@
       "sigma_margin": 18.87,
       "strength_home": 5.07,
       "strength_away": 3.1,
-      "hours_before": 67.5
+      "hours_before": 53.0
     },
     {
       "match_id": "1081899",
@@ -141,7 +141,7 @@
       "sigma_margin": 18.87,
       "strength_home": -7.39,
       "strength_away": -3.45,
-      "hours_before": 142.5
+      "hours_before": 128.0
     },
     {
       "match_id": "1081900",
@@ -167,7 +167,7 @@
       "sigma_margin": 18.87,
       "strength_home": -1.86,
       "strength_away": 3.1,
-      "hours_before": 140.0
+      "hours_before": 125.5
     },
     {
       "match_id": "1081898",
@@ -193,7 +193,7 @@
       "sigma_margin": 18.87,
       "strength_home": -0.56,
       "strength_away": -1.17,
-      "hours_before": 137.0
+      "hours_before": 122.5
     },
     {
       "match_id": "1081902",
@@ -219,7 +219,7 @@
       "sigma_margin": 18.87,
       "strength_home": 3.1,
       "strength_away": 0.61,
-      "hours_before": 234.5
+      "hours_before": 220.0
     },
     {
       "match_id": "1081903",
@@ -233,11 +233,11 @@
       "away_id": "688",
       "home_name": "Самара",
       "away_name": "Енисей",
-      "p_home": 0.4033,
+      "p_home": 0.4034,
       "p_draw": 0.0,
-      "p_away": 0.5967,
+      "p_away": 0.5966,
       "prediction": "A",
-      "confidence": 0.5967,
+      "confidence": 0.5966,
       "exp_home_score": 80.3,
       "exp_away_score": 81.2,
       "exp_total": 161.6,
@@ -245,7 +245,7 @@
       "sigma_margin": 18.87,
       "strength_home": -7.39,
       "strength_away": -1.86,
-      "hours_before": 236.5
+      "hours_before": 222.0
     },
     {
       "match_id": "1081901",
@@ -271,7 +271,7 @@
       "sigma_margin": 18.87,
       "strength_home": 5.07,
       "strength_away": -3.45,
-      "hours_before": 238.5
+      "hours_before": 224.0
     },
     {
       "match_id": "1081904",
@@ -297,7 +297,7 @@
       "sigma_margin": 18.87,
       "strength_home": 5.07,
       "strength_away": -7.39,
-      "hours_before": 311.5
+      "hours_before": 297.0
     },
     {
       "match_id": "1081905",
@@ -323,7 +323,7 @@
       "sigma_margin": 18.87,
       "strength_home": -3.45,
       "strength_away": -1.86,
-      "hours_before": 310.5
+      "hours_before": 296.0
     },
     {
       "match_id": "1081906",
@@ -349,7 +349,7 @@
       "sigma_margin": 18.87,
       "strength_home": -1.17,
       "strength_away": 0.61,
-      "hours_before": 312.0
+      "hours_before": 297.5
     },
     {
       "match_id": "1081907",
@@ -373,9 +373,9 @@
       "exp_total": 161.6,
       "over_155": 0.6371,
       "sigma_margin": 18.87,
-      "strength_home": 4.75,
+      "strength_home": 4.74,
       "strength_away": 3.1,
-      "hours_before": 335.5
+      "hours_before": 321.0
     },
     {
       "match_id": "1081908",
@@ -401,7 +401,7 @@
       "sigma_margin": 18.87,
       "strength_home": 0.27,
       "strength_away": 6.84,
-      "hours_before": 381.5
+      "hours_before": 367.0
     },
     {
       "match_id": "1081846",
@@ -427,7 +427,7 @@
       "sigma_margin": 18.87,
       "strength_home": -1.17,
       "strength_away": -1.86,
-      "hours_before": 403.5
+      "hours_before": 389.0
     },
     {
       "match_id": "1081909",
@@ -441,11 +441,11 @@
       "away_id": "697",
       "home_name": "Уралмаш",
       "away_name": "УНИКС",
-      "p_home": 0.461,
+      "p_home": 0.4609,
       "p_draw": 0.0,
-      "p_away": 0.539,
+      "p_away": 0.5391,
       "prediction": "A",
-      "confidence": 0.539,
+      "confidence": 0.5391,
       "exp_home_score": 80.6,
       "exp_away_score": 81.0,
       "exp_total": 161.6,
@@ -453,7 +453,7 @@
       "sigma_margin": 18.87,
       "strength_home": 0.61,
       "strength_away": 5.07,
-      "hours_before": 402.5
+      "hours_before": 388.0
     },
     {
       "match_id": "1081910",
@@ -479,7 +479,7 @@
       "sigma_margin": 18.87,
       "strength_home": -3.45,
       "strength_away": 3.1,
-      "hours_before": 405.5
+      "hours_before": 391.0
     },
     {
       "match_id": "1081912",
@@ -505,7 +505,7 @@
       "sigma_margin": 18.87,
       "strength_home": 6.84,
       "strength_away": -7.39,
-      "hours_before": 455.5
+      "hours_before": 441.0
     },
     {
       "match_id": "1081911",
@@ -529,9 +529,9 @@
       "exp_total": 161.6,
       "over_155": 0.6371,
       "sigma_margin": 18.87,
-      "strength_home": 4.75,
+      "strength_home": 4.74,
       "strength_away": -0.56,
-      "hours_before": 456.0
+      "hours_before": 441.5
     },
     {
       "match_id": "1081913",
@@ -557,7 +557,7 @@
       "sigma_margin": 18.87,
       "strength_home": 0.27,
       "strength_away": -1.17,
-      "hours_before": 526.0
+      "hours_before": 511.5
     },
     {
       "match_id": "1081914",
@@ -583,7 +583,7 @@
       "sigma_margin": 18.87,
       "strength_home": -0.56,
       "strength_away": -1.86,
-      "hours_before": 545.0
+      "hours_before": 530.5
     },
     {
       "match_id": "1081915",
@@ -609,7 +609,7 @@
       "sigma_margin": 18.87,
       "strength_home": 5.07,
       "strength_away": 6.84,
-      "hours_before": 572.0
+      "hours_before": 557.5
     },
     {
       "match_id": "1081917",
@@ -634,8 +634,8 @@
       "over_155": 0.6371,
       "sigma_margin": 18.87,
       "strength_home": 0.61,
-      "strength_away": 4.75,
-      "hours_before": 746.5
+      "strength_away": 4.74,
+      "hours_before": 732.0
     },
     {
       "match_id": "1081918",
@@ -661,7 +661,7 @@
       "sigma_margin": 18.87,
       "strength_home": -0.56,
       "strength_away": 5.07,
-      "hours_before": 741.5
+      "hours_before": 727.0
     },
     {
       "match_id": "1081916",
@@ -687,7 +687,7 @@
       "sigma_margin": 18.87,
       "strength_home": 6.84,
       "strength_away": -1.17,
-      "hours_before": 748.5
+      "hours_before": 734.0
     },
     {
       "match_id": "1081919",
@@ -713,7 +713,7 @@
       "sigma_margin": 18.87,
       "strength_home": 0.27,
       "strength_away": -3.45,
-      "hours_before": 770.5
+      "hours_before": 756.0
     },
     {
       "match_id": "1081920",
@@ -739,7 +739,7 @@
       "sigma_margin": 18.87,
       "strength_home": 3.1,
       "strength_away": -7.39,
-      "hours_before": 772.5
+      "hours_before": 758.0
     },
     {
       "match_id": "1081921",
@@ -765,7 +765,7 @@
       "sigma_margin": 18.87,
       "strength_home": 0.61,
       "strength_away": -3.45,
-      "hours_before": 842.5
+      "hours_before": 828.0
     },
     {
       "match_id": "1081922",
@@ -790,8 +790,8 @@
       "over_155": 0.6371,
       "sigma_margin": 18.87,
       "strength_home": -1.86,
-      "strength_away": 4.75,
-      "hours_before": 864.5
+      "strength_away": 4.74,
+      "hours_before": 850.0
     },
     {
       "match_id": "1081923",
@@ -817,7 +817,7 @@
       "sigma_margin": 18.87,
       "strength_home": -0.56,
       "strength_away": 0.27,
-      "hours_before": 861.5
+      "hours_before": 847.0
     },
     {
       "match_id": "1081924",
@@ -843,7 +843,7 @@
       "sigma_margin": 18.87,
       "strength_home": 3.1,
       "strength_away": 6.84,
-      "hours_before": 868.5
+      "hours_before": 854.0
     },
     {
       "match_id": "1081925",
@@ -869,7 +869,7 @@
       "sigma_margin": 18.87,
       "strength_home": -1.17,
       "strength_away": 5.07,
-      "hours_before": 892.5
+      "hours_before": 878.0
     },
     {
       "match_id": "1081926",
@@ -883,11 +883,11 @@
       "away_id": "3059",
       "home_name": "Енисей",
       "away_name": "ПАРМА",
-      "p_home": 0.6627,
+      "p_home": 0.6626,
       "p_draw": 0.0,
-      "p_away": 0.3373,
+      "p_away": 0.3374,
       "prediction": "H",
-      "confidence": 0.6627,
+      "confidence": 0.6626,
       "exp_home_score": 81.6,
       "exp_away_score": 80.0,
       "exp_total": 161.6,
@@ -895,7 +895,7 @@
       "sigma_margin": 18.87,
       "strength_home": -1.86,
       "strength_away": 0.27,
-      "hours_before": 960.5
+      "hours_before": 946.0
     },
     {
       "match_id": "1081927",
@@ -921,7 +921,7 @@
       "sigma_margin": 18.87,
       "strength_home": -7.39,
       "strength_away": -1.17,
-      "hours_before": 987.5
+      "hours_before": 973.0
     },
     {
       "match_id": "1081929",
@@ -947,7 +947,7 @@
       "sigma_margin": 18.87,
       "strength_home": -3.45,
       "strength_away": 6.84,
-      "hours_before": 1035.5
+      "hours_before": 1021.0
     },
     {
       "match_id": "1081928",
@@ -971,9 +971,9 @@
       "exp_total": 161.6,
       "over_155": 0.6371,
       "sigma_margin": 18.87,
-      "strength_home": 4.75,
+      "strength_home": 4.74,
       "strength_away": 5.07,
-      "hours_before": 1036.5
+      "hours_before": 1022.0
     },
     {
       "match_id": "1081931",
@@ -999,7 +999,7 @@
       "sigma_margin": 18.87,
       "strength_home": 0.27,
       "strength_away": 0.61,
-      "hours_before": 1058.5
+      "hours_before": 1044.0
     },
     {
       "match_id": "1081930",
@@ -1025,7 +1025,7 @@
       "sigma_margin": 18.87,
       "strength_home": 3.1,
       "strength_away": -0.56,
-      "hours_before": 1060.5
+      "hours_before": 1046.0
     },
     {
       "match_id": "1081932",
@@ -1049,9 +1049,9 @@
       "exp_total": 161.6,
       "over_155": 0.6371,
       "sigma_margin": 18.87,
-      "strength_home": 4.75,
+      "strength_home": 4.74,
       "strength_away": -1.17,
-      "hours_before": 1108.5
+      "hours_before": 1094.0
     },
     {
       "match_id": "1081933",
@@ -1077,7 +1077,7 @@
       "sigma_margin": 18.87,
       "strength_home": 6.84,
       "strength_away": -1.86,
-      "hours_before": 1132.5
+      "hours_before": 1118.0
     },
     {
       "match_id": "1081934",
@@ -1091,11 +1091,11 @@
       "away_id": "2650",
       "home_name": "ПАРМА",
       "away_name": "Локомотив-Кубань",
-      "p_home": 0.6249,
+      "p_home": 0.6248,
       "p_draw": 0.0,
-      "p_away": 0.3751,
+      "p_away": 0.3752,
       "prediction": "H",
-      "confidence": 0.6249,
+      "confidence": 0.6248,
       "exp_home_score": 81.4,
       "exp_away_score": 80.2,
       "exp_total": 161.6,
@@ -1103,7 +1103,7 @@
       "sigma_margin": 18.87,
       "strength_home": 0.27,
       "strength_away": 3.1,
-      "hours_before": 1154.5
+      "hours_before": 1140.0
     },
     {
       "match_id": "1081935",
@@ -1129,7 +1129,7 @@
       "sigma_margin": 18.87,
       "strength_home": -3.45,
       "strength_away": -0.56,
-      "hours_before": 1179.5
+      "hours_before": 1165.0
     },
     {
       "match_id": "1081936",
@@ -1155,7 +1155,7 @@
       "sigma_margin": 18.87,
       "strength_home": 0.61,
       "strength_away": -7.39,
-      "hours_before": 1202.5
+      "hours_before": 1188.0
     },
     {
       "match_id": "1081939",
@@ -1181,7 +1181,7 @@
       "sigma_margin": 18.87,
       "strength_home": -1.86,
       "strength_away": 5.07,
-      "hours_before": 1224.5
+      "hours_before": 1210.0
     },
     {
       "match_id": "1081937",
@@ -1207,7 +1207,7 @@
       "sigma_margin": 18.87,
       "strength_home": -1.17,
       "strength_away": 3.1,
-      "hours_before": 1228.5
+      "hours_before": 1214.0
     },
     {
       "match_id": "1081938",
@@ -1231,9 +1231,9 @@
       "exp_total": 161.6,
       "over_155": 0.6371,
       "sigma_margin": 18.87,
-      "strength_home": 4.75,
+      "strength_home": 4.74,
       "strength_away": 6.84,
-      "hours_before": 1228.5
+      "hours_before": 1214.0
     },
     {
       "match_id": "1081941",
@@ -1259,7 +1259,7 @@
       "sigma_margin": 18.87,
       "strength_home": -7.39,
       "strength_away": 0.27,
-      "hours_before": 1299.5
+      "hours_before": 1285.0
     },
     {
       "match_id": "1081940",
@@ -1285,7 +1285,7 @@
       "sigma_margin": 18.87,
       "strength_home": -0.56,
       "strength_away": 0.61,
-      "hours_before": 1293.5
+      "hours_before": 1279.0
     }
   ]
 }
