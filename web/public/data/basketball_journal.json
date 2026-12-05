@@ -1,6 +1,6 @@
 {
   "sport": "basketball",
-  "generated_at": "2026-12-04T19:01:31+00:00",
+  "generated_at": "2026-12-05T01:46:55+00:00",
   "resolved": [
     {
       "key": "1081894",
@@ -3212,8 +3212,8 @@
           "p_home": 0.7437,
           "p_draw": 0.0,
           "p_away": 0.2563,
-          "hours_before": 380.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 373.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         },
         {
           "stage": "T-24h",
@@ -3234,9 +3234,9 @@
       "away_id": "2792",
       "home_name": "Динамо",
       "away_name": "Самара",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 17.5,
-      "stage": "T-24h",
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 10.7,
+      "stage": "T-6h",
       "p_home": 0.9111,
       "p_draw": 0.0,
       "p_away": 0.0889,
@@ -3267,6 +3267,14 @@
           "p_away": 0.0889,
           "hours_before": 17.5,
           "generated_at": "2026-12-04T19:01:31+00:00"
+        },
+        {
+          "stage": "T-6h",
+          "p_home": 0.9111,
+          "p_draw": 0.0,
+          "p_away": 0.0889,
+          "hours_before": 10.7,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3279,8 +3287,8 @@
       "away_id": "2994",
       "home_name": "Автодор",
       "away_name": "Зенит",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 21.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 14.2,
       "stage": "T-24h",
       "p_home": 0.3171,
       "p_draw": 0.0,
@@ -3310,8 +3318,8 @@
           "p_home": 0.3171,
           "p_draw": 0.0,
           "p_away": 0.6829,
-          "hours_before": 21.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 14.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3324,8 +3332,8 @@
       "away_id": "2650",
       "home_name": "УНИКС",
       "away_name": "Локомотив-Кубань",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 44.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 37.2,
       "stage": "T-24h",
       "p_home": 0.8018,
       "p_draw": 0.0,
@@ -3355,8 +3363,8 @@
           "p_home": 0.8018,
           "p_draw": 0.0,
           "p_away": 0.1982,
-          "hours_before": 44.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 37.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3369,8 +3377,8 @@
       "away_id": "2747",
       "home_name": "Динамо",
       "away_name": "МБА-МАИ",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 113.5,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 106.7,
       "stage": "T-72h+",
       "p_home": 0.7456,
       "p_draw": 0.0,
@@ -3392,8 +3400,8 @@
           "p_home": 0.7456,
           "p_draw": 0.0,
           "p_away": 0.2544,
-          "hours_before": 113.5,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 106.7,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3406,8 +3414,8 @@
       "away_id": "2650",
       "home_name": "Енисей",
       "away_name": "Локомотив-Кубань",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 116.5,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 109.7,
       "stage": "T-72h+",
       "p_home": 0.4883,
       "p_draw": 0.0,
@@ -3429,8 +3437,8 @@
           "p_home": 0.4883,
           "p_draw": 0.0,
           "p_away": 0.5117,
-          "hours_before": 116.5,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 109.7,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3443,8 +3451,8 @@
       "away_id": "682",
       "home_name": "Самара",
       "away_name": "Автодор",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 119.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 112.2,
       "stage": "T-72h+",
       "p_home": 0.4969,
       "p_draw": 0.0,
@@ -3466,8 +3474,8 @@
           "p_home": 0.4969,
           "p_draw": 0.0,
           "p_away": 0.5031,
-          "hours_before": 119.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 112.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3480,8 +3488,8 @@
       "away_id": "1390",
       "home_name": "Локомотив-Кубань",
       "away_name": "Уралмаш",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 211.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 204.2,
       "stage": "T-72h+",
       "p_home": 0.8036,
       "p_draw": 0.0,
@@ -3503,8 +3511,8 @@
           "p_home": 0.8036,
           "p_draw": 0.0,
           "p_away": 0.1964,
-          "hours_before": 211.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 204.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3517,8 +3525,8 @@
       "away_id": "688",
       "home_name": "Самара",
       "away_name": "Енисей",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 213.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 206.2,
       "stage": "T-72h+",
       "p_home": 0.3998,
       "p_draw": 0.0,
@@ -3540,8 +3548,8 @@
           "p_home": 0.3998,
           "p_draw": 0.0,
           "p_away": 0.6002,
-          "hours_before": 213.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 206.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3554,8 +3562,8 @@
       "away_id": "682",
       "home_name": "УНИКС",
       "away_name": "Автодор",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 215.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 208.2,
       "stage": "T-72h+",
       "p_home": 0.9475,
       "p_draw": 0.0,
@@ -3577,8 +3585,8 @@
           "p_home": 0.9475,
           "p_draw": 0.0,
           "p_away": 0.0525,
-          "hours_before": 215.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 208.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3591,8 +3599,8 @@
       "away_id": "688",
       "home_name": "Автодор",
       "away_name": "Енисей",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 287.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 280.2,
       "stage": "T-72h+",
       "p_home": 0.6781,
       "p_draw": 0.0,
@@ -3614,8 +3622,8 @@
           "p_home": 0.6781,
           "p_draw": 0.0,
           "p_away": 0.3219,
-          "hours_before": 287.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 280.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3628,8 +3636,8 @@
       "away_id": "2792",
       "home_name": "УНИКС",
       "away_name": "Самара",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 288.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 281.2,
       "stage": "T-72h+",
       "p_home": 0.9698,
       "p_draw": 0.0,
@@ -3651,8 +3659,8 @@
           "p_home": 0.9698,
           "p_draw": 0.0,
           "p_away": 0.0302,
-          "hours_before": 288.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 281.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3665,12 +3673,12 @@
       "away_id": "1390",
       "home_name": "МБА-МАИ",
       "away_name": "Уралмаш",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 288.5,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 281.7,
       "stage": "T-72h+",
-      "p_home": 0.5865,
+      "p_home": 0.5864,
       "p_draw": 0.0,
-      "p_away": 0.4135,
+      "p_away": 0.4136,
       "extra": {
         "exp_home_score": 81.2,
         "exp_away_score": 80.4,
@@ -3685,11 +3693,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5865,
+          "p_home": 0.5864,
           "p_draw": 0.0,
-          "p_away": 0.4135,
-          "hours_before": 288.5,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "p_away": 0.4136,
+          "hours_before": 281.7,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3702,8 +3710,8 @@
       "away_id": "2650",
       "home_name": "Зенит",
       "away_name": "Локомотив-Кубань",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 312.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 305.2,
       "stage": "T-72h+",
       "p_home": 0.7909,
       "p_draw": 0.0,
@@ -3725,8 +3733,8 @@
           "p_home": 0.7909,
           "p_draw": 0.0,
           "p_away": 0.2091,
-          "hours_before": 312.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 305.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3739,8 +3747,8 @@
       "away_id": "15",
       "home_name": "ПАРМА",
       "away_name": "ЦСКА",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 358.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 351.2,
       "stage": "T-72h+",
       "p_home": 0.4138,
       "p_draw": 0.0,
@@ -3762,8 +3770,8 @@
           "p_home": 0.4138,
           "p_draw": 0.0,
           "p_away": 0.5862,
-          "hours_before": 358.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 351.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3776,8 +3784,8 @@
       "away_id": "697",
       "home_name": "Уралмаш",
       "away_name": "УНИКС",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 379.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 372.2,
       "stage": "T-72h+",
       "p_home": 0.4402,
       "p_draw": 0.0,
@@ -3799,8 +3807,8 @@
           "p_home": 0.4402,
           "p_draw": 0.0,
           "p_away": 0.5598,
-          "hours_before": 379.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 372.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3813,8 +3821,8 @@
       "away_id": "2650",
       "home_name": "Автодор",
       "away_name": "Локомотив-Кубань",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 382.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 375.2,
       "stage": "T-72h+",
       "p_home": 0.4132,
       "p_draw": 0.0,
@@ -3836,8 +3844,8 @@
           "p_home": 0.4132,
           "p_draw": 0.0,
           "p_away": 0.5868,
-          "hours_before": 382.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 375.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3850,8 +3858,8 @@
       "away_id": "2792",
       "home_name": "ЦСКА",
       "away_name": "Самара",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 432.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 425.2,
       "stage": "T-72h+",
       "p_home": 0.9815,
       "p_draw": 0.0,
@@ -3873,8 +3881,8 @@
           "p_home": 0.9815,
           "p_draw": 0.0,
           "p_away": 0.0185,
-          "hours_before": 432.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 425.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3887,8 +3895,8 @@
       "away_id": "23358",
       "home_name": "Зенит",
       "away_name": "Динамо",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 432.5,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 425.7,
       "stage": "T-72h+",
       "p_home": 0.8975,
       "p_draw": 0.0,
@@ -3910,8 +3918,8 @@
           "p_home": 0.8975,
           "p_draw": 0.0,
           "p_away": 0.1025,
-          "hours_before": 432.5,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 425.7,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3924,12 +3932,12 @@
       "away_id": "2747",
       "home_name": "ПАРМА",
       "away_name": "МБА-МАИ",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 502.5,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 495.7,
       "stage": "T-72h+",
-      "p_home": 0.7866,
+      "p_home": 0.7865,
       "p_draw": 0.0,
-      "p_away": 0.2134,
+      "p_away": 0.2135,
       "extra": {
         "exp_home_score": 82.3,
         "exp_away_score": 79.3,
@@ -3944,11 +3952,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.7866,
+          "p_home": 0.7865,
           "p_draw": 0.0,
-          "p_away": 0.2134,
-          "hours_before": 502.5,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "p_away": 0.2135,
+          "hours_before": 495.7,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3961,8 +3969,8 @@
       "away_id": "688",
       "home_name": "Динамо",
       "away_name": "Енисей",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 521.5,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 514.7,
       "stage": "T-72h+",
       "p_home": 0.7955,
       "p_draw": 0.0,
@@ -3984,8 +3992,8 @@
           "p_home": 0.7955,
           "p_draw": 0.0,
           "p_away": 0.2045,
-          "hours_before": 521.5,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 514.7,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -3998,8 +4006,8 @@
       "away_id": "15",
       "home_name": "УНИКС",
       "away_name": "ЦСКА",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 548.5,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 541.7,
       "stage": "T-72h+",
       "p_home": 0.6361,
       "p_draw": 0.0,
@@ -4021,8 +4029,8 @@
           "p_home": 0.6361,
           "p_draw": 0.0,
           "p_away": 0.3639,
-          "hours_before": 548.5,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 541.7,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4035,8 +4043,8 @@
       "away_id": "697",
       "home_name": "Динамо",
       "away_name": "УНИКС",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 718.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 711.2,
       "stage": "T-72h+",
       "p_home": 0.4426,
       "p_draw": 0.0,
@@ -4058,8 +4066,8 @@
           "p_home": 0.4426,
           "p_draw": 0.0,
           "p_away": 0.5574,
-          "hours_before": 718.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 711.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4072,8 +4080,8 @@
       "away_id": "2994",
       "home_name": "Уралмаш",
       "away_name": "Зенит",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 723.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 716.2,
       "stage": "T-72h+",
       "p_home": 0.459,
       "p_draw": 0.0,
@@ -4095,8 +4103,8 @@
           "p_home": 0.459,
           "p_draw": 0.0,
           "p_away": 0.541,
-          "hours_before": 723.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 716.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4109,8 +4117,8 @@
       "away_id": "2747",
       "home_name": "ЦСКА",
       "away_name": "МБА-МАИ",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 725.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 718.2,
       "stage": "T-72h+",
       "p_home": 0.9377,
       "p_draw": 0.0,
@@ -4132,8 +4140,8 @@
           "p_home": 0.9377,
           "p_draw": 0.0,
           "p_away": 0.0623,
-          "hours_before": 725.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 718.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4146,8 +4154,8 @@
       "away_id": "682",
       "home_name": "ПАРМА",
       "away_name": "Автодор",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 747.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 740.2,
       "stage": "T-72h+",
       "p_home": 0.8789,
       "p_draw": 0.0,
@@ -4169,8 +4177,8 @@
           "p_home": 0.8789,
           "p_draw": 0.0,
           "p_away": 0.1211,
-          "hours_before": 747.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 740.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4183,8 +4191,8 @@
       "away_id": "2792",
       "home_name": "Локомотив-Кубань",
       "away_name": "Самара",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 749.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 742.2,
       "stage": "T-72h+",
       "p_home": 0.9568,
       "p_draw": 0.0,
@@ -4206,8 +4214,8 @@
           "p_home": 0.9568,
           "p_draw": 0.0,
           "p_away": 0.0432,
-          "hours_before": 749.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 742.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4220,8 +4228,8 @@
       "away_id": "682",
       "home_name": "Уралмаш",
       "away_name": "Автодор",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 819.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 812.2,
       "stage": "T-72h+",
       "p_home": 0.8511,
       "p_draw": 0.0,
@@ -4243,8 +4251,8 @@
           "p_home": 0.8511,
           "p_draw": 0.0,
           "p_away": 0.1489,
-          "hours_before": 819.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 812.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4257,8 +4265,8 @@
       "away_id": "3059",
       "home_name": "Динамо",
       "away_name": "ПАРМА",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 838.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 831.2,
       "stage": "T-72h+",
       "p_home": 0.7239,
       "p_draw": 0.0,
@@ -4280,8 +4288,8 @@
           "p_home": 0.7239,
           "p_draw": 0.0,
           "p_away": 0.2761,
-          "hours_before": 838.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 831.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4294,8 +4302,8 @@
       "away_id": "2994",
       "home_name": "Енисей",
       "away_name": "Зенит",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 841.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 834.2,
       "stage": "T-72h+",
       "p_home": 0.3862,
       "p_draw": 0.0,
@@ -4317,8 +4325,8 @@
           "p_home": 0.3862,
           "p_draw": 0.0,
           "p_away": 0.6138,
-          "hours_before": 841.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 834.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4331,8 +4339,8 @@
       "away_id": "15",
       "home_name": "Локомотив-Кубань",
       "away_name": "ЦСКА",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 845.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 838.2,
       "stage": "T-72h+",
       "p_home": 0.5473,
       "p_draw": 0.0,
@@ -4354,8 +4362,8 @@
           "p_home": 0.5473,
           "p_draw": 0.0,
           "p_away": 0.4527,
-          "hours_before": 845.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 838.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4368,8 +4376,8 @@
       "away_id": "697",
       "home_name": "МБА-МАИ",
       "away_name": "УНИКС",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 869.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 862.2,
       "stage": "T-72h+",
       "p_home": 0.3721,
       "p_draw": 0.0,
@@ -4391,8 +4399,8 @@
           "p_home": 0.3721,
           "p_draw": 0.0,
           "p_away": 0.6279,
-          "hours_before": 869.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 862.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4405,8 +4413,8 @@
       "away_id": "3059",
       "home_name": "Енисей",
       "away_name": "ПАРМА",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 937.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 930.2,
       "stage": "T-72h+",
       "p_home": 0.6582,
       "p_draw": 0.0,
@@ -4428,8 +4436,8 @@
           "p_home": 0.6582,
           "p_draw": 0.0,
           "p_away": 0.3418,
-          "hours_before": 937.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 930.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4442,8 +4450,8 @@
       "away_id": "2747",
       "home_name": "Самара",
       "away_name": "МБА-МАИ",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 964.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 957.2,
       "stage": "T-72h+",
       "p_home": 0.3343,
       "p_draw": 0.0,
@@ -4465,8 +4473,8 @@
           "p_home": 0.3343,
           "p_draw": 0.0,
           "p_away": 0.6657,
-          "hours_before": 964.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 957.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4479,8 +4487,8 @@
       "away_id": "15",
       "home_name": "Автодор",
       "away_name": "ЦСКА",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 1012.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 1005.2,
       "stage": "T-72h+",
       "p_home": 0.2333,
       "p_draw": 0.0,
@@ -4502,8 +4510,8 @@
           "p_home": 0.2333,
           "p_draw": 0.0,
           "p_away": 0.7667,
-          "hours_before": 1012.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 1005.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4516,8 +4524,8 @@
       "away_id": "697",
       "home_name": "Зенит",
       "away_name": "УНИКС",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 1013.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 1006.2,
       "stage": "T-72h+",
       "p_home": 0.6979,
       "p_draw": 0.0,
@@ -4539,8 +4547,8 @@
           "p_home": 0.6979,
           "p_draw": 0.0,
           "p_away": 0.3021,
-          "hours_before": 1013.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 1006.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4553,12 +4561,12 @@
       "away_id": "1390",
       "home_name": "ПАРМА",
       "away_name": "Уралмаш",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 1035.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 1028.2,
       "stage": "T-72h+",
-      "p_home": 0.7049,
+      "p_home": 0.7048,
       "p_draw": 0.0,
-      "p_away": 0.2951,
+      "p_away": 0.2952,
       "extra": {
         "exp_home_score": 81.8,
         "exp_away_score": 79.8,
@@ -4573,11 +4581,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.7049,
+          "p_home": 0.7048,
           "p_draw": 0.0,
-          "p_away": 0.2951,
-          "hours_before": 1035.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "p_away": 0.2952,
+          "hours_before": 1028.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4590,8 +4598,8 @@
       "away_id": "23358",
       "home_name": "Локомотив-Кубань",
       "away_name": "Динамо",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 1037.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 1030.2,
       "stage": "T-72h+",
       "p_home": 0.8661,
       "p_draw": 0.0,
@@ -4613,8 +4621,8 @@
           "p_home": 0.8661,
           "p_draw": 0.0,
           "p_away": 0.1339,
-          "hours_before": 1037.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 1030.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4627,8 +4635,8 @@
       "away_id": "2747",
       "home_name": "Зенит",
       "away_name": "МБА-МАИ",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 1085.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 1078.2,
       "stage": "T-72h+",
       "p_home": 0.8953,
       "p_draw": 0.0,
@@ -4650,8 +4658,8 @@
           "p_home": 0.8953,
           "p_draw": 0.0,
           "p_away": 0.1047,
-          "hours_before": 1085.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 1078.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4664,8 +4672,8 @@
       "away_id": "688",
       "home_name": "ЦСКА",
       "away_name": "Енисей",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 1109.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 1102.2,
       "stage": "T-72h+",
       "p_home": 0.9523,
       "p_draw": 0.0,
@@ -4687,8 +4695,8 @@
           "p_home": 0.9523,
           "p_draw": 0.0,
           "p_away": 0.0477,
-          "hours_before": 1109.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 1102.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4701,8 +4709,8 @@
       "away_id": "2650",
       "home_name": "ПАРМА",
       "away_name": "Локомотив-Кубань",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 1131.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 1124.2,
       "stage": "T-72h+",
       "p_home": 0.6201,
       "p_draw": 0.0,
@@ -4724,8 +4732,8 @@
           "p_home": 0.6201,
           "p_draw": 0.0,
           "p_away": 0.3799,
-          "hours_before": 1131.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 1124.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4738,8 +4746,8 @@
       "away_id": "23358",
       "home_name": "Автодор",
       "away_name": "Динамо",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 1156.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 1149.2,
       "stage": "T-72h+",
       "p_home": 0.6193,
       "p_draw": 0.0,
@@ -4761,8 +4769,8 @@
           "p_home": 0.6193,
           "p_draw": 0.0,
           "p_away": 0.3807,
-          "hours_before": 1156.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 1149.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4775,8 +4783,8 @@
       "away_id": "2792",
       "home_name": "Уралмаш",
       "away_name": "Самара",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 1179.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 1172.2,
       "stage": "T-72h+",
       "p_home": 0.9103,
       "p_draw": 0.0,
@@ -4798,8 +4806,8 @@
           "p_home": 0.9103,
           "p_draw": 0.0,
           "p_away": 0.0897,
-          "hours_before": 1179.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 1172.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4812,12 +4820,12 @@
       "away_id": "697",
       "home_name": "Енисей",
       "away_name": "УНИКС",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 1201.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 1194.2,
       "stage": "T-72h+",
-      "p_home": 0.3684,
+      "p_home": 0.3683,
       "p_draw": 0.0,
-      "p_away": 0.6316,
+      "p_away": 0.6317,
       "extra": {
         "exp_home_score": 80.2,
         "exp_away_score": 81.4,
@@ -4832,11 +4840,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3684,
+          "p_home": 0.3683,
           "p_draw": 0.0,
-          "p_away": 0.6316,
-          "hours_before": 1201.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "p_away": 0.6317,
+          "hours_before": 1194.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4849,8 +4857,8 @@
       "away_id": "2650",
       "home_name": "МБА-МАИ",
       "away_name": "Локомотив-Кубань",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 1205.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 1198.2,
       "stage": "T-72h+",
       "p_home": 0.4923,
       "p_draw": 0.0,
@@ -4872,8 +4880,8 @@
           "p_home": 0.4923,
           "p_draw": 0.0,
           "p_away": 0.5077,
-          "hours_before": 1205.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 1198.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4886,8 +4894,8 @@
       "away_id": "15",
       "home_name": "Зенит",
       "away_name": "ЦСКА",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 1205.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 1198.2,
       "stage": "T-72h+",
       "p_home": 0.6204,
       "p_draw": 0.0,
@@ -4909,8 +4917,8 @@
           "p_home": 0.6204,
           "p_draw": 0.0,
           "p_away": 0.3796,
-          "hours_before": 1205.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 1198.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4923,8 +4931,8 @@
       "away_id": "1390",
       "home_name": "Динамо",
       "away_name": "Уралмаш",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 1270.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 1263.2,
       "stage": "T-72h+",
       "p_home": 0.6552,
       "p_draw": 0.0,
@@ -4946,8 +4954,8 @@
           "p_home": 0.6552,
           "p_draw": 0.0,
           "p_away": 0.3448,
-          "hours_before": 1270.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 1263.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     },
@@ -4960,8 +4968,8 @@
       "away_id": "3059",
       "home_name": "Самара",
       "away_name": "ПАРМА",
-      "generated_at": "2026-12-04T19:01:31+00:00",
-      "hours_before": 1276.0,
+      "generated_at": "2026-12-05T01:46:55+00:00",
+      "hours_before": 1269.2,
       "stage": "T-72h+",
       "p_home": 0.31,
       "p_draw": 0.0,
@@ -4983,8 +4991,8 @@
           "p_home": 0.31,
           "p_draw": 0.0,
           "p_away": 0.69,
-          "hours_before": 1276.0,
-          "generated_at": "2026-12-04T19:01:31+00:00"
+          "hours_before": 1269.2,
+          "generated_at": "2026-12-05T01:46:55+00:00"
         }
       ]
     }
