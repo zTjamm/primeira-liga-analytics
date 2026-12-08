@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:15:14+00:00",
+  "generated_at": "2026-12-08T15:56:06+00:00",
   "apply_rule": {
     "selection_folds": [
       "20182019→20192020",
@@ -605,41 +605,41 @@
     {
       "name": "20252026→20262027",
       "n_train": 9781,
-      "n_test": 473,
+      "n_test": 477,
       "models": {
         "basketball": {
-          "n": 473,
-          "logloss": 0.68195,
-          "accuracy": 0.5412,
-          "brier": 0.24446,
-          "coverage": 0.3932,
-          "accuracy_given": 0.6398,
-          "n_given": 186,
+          "n": 477,
+          "logloss": 0.68267,
+          "accuracy": 0.5409,
+          "brier": 0.24482,
+          "coverage": 0.392,
+          "accuracy_given": 0.6364,
+          "n_given": 187,
           "avg_confidence": 0.5433,
           "avg_p_home": 0.5387,
           "summary": "лига: 3.1 шайб на команду, дома +0.22, σ_разница=2.57, σ_тотал=2.31, сошёлся=True"
         },
         "always_home": {
-          "n": 473,
-          "logloss": 0.69318,
-          "accuracy": 0.518,
-          "brier": 0.25001,
+          "n": 477,
+          "logloss": 0.69381,
+          "accuracy": 0.5136,
+          "brier": 0.25033,
           "coverage": 1.0,
-          "accuracy_given": 0.518,
-          "n_given": 473,
+          "accuracy_given": 0.5136,
+          "n_given": 477,
           "avg_confidence": 0.5363,
           "avg_p_home": 0.5363
         },
         "hockey_ot": {
-          "n": 473,
-          "logloss": 0.66962,
-          "accuracy": 0.5666,
-          "brier": 0.23854,
-          "coverage": 0.5729,
-          "accuracy_given": 0.6531,
-          "n_given": 271,
-          "avg_confidence": 0.5675,
-          "avg_p_home": 0.5333,
+          "n": 477,
+          "logloss": 0.67013,
+          "accuracy": 0.566,
+          "brier": 0.23878,
+          "coverage": 0.5765,
+          "accuracy_given": 0.6509,
+          "n_given": 275,
+          "avg_confidence": 0.5678,
+          "avg_p_home": 0.5331,
           "strength_scale": 0.08,
           "half_life_days": 365.0,
           "summary": "λ_дома 3.11 шайбы, λ_в_гостях 2.89, дома ++7.6%, овертайм ×2.17, ρ=-0.0285, κ=+0.396, сошёлся=True",
@@ -647,15 +647,15 @@
           "model_tie_share": 0.229
         },
         "hockey_ot_plain": {
-          "n": 473,
-          "logloss": 0.66905,
-          "accuracy": 0.5708,
-          "brier": 0.23828,
-          "coverage": 0.5877,
-          "accuracy_given": 0.6511,
-          "n_given": 278,
-          "avg_confidence": 0.5702,
-          "avg_p_home": 0.5328,
+          "n": 477,
+          "logloss": 0.66955,
+          "accuracy": 0.5702,
+          "brier": 0.23851,
+          "coverage": 0.5912,
+          "accuracy_given": 0.6489,
+          "n_given": 282,
+          "avg_confidence": 0.5705,
+          "avg_p_home": 0.5326,
           "strength_scale": 0.08,
           "half_life_days": 365.0,
           "summary": "λ_дома 3.08 шайбы, λ_в_гостях 2.88, дома ++7.2%, овертайм ×2.19, ρ=-0.1105, κ=+0.000, сошёлся=True",
@@ -663,15 +663,15 @@
           "model_tie_share": 0.1686
         },
         "hockey_flat": {
-          "n": 473,
-          "logloss": 0.66928,
-          "accuracy": 0.5751,
-          "brier": 0.23837,
-          "coverage": 0.5476,
-          "accuracy_given": 0.6486,
-          "n_given": 259,
-          "avg_confidence": 0.5659,
-          "avg_p_home": 0.5363,
+          "n": 477,
+          "logloss": 0.66985,
+          "accuracy": 0.5744,
+          "brier": 0.23864,
+          "coverage": 0.5514,
+          "accuracy_given": 0.6464,
+          "n_given": 263,
+          "avg_confidence": 0.5661,
+          "avg_p_home": 0.5361,
           "strength_scale": 0.05,
           "half_life_days": 365.0,
           "summary": "λ_дома 3.20 шайбы, λ_в_гостях 3.00, дома ++6.9%, овертайм ×6.00, ρ=+0.1500, κ=+0.000, сошёлся=True",
@@ -679,85 +679,85 @@
           "model_tie_share": 0.1555
         }
       },
-      "observed_tie_share": 0.2072,
+      "observed_tie_share": 0.2096,
       "kappa_paired": {
-        "n": 473,
-        "mean_logloss_diff_plain_minus_boost": -0.00057
+        "n": 477,
+        "mean_logloss_diff_plain_minus_boost": -0.00058
       }
     }
   ],
   "pooled_all": {
     "basketball": {
-      "n": 8983,
-      "logloss": 0.68228,
+      "n": 8987,
+      "logloss": 0.68232,
       "accuracy": 0.5524,
-      "accuracy_given": 0.6102,
-      "coverage": 0.453
+      "accuracy_given": 0.6101,
+      "coverage": 0.4529
     },
     "always_home": {
-      "n": 8983,
-      "logloss": 0.69071,
-      "accuracy": 0.5354,
-      "accuracy_given": 0.5354,
+      "n": 8987,
+      "logloss": 0.69074,
+      "accuracy": 0.5351,
+      "accuracy_given": 0.5351,
       "coverage": 1.0
     },
     "hockey_ot": {
-      "n": 8983,
-      "logloss": 0.67475,
+      "n": 8987,
+      "logloss": 0.67478,
       "accuracy": 0.5756,
       "accuracy_given": 0.6091,
-      "coverage": 0.6277
+      "coverage": 0.6279
     },
     "hockey_ot_plain": {
-      "n": 8983,
-      "logloss": 0.67477,
+      "n": 8987,
+      "logloss": 0.67479,
       "accuracy": 0.5758,
-      "accuracy_given": 0.6096,
-      "coverage": 0.6375
+      "accuracy_given": 0.6095,
+      "coverage": 0.6377
     },
     "hockey_flat": {
-      "n": 8983,
-      "logloss": 0.67494,
+      "n": 8987,
+      "logloss": 0.67497,
       "accuracy": 0.5764,
-      "accuracy_given": 0.6059,
-      "coverage": 0.6166
+      "accuracy_given": 0.6058,
+      "coverage": 0.6168
     }
   },
   "pooled_verification": {
     "basketball": {
-      "n": 1785,
-      "logloss": 0.69029,
+      "n": 1789,
+      "logloss": 0.69046,
       "accuracy": 0.5294,
-      "accuracy_given": 0.5584,
-      "coverage": 0.4364
+      "accuracy_given": 0.5577,
+      "coverage": 0.436
     },
     "always_home": {
-      "n": 1785,
-      "logloss": 0.69283,
-      "accuracy": 0.521,
-      "accuracy_given": 0.521,
+      "n": 1789,
+      "logloss": 0.693,
+      "accuracy": 0.5198,
+      "accuracy_given": 0.5198,
       "coverage": 1.0
     },
     "hockey_ot": {
-      "n": 1785,
-      "logloss": 0.69364,
-      "accuracy": 0.5283,
-      "accuracy_given": 0.5679,
-      "coverage": 0.5978
+      "n": 1789,
+      "logloss": 0.69372,
+      "accuracy": 0.5282,
+      "accuracy_given": 0.5677,
+      "coverage": 0.5987
     },
     "hockey_ot_plain": {
-      "n": 1785,
-      "logloss": 0.69413,
+      "n": 1789,
+      "logloss": 0.69421,
       "accuracy": 0.5299,
-      "accuracy_given": 0.5664,
-      "coverage": 0.6073
+      "accuracy_given": 0.5662,
+      "coverage": 0.6082
     },
     "hockey_flat": {
-      "n": 1785,
-      "logloss": 0.69316,
-      "accuracy": 0.5339,
-      "accuracy_given": 0.5623,
-      "coverage": 0.5838
+      "n": 1789,
+      "logloss": 0.69326,
+      "accuracy": 0.5338,
+      "accuracy_given": 0.5621,
+      "coverage": 0.5847
     }
   },
   "selection": {
@@ -800,8 +800,8 @@
       "worst_fold_delta": 0.00901,
       "strict_verification_folds": {
         "adopt": false,
-        "logloss_new": 0.69364,
-        "logloss_baseline": 0.69029,
+        "logloss_new": 0.69372,
+        "logloss_baseline": 0.69046,
         "note": "правило по двум последним fold'ам: маломощно, решение принимается по всей истории walk-forward"
       }
     },
@@ -815,8 +815,8 @@
       "worst_fold_delta": 0.00848,
       "strict_verification_folds": {
         "adopt": false,
-        "logloss_new": 0.69316,
-        "logloss_baseline": 0.69029,
+        "logloss_new": 0.69326,
+        "logloss_baseline": 0.69046,
         "note": "правило по двум последним fold'ам: маломощно, решение принимается по всей истории walk-forward"
       }
     }
@@ -827,17 +827,17 @@
       "модельная доля ничьих после основного времени ближе к наблюдаемой, чем без поправки"
     ],
     "adopt_kappa": true,
-    "n": 8983,
-    "mean_logloss_diff_plain_minus_boost": 2e-05,
+    "n": 8987,
+    "mean_logloss_diff_plain_minus_boost": 1.9e-05,
     "stderr": 8.7e-05,
-    "t_statistic": 0.228,
+    "t_statistic": 0.219,
     "ci95": [
-      -0.00015,
-      0.00019
+      -0.000151,
+      0.000189
     ],
-    "matches_better_with_kappa": 3825,
-    "matches_worse_with_kappa": 5158,
-    "observed_tie_share": 0.2229,
+    "matches_better_with_kappa": 3827,
+    "matches_worse_with_kappa": 5160,
+    "observed_tie_share": 0.223,
     "model_tie_share": {
       "hockey_ot": 0.2198,
       "hockey_ot_plain": 0.1684
