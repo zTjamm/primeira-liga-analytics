@@ -1,7 +1,7 @@
 {
   "league": "Единая лига ВТБ",
   "season": "2026/27",
-  "generated_at": "2026-12-16T23:27:41+00:00",
+  "generated_at": "2026-12-17T03:29:04+00:00",
   "history_matches": 561,
   "model": "лига: 80.9 очков на команду, дома +1.89, σ_разница=18.86, σ_тотал=17.42, сошёлся=True",
   "draws_possible": false,
@@ -37,7 +37,7 @@
       "sigma_margin": 18.86,
       "strength_home": 4.9,
       "strength_away": 3.29,
-      "hours_before": 19.5
+      "hours_before": 15.5
     },
     {
       "match_id": "1081908",
@@ -63,7 +63,7 @@
       "sigma_margin": 18.86,
       "strength_home": 0.27,
       "strength_away": 6.93,
-      "hours_before": 65.5
+      "hours_before": 61.5
     },
     {
       "match_id": "1081846",
@@ -89,7 +89,7 @@
       "sigma_margin": 18.86,
       "strength_home": -1.15,
       "strength_away": -1.73,
-      "hours_before": 87.5
+      "hours_before": 83.5
     },
     {
       "match_id": "1081909",
@@ -115,7 +115,7 @@
       "sigma_margin": 18.86,
       "strength_home": 0.46,
       "strength_away": 5.14,
-      "hours_before": 86.5
+      "hours_before": 82.5
     },
     {
       "match_id": "1081910",
@@ -141,7 +141,7 @@
       "sigma_margin": 18.86,
       "strength_home": -3.62,
       "strength_away": 3.29,
-      "hours_before": 89.5
+      "hours_before": 85.5
     },
     {
       "match_id": "1081912",
@@ -167,7 +167,7 @@
       "sigma_margin": 18.86,
       "strength_home": 6.93,
       "strength_away": -7.83,
-      "hours_before": 139.5
+      "hours_before": 135.5
     },
     {
       "match_id": "1081911",
@@ -193,7 +193,7 @@
       "sigma_margin": 18.86,
       "strength_home": 4.9,
       "strength_away": -0.51,
-      "hours_before": 140.0
+      "hours_before": 136.0
     },
     {
       "match_id": "1081913",
@@ -219,7 +219,7 @@
       "sigma_margin": 18.86,
       "strength_home": 0.27,
       "strength_away": -1.15,
-      "hours_before": 210.0
+      "hours_before": 206.0
     },
     {
       "match_id": "1081914",
@@ -245,7 +245,7 @@
       "sigma_margin": 18.86,
       "strength_home": -0.51,
       "strength_away": -1.73,
-      "hours_before": 229.0
+      "hours_before": 225.0
     },
     {
       "match_id": "1081915",
@@ -271,7 +271,7 @@
       "sigma_margin": 18.86,
       "strength_home": 5.14,
       "strength_away": 6.93,
-      "hours_before": 256.0
+      "hours_before": 252.0
     },
     {
       "match_id": "1081917",
@@ -297,7 +297,7 @@
       "sigma_margin": 18.86,
       "strength_home": 0.46,
       "strength_away": 4.9,
-      "hours_before": 446.5
+      "hours_before": 442.5
     },
     {
       "match_id": "1081916",
@@ -323,7 +323,7 @@
       "sigma_margin": 18.86,
       "strength_home": 6.93,
       "strength_away": -1.15,
-      "hours_before": 449.5
+      "hours_before": 445.5
     },
     {
       "match_id": "1081918",
@@ -349,7 +349,7 @@
       "sigma_margin": 18.86,
       "strength_home": -0.51,
       "strength_away": 5.14,
-      "hours_before": 445.0
+      "hours_before": 441.0
     },
     {
       "match_id": "1081920",
@@ -375,7 +375,7 @@
       "sigma_margin": 18.86,
       "strength_home": 3.29,
       "strength_away": -7.83,
-      "hours_before": 470.5
+      "hours_before": 466.5
     },
     {
       "match_id": "1081919",
@@ -401,7 +401,7 @@
       "sigma_margin": 18.86,
       "strength_home": 0.27,
       "strength_away": -3.62,
-      "hours_before": 471.5
+      "hours_before": 467.5
     },
     {
       "match_id": "1081921",
@@ -427,7 +427,7 @@
       "sigma_margin": 18.86,
       "strength_home": 0.46,
       "strength_away": -3.62,
-      "hours_before": 542.5
+      "hours_before": 538.5
     },
     {
       "match_id": "1081924",
@@ -453,7 +453,7 @@
       "sigma_margin": 18.86,
       "strength_home": 3.29,
       "strength_away": 6.93,
-      "hours_before": 567.0
+      "hours_before": 563.0
     },
     {
       "match_id": "1081922",
@@ -479,7 +479,7 @@
       "sigma_margin": 18.86,
       "strength_home": -1.73,
       "strength_away": 4.9,
-      "hours_before": 564.5
+      "hours_before": 560.5
     },
     {
       "match_id": "1081923",
@@ -505,7 +505,7 @@
       "sigma_margin": 18.86,
       "strength_home": -0.51,
       "strength_away": 0.27,
-      "hours_before": 565.0
+      "hours_before": 561.0
     },
     {
       "match_id": "1081925",
@@ -531,7 +531,7 @@
       "sigma_margin": 18.86,
       "strength_home": -1.15,
       "strength_away": 5.14,
-      "hours_before": 590.5
+      "hours_before": 586.5
     },
     {
       "match_id": "1081926",
@@ -557,7 +557,7 @@
       "sigma_margin": 18.86,
       "strength_home": -1.73,
       "strength_away": 0.27,
-      "hours_before": 664.0
+      "hours_before": 660.0
     },
     {
       "match_id": "1081927",
@@ -583,7 +583,7 @@
       "sigma_margin": 18.86,
       "strength_home": -7.83,
       "strength_away": -1.15,
-      "hours_before": 690.5
+      "hours_before": 686.5
     },
     {
       "match_id": "1081929",
@@ -609,7 +609,7 @@
       "sigma_margin": 18.86,
       "strength_home": -3.62,
       "strength_away": 6.93,
-      "hours_before": 734.5
+      "hours_before": 730.5
     },
     {
       "match_id": "1081928",
@@ -635,7 +635,7 @@
       "sigma_margin": 18.86,
       "strength_home": 4.9,
       "strength_away": 5.14,
-      "hours_before": 736.5
+      "hours_before": 732.5
     },
     {
       "match_id": "1081930",
@@ -661,7 +661,7 @@
       "sigma_margin": 18.86,
       "strength_home": 3.29,
       "strength_away": -0.51,
-      "hours_before": 758.5
+      "hours_before": 754.5
     },
     {
       "match_id": "1081931",
@@ -687,7 +687,7 @@
       "sigma_margin": 18.86,
       "strength_home": 0.27,
       "strength_away": 0.46,
-      "hours_before": 759.5
+      "hours_before": 755.5
     },
     {
       "match_id": "1081932",
@@ -713,7 +713,7 @@
       "sigma_margin": 18.86,
       "strength_home": 4.9,
       "strength_away": -1.15,
-      "hours_before": 812.0
+      "hours_before": 808.0
     },
     {
       "match_id": "1081933",
@@ -739,7 +739,7 @@
       "sigma_margin": 18.86,
       "strength_home": 6.93,
       "strength_away": -1.73,
-      "hours_before": 836.0
+      "hours_before": 832.0
     },
     {
       "match_id": "1081934",
@@ -765,7 +765,7 @@
       "sigma_margin": 18.86,
       "strength_home": 0.27,
       "strength_away": 3.29,
-      "hours_before": 858.0
+      "hours_before": 854.0
     },
     {
       "match_id": "1081935",
@@ -791,7 +791,7 @@
       "sigma_margin": 18.86,
       "strength_home": -3.62,
       "strength_away": -0.51,
-      "hours_before": 882.5
+      "hours_before": 878.5
     },
     {
       "match_id": "1081936",
@@ -817,7 +817,7 @@
       "sigma_margin": 18.86,
       "strength_home": 0.46,
       "strength_away": -7.83,
-      "hours_before": 902.5
+      "hours_before": 898.5
     },
     {
       "match_id": "1081937",
@@ -843,7 +843,7 @@
       "sigma_margin": 18.86,
       "strength_home": -1.15,
       "strength_away": 3.29,
-      "hours_before": 926.5
+      "hours_before": 922.5
     },
     {
       "match_id": "1081938",
@@ -869,7 +869,7 @@
       "sigma_margin": 18.86,
       "strength_home": 4.9,
       "strength_away": 6.93,
-      "hours_before": 928.5
+      "hours_before": 924.5
     },
     {
       "match_id": "1081939",
@@ -895,7 +895,7 @@
       "sigma_margin": 18.86,
       "strength_home": -1.73,
       "strength_away": 5.14,
-      "hours_before": 924.5
+      "hours_before": 920.5
     },
     {
       "match_id": "1081941",
@@ -921,7 +921,7 @@
       "sigma_margin": 18.86,
       "strength_home": -7.83,
       "strength_away": 0.27,
-      "hours_before": 1002.5
+      "hours_before": 998.5
     },
     {
       "match_id": "1081940",
@@ -947,7 +947,7 @@
       "sigma_margin": 18.86,
       "strength_home": -0.51,
       "strength_away": 0.46,
-      "hours_before": 997.0
+      "hours_before": 993.0
     }
   ]
 }
