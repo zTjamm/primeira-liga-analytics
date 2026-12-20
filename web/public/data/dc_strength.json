@@ -1,75 +1,69 @@
 [
   {
     "team": "benfica",
-    "attack": 0.743,
-    "defence": 0.307,
-    "overall": 1.05
+    "attack": 0.744,
+    "defence": 0.305,
+    "overall": 1.049
   },
   {
     "team": "porto",
-    "attack": 0.541,
-    "defence": 0.453,
-    "overall": 0.993
+    "attack": 0.542,
+    "defence": 0.452,
+    "overall": 0.994
   },
   {
     "team": "sp Lisbon",
-    "attack": 0.665,
-    "defence": 0.233,
-    "overall": 0.899
+    "attack": 0.668,
+    "defence": 0.232,
+    "overall": 0.9
   },
   {
     "team": "braga",
     "attack": 0.314,
     "defence": 0.077,
-    "overall": 0.392
+    "overall": 0.391
   },
   {
     "team": "santa_clara",
-    "attack": 0.028,
-    "defence": 0.166,
-    "overall": 0.194
+    "attack": 0.025,
+    "defence": 0.16,
+    "overall": 0.185
   },
   {
     "team": "famalicao",
-    "attack": 0.137,
-    "defence": 0.042,
-    "overall": 0.179
+    "attack": 0.14,
+    "defence": 0.04,
+    "overall": 0.18
   },
   {
     "team": "gil_vicente",
-    "attack": -0.012,
-    "defence": 0.119,
-    "overall": 0.107
+    "attack": -0.01,
+    "defence": 0.117,
+    "overall": 0.106
   },
   {
     "team": "academico",
-    "attack": 0.073,
-    "defence": -0.03,
-    "overall": 0.044
+    "attack": 0.074,
+    "defence": -0.031,
+    "overall": 0.043
   },
   {
     "team": "arouca",
-    "attack": 0.053,
-    "defence": -0.012,
-    "overall": 0.041
+    "attack": 0.056,
+    "defence": -0.013,
+    "overall": 0.043
   },
   {
     "team": "guimaraes",
-    "attack": -0.037,
-    "defence": 0.063,
-    "overall": 0.026
+    "attack": -0.028,
+    "defence": 0.064,
+    "overall": 0.036
   },
   {
     "team": "academica",
     "attack": -0.063,
     "defence": 0.063,
     "overall": 0.0
-  },
-  {
-    "team": "alverca",
-    "attack": 0.085,
-    "defence": -0.085,
-    "overall": -0.0
   },
   {
     "team": "beira_mar",
@@ -157,9 +151,15 @@
   },
   {
     "team": "aves",
-    "attack": -0.064,
-    "defence": 0.063,
+    "attack": -0.063,
+    "defence": 0.062,
     "overall": -0.001
+  },
+  {
+    "team": "alverca",
+    "attack": 0.083,
+    "defence": -0.086,
+    "overall": -0.003
   },
   {
     "team": "belenenses",
@@ -169,8 +169,8 @@
   },
   {
     "team": "pacos",
-    "attack": -0.072,
-    "defence": 0.042,
+    "attack": -0.071,
+    "defence": 0.041,
     "overall": -0.03
   },
   {
@@ -182,79 +182,79 @@
   {
     "team": "portimonense",
     "attack": -0.058,
-    "defence": -0.049,
+    "defence": -0.048,
     "overall": -0.106
   },
   {
     "team": "chaves",
-    "attack": -0.085,
+    "attack": -0.084,
     "defence": -0.027,
     "overall": -0.111
   },
   {
     "team": "farense",
     "attack": -0.124,
-    "defence": -0.003,
-    "overall": -0.127
+    "defence": -0.004,
+    "overall": -0.128
   },
   {
     "team": "estrela",
-    "attack": 0.083,
-    "defence": -0.254,
-    "overall": -0.17
+    "attack": 0.056,
+    "defence": -0.25,
+    "overall": -0.194
   },
   {
     "team": "moreirense",
-    "attack": -0.005,
-    "defence": -0.199,
-    "overall": -0.204
+    "attack": -0.004,
+    "defence": -0.201,
+    "overall": -0.205
   },
   {
     "team": "estoril",
-    "attack": 0.005,
-    "defence": -0.256,
+    "attack": 0.007,
+    "defence": -0.258,
     "overall": -0.251
   },
   {
     "team": "nacional",
     "attack": -0.119,
     "defence": -0.135,
-    "overall": -0.254
+    "overall": -0.253
   },
   {
     "team": "boavista",
-    "attack": -0.155,
+    "attack": -0.154,
     "defence": -0.166,
-    "overall": -0.321
+    "overall": -0.32
   },
   {
     "team": "tondela",
-    "attack": -0.208,
-    "defence": -0.169,
-    "overall": -0.377
+    "attack": -0.207,
+    "defence": -0.17,
+    "overall": -0.378
   },
   {
     "team": "rio_ave",
-    "attack": -0.118,
-    "defence": -0.296,
+    "attack": -0.115,
+    "defence": -0.299,
     "overall": -0.414
   },
   {
     "team": "casa_pia",
     "attack": -0.266,
-    "defence": -0.167,
-    "overall": -0.433
-  },
-  {
-    "team": "avs",
-    "attack": -0.245,
-    "defence": -0.269,
-    "overall": -0.514
+    "defence": -0.17,
+    "overall": -0.436
   },
   {
     "team": "maritimo",
-    "attack": -0.082,
-    "defence": -0.433,
-    "overall": -0.515
+    "attack": -0.094,
+    "defence": -0.395,
+    "overall": -0.49
+  },
+  {
+    "team": "avs",
+    "attack": -0.241,
+    "defence": -0.272,
+    "overall": -0.513
   }
 ]
