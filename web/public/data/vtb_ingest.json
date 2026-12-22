@@ -10,25 +10,25 @@
   ],
   "include_playoffs": false,
   "total_rows": 702,
-  "trainable": 566,
+  "trainable": 568,
   "by_season": {
     "2024/25": 267,
     "2025/26": 220,
-    "2026/27": 79
+    "2026/27": 81
   },
   "dropped_allstars": 2,
   "dropped_playoffs": 98,
-  "dropped_not_played": 136,
-  "upcoming_current": 31,
+  "dropped_not_played": 134,
+  "upcoming_current": 29,
   "teams_in_registry": 13,
   "teams_thin_history": 0,
   "date_range": [
     "2024-09-21",
-    "2026-12-20"
+    "2026-12-22"
   ],
-  "avg_points_per_team": 80.89,
-  "avg_total_points": 161.79,
-  "home_win_share": 0.5336,
-  "overtime_share": 0.0336,
+  "avg_points_per_team": 80.91,
+  "avg_total_points": 161.83,
+  "home_win_share": 0.5352,
+  "overtime_share": 0.0335,
   "attendance_median": 2165
 }
