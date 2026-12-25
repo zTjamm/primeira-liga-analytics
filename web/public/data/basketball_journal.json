@@ -1,7 +1,80 @@
 {
   "sport": "basketball",
-  "generated_at": "2026-12-25T15:17:18+00:00",
+  "generated_at": "2026-12-25T20:47:17+00:00",
   "resolved": [
+    {
+      "key": "1081913",
+      "date": "2026-12-25",
+      "kickoff": "2026-12-25T17:30:00+03:00",
+      "matchday": "RS1-082",
+      "home_id": "3059",
+      "away_id": "2747",
+      "home_name": "ПАРМА",
+      "away_name": "МБА-МАИ",
+      "generated_at": "2026-12-25T07:39:28+00:00",
+      "hours_before": 9.8,
+      "stage": "T-6h",
+      "p_home": 0.7672,
+      "p_draw": 0.0,
+      "p_away": 0.2328,
+      "extra": {
+        "exp_home_score": 82.3,
+        "exp_away_score": 79.6,
+        "exp_total": 161.8,
+        "over_155": 0.6425
+      },
+      "source": "live",
+      "odds_home": null,
+      "odds_draw": null,
+      "odds_away": null,
+      "stake": null,
+      "versions": [
+        {
+          "stage": "T-72h+",
+          "p_home": 0.7607,
+          "p_draw": 0.0,
+          "p_away": 0.2393,
+          "hours_before": 74.5,
+          "generated_at": "2026-12-22T14:58:49+00:00"
+        },
+        {
+          "stage": "T-24h",
+          "p_home": 0.7672,
+          "p_draw": 0.0,
+          "p_away": 0.2328,
+          "hours_before": 16.5,
+          "generated_at": "2026-12-25T00:57:30+00:00"
+        },
+        {
+          "stage": "T-6h",
+          "p_home": 0.7672,
+          "p_draw": 0.0,
+          "p_away": 0.2328,
+          "hours_before": 9.8,
+          "generated_at": "2026-12-25T07:39:28+00:00"
+        }
+      ],
+      "actual": "H",
+      "score": "89-83",
+      "hit": true,
+      "picked": "H",
+      "picked_p": 0.7672,
+      "verdict_given": null,
+      "verdict_reason": null,
+      "total_hit": true,
+      "total_label": "ТБ 155",
+      "total_line": 155.0,
+      "total_given": null,
+      "total_no_reason": null,
+      "total_p": 0.6425,
+      "p_actual": 0.7672,
+      "logloss": 0.265,
+      "n_versions": 3,
+      "shift": 0.013,
+      "flipped": false,
+      "profit": null,
+      "roi": null
+    },
     {
       "key": "1081911",
       "date": "2026-12-22",
@@ -4544,59 +4617,6 @@
   ],
   "pending": [
     {
-      "key": "1081913",
-      "date": "2026-12-25",
-      "kickoff": "2026-12-25T17:30:00+03:00",
-      "matchday": "RS1-082",
-      "home_id": "3059",
-      "away_id": "2747",
-      "home_name": "ПАРМА",
-      "away_name": "МБА-МАИ",
-      "generated_at": "2026-12-25T07:39:28+00:00",
-      "hours_before": 9.8,
-      "stage": "T-6h",
-      "p_home": 0.7672,
-      "p_draw": 0.0,
-      "p_away": 0.2328,
-      "extra": {
-        "exp_home_score": 82.3,
-        "exp_away_score": 79.6,
-        "exp_total": 161.8,
-        "over_155": 0.6425
-      },
-      "source": "live",
-      "odds_home": null,
-      "odds_draw": null,
-      "odds_away": null,
-      "stake": null,
-      "versions": [
-        {
-          "stage": "T-72h+",
-          "p_home": 0.7607,
-          "p_draw": 0.0,
-          "p_away": 0.2393,
-          "hours_before": 74.5,
-          "generated_at": "2026-12-22T14:58:49+00:00"
-        },
-        {
-          "stage": "T-24h",
-          "p_home": 0.7672,
-          "p_draw": 0.0,
-          "p_away": 0.2328,
-          "hours_before": 16.5,
-          "generated_at": "2026-12-25T00:57:30+00:00"
-        },
-        {
-          "stage": "T-6h",
-          "p_home": 0.7672,
-          "p_draw": 0.0,
-          "p_away": 0.2328,
-          "hours_before": 9.8,
-          "generated_at": "2026-12-25T07:39:28+00:00"
-        }
-      ]
-    },
-    {
       "key": "1081914",
       "date": "2026-12-26",
       "kickoff": "2026-12-26T12:30:00+03:00",
@@ -4605,17 +4625,17 @@
       "away_id": "688",
       "home_name": "Динамо",
       "away_name": "Енисей",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 21.2,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 15.7,
       "stage": "T-24h",
-      "p_home": 0.7766,
+      "p_home": 0.7775,
       "p_draw": 0.0,
-      "p_away": 0.2234,
+      "p_away": 0.2225,
       "extra": {
         "exp_home_score": 82.3,
         "exp_away_score": 79.5,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -4633,11 +4653,11 @@
         },
         {
           "stage": "T-24h",
-          "p_home": 0.7766,
+          "p_home": 0.7775,
           "p_draw": 0.0,
-          "p_away": 0.2234,
-          "hours_before": 21.2,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.2225,
+          "hours_before": 15.7,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -4650,17 +4670,17 @@
       "away_id": "15",
       "home_name": "УНИКС",
       "away_name": "ЦСКА",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 48.2,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 42.7,
       "stage": "T-24h",
-      "p_home": 0.6339,
+      "p_home": 0.6347,
       "p_draw": 0.0,
-      "p_away": 0.3661,
+      "p_away": 0.3653,
       "extra": {
-        "exp_home_score": 81.5,
+        "exp_home_score": 81.6,
         "exp_away_score": 80.3,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -4678,11 +4698,11 @@
         },
         {
           "stage": "T-24h",
-          "p_home": 0.6339,
+          "p_home": 0.6347,
           "p_draw": 0.0,
-          "p_away": 0.3661,
-          "hours_before": 48.2,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.3653,
+          "hours_before": 42.7,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -4695,17 +4715,17 @@
       "away_id": "697",
       "home_name": "Динамо",
       "away_name": "УНИКС",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 237.2,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 231.7,
       "stage": "T-72h+",
-      "p_home": 0.4554,
+      "p_home": 0.4562,
       "p_draw": 0.0,
-      "p_away": 0.5446,
+      "p_away": 0.5438,
       "extra": {
         "exp_home_score": 80.7,
         "exp_away_score": 81.1,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -4715,11 +4735,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4554,
+          "p_home": 0.4562,
           "p_draw": 0.0,
-          "p_away": 0.5446,
-          "hours_before": 237.2,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.5438,
+          "hours_before": 231.7,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -4732,17 +4752,17 @@
       "away_id": "2994",
       "home_name": "Уралмаш",
       "away_name": "Зенит",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 238.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 233.2,
       "stage": "T-72h+",
-      "p_home": 0.4464,
+      "p_home": 0.447,
       "p_draw": 0.0,
-      "p_away": 0.5536,
+      "p_away": 0.553,
       "extra": {
         "exp_home_score": 80.7,
         "exp_away_score": 81.2,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -4752,11 +4772,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4464,
+          "p_home": 0.447,
           "p_draw": 0.0,
-          "p_away": 0.5536,
-          "hours_before": 238.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.553,
+          "hours_before": 233.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -4769,17 +4789,17 @@
       "away_id": "2747",
       "home_name": "ЦСКА",
       "away_name": "МБА-МАИ",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 241.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 236.2,
       "stage": "T-72h+",
-      "p_home": 0.9327,
+      "p_home": 0.9336,
       "p_draw": 0.0,
-      "p_away": 0.0673,
+      "p_away": 0.0664,
       "extra": {
         "exp_home_score": 83.9,
         "exp_away_score": 77.9,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -4789,11 +4809,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.9327,
+          "p_home": 0.9336,
           "p_draw": 0.0,
-          "p_away": 0.0673,
-          "hours_before": 241.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.0664,
+          "hours_before": 236.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -4806,17 +4826,17 @@
       "away_id": "2792",
       "home_name": "Локомотив-Кубань",
       "away_name": "Самара",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 262.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 257.2,
       "stage": "T-72h+",
-      "p_home": 0.96,
+      "p_home": 0.9602,
       "p_draw": 0.0,
-      "p_away": 0.04,
+      "p_away": 0.0398,
       "extra": {
         "exp_home_score": 84.5,
         "exp_away_score": 77.3,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -4826,11 +4846,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.96,
+          "p_home": 0.9602,
           "p_draw": 0.0,
-          "p_away": 0.04,
-          "hours_before": 262.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.0398,
+          "hours_before": 257.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -4843,17 +4863,17 @@
       "away_id": "682",
       "home_name": "ПАРМА",
       "away_name": "Автодор",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 263.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 258.2,
       "stage": "T-72h+",
-      "p_home": 0.8667,
+      "p_home": 0.8682,
       "p_draw": 0.0,
-      "p_away": 0.1333,
+      "p_away": 0.1318,
       "extra": {
-        "exp_home_score": 83.0,
+        "exp_home_score": 83.1,
         "exp_away_score": 78.8,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -4863,11 +4883,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.8667,
+          "p_home": 0.8682,
           "p_draw": 0.0,
-          "p_away": 0.1333,
-          "hours_before": 263.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.1318,
+          "hours_before": 258.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -4880,17 +4900,17 @@
       "away_id": "682",
       "home_name": "Уралмаш",
       "away_name": "Автодор",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 334.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 329.2,
       "stage": "T-72h+",
-      "p_home": 0.8492,
+      "p_home": 0.8499,
       "p_draw": 0.0,
-      "p_away": 0.1508,
+      "p_away": 0.1501,
       "extra": {
         "exp_home_score": 82.9,
         "exp_away_score": 78.9,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -4900,11 +4920,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.8492,
+          "p_home": 0.8499,
           "p_draw": 0.0,
-          "p_away": 0.1508,
-          "hours_before": 334.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.1501,
+          "hours_before": 329.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -4917,17 +4937,17 @@
       "away_id": "2994",
       "home_name": "Енисей",
       "away_name": "Зенит",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 356.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 351.2,
       "stage": "T-72h+",
-      "p_home": 0.353,
+      "p_home": 0.3534,
       "p_draw": 0.0,
-      "p_away": 0.647,
+      "p_away": 0.6466,
       "extra": {
         "exp_home_score": 80.2,
         "exp_away_score": 81.6,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -4937,11 +4957,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.353,
+          "p_home": 0.3534,
           "p_draw": 0.0,
-          "p_away": 0.647,
-          "hours_before": 356.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.6466,
+          "hours_before": 351.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -4954,17 +4974,17 @@
       "away_id": "3059",
       "home_name": "Динамо",
       "away_name": "ПАРМА",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 357.2,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 351.7,
       "stage": "T-72h+",
-      "p_home": 0.7179,
+      "p_home": 0.7189,
       "p_draw": 0.0,
-      "p_away": 0.2821,
+      "p_away": 0.2811,
       "extra": {
         "exp_home_score": 82.0,
-        "exp_away_score": 79.8,
+        "exp_away_score": 79.9,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -4974,11 +4994,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.7179,
+          "p_home": 0.7189,
           "p_draw": 0.0,
-          "p_away": 0.2821,
-          "hours_before": 357.2,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.2811,
+          "hours_before": 351.7,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -4991,17 +5011,17 @@
       "away_id": "15",
       "home_name": "Локомотив-Кубань",
       "away_name": "ЦСКА",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 359.2,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 353.7,
       "stage": "T-72h+",
-      "p_home": 0.5395,
+      "p_home": 0.5402,
       "p_draw": 0.0,
-      "p_away": 0.4605,
+      "p_away": 0.4598,
       "extra": {
         "exp_home_score": 81.1,
         "exp_away_score": 80.7,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5011,11 +5031,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5395,
+          "p_home": 0.5402,
           "p_draw": 0.0,
-          "p_away": 0.4605,
-          "hours_before": 359.2,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.4598,
+          "hours_before": 353.7,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -5028,17 +5048,17 @@
       "away_id": "697",
       "home_name": "МБА-МАИ",
       "away_name": "УНИКС",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 382.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 377.2,
       "stage": "T-72h+",
-      "p_home": 0.3799,
+      "p_home": 0.3803,
       "p_draw": 0.0,
-      "p_away": 0.6201,
+      "p_away": 0.6197,
       "extra": {
         "exp_home_score": 80.4,
         "exp_away_score": 81.5,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5048,11 +5068,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3799,
+          "p_home": 0.3803,
           "p_draw": 0.0,
-          "p_away": 0.6201,
-          "hours_before": 382.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.6197,
+          "hours_before": 377.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -5065,17 +5085,17 @@
       "away_id": "3059",
       "home_name": "Енисей",
       "away_name": "ПАРМА",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 456.2,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 450.7,
       "stage": "T-72h+",
-      "p_home": 0.6415,
+      "p_home": 0.6424,
       "p_draw": 0.0,
-      "p_away": 0.3585,
+      "p_away": 0.3576,
       "extra": {
         "exp_home_score": 81.6,
-        "exp_away_score": 80.2,
+        "exp_away_score": 80.3,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5085,11 +5105,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.6415,
+          "p_home": 0.6424,
           "p_draw": 0.0,
-          "p_away": 0.3585,
-          "hours_before": 456.2,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.3576,
+          "hours_before": 450.7,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -5102,17 +5122,17 @@
       "away_id": "2747",
       "home_name": "Самара",
       "away_name": "МБА-МАИ",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 482.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 477.2,
       "stage": "T-72h+",
-      "p_home": 0.3014,
+      "p_home": 0.3033,
       "p_draw": 0.0,
-      "p_away": 0.6986,
+      "p_away": 0.6967,
       "extra": {
         "exp_home_score": 80.0,
         "exp_away_score": 81.9,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5122,11 +5142,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3014,
+          "p_home": 0.3033,
           "p_draw": 0.0,
-          "p_away": 0.6986,
-          "hours_before": 482.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.6967,
+          "hours_before": 477.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -5139,8 +5159,8 @@
       "away_id": "15",
       "home_name": "Автодор",
       "away_name": "ЦСКА",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 526.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 521.2,
       "stage": "T-72h+",
       "p_home": 0.1998,
       "p_draw": 0.0,
@@ -5149,7 +5169,7 @@
         "exp_home_score": 79.3,
         "exp_away_score": 82.5,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5162,8 +5182,8 @@
           "p_home": 0.1998,
           "p_draw": 0.0,
           "p_away": 0.8002,
-          "hours_before": 526.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "hours_before": 521.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -5176,17 +5196,17 @@
       "away_id": "697",
       "home_name": "Зенит",
       "away_name": "УНИКС",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 528.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 523.2,
       "stage": "T-72h+",
-      "p_home": 0.7128,
+      "p_home": 0.7136,
       "p_draw": 0.0,
-      "p_away": 0.2872,
+      "p_away": 0.2864,
       "extra": {
         "exp_home_score": 82.0,
         "exp_away_score": 79.9,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5196,11 +5216,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.7128,
+          "p_home": 0.7136,
           "p_draw": 0.0,
-          "p_away": 0.2872,
-          "hours_before": 528.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.2864,
+          "hours_before": 523.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -5213,17 +5233,17 @@
       "away_id": "23358",
       "home_name": "Локомотив-Кубань",
       "away_name": "Динамо",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 550.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 545.2,
       "stage": "T-72h+",
-      "p_home": 0.875,
+      "p_home": 0.8757,
       "p_draw": 0.0,
-      "p_away": 0.125,
+      "p_away": 0.1243,
       "extra": {
         "exp_home_score": 83.1,
         "exp_away_score": 78.7,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5233,11 +5253,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.875,
+          "p_home": 0.8757,
           "p_draw": 0.0,
-          "p_away": 0.125,
-          "hours_before": 550.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.1243,
+          "hours_before": 545.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -5250,17 +5270,17 @@
       "away_id": "1390",
       "home_name": "ПАРМА",
       "away_name": "Уралмаш",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 551.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 546.2,
       "stage": "T-72h+",
-      "p_home": 0.6899,
+      "p_home": 0.6925,
       "p_draw": 0.0,
-      "p_away": 0.3101,
+      "p_away": 0.3075,
       "extra": {
         "exp_home_score": 81.8,
         "exp_away_score": 80.0,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5270,11 +5290,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.6899,
+          "p_home": 0.6925,
           "p_draw": 0.0,
-          "p_away": 0.3101,
-          "hours_before": 551.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.3075,
+          "hours_before": 546.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -5287,17 +5307,17 @@
       "away_id": "2747",
       "home_name": "Зенит",
       "away_name": "МБА-МАИ",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 604.2,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 598.7,
       "stage": "T-72h+",
-      "p_home": 0.8909,
+      "p_home": 0.8923,
       "p_draw": 0.0,
-      "p_away": 0.1091,
+      "p_away": 0.1077,
       "extra": {
         "exp_home_score": 83.3,
         "exp_away_score": 78.5,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5307,11 +5327,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.8909,
+          "p_home": 0.8923,
           "p_draw": 0.0,
-          "p_away": 0.1091,
-          "hours_before": 604.2,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.1077,
+          "hours_before": 598.7,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -5324,17 +5344,17 @@
       "away_id": "688",
       "home_name": "ЦСКА",
       "away_name": "Енисей",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 628.2,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 622.7,
       "stage": "T-72h+",
-      "p_home": 0.9461,
+      "p_home": 0.9465,
       "p_draw": 0.0,
-      "p_away": 0.0539,
+      "p_away": 0.0535,
       "extra": {
         "exp_home_score": 84.2,
-        "exp_away_score": 77.6,
+        "exp_away_score": 77.7,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5344,11 +5364,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.9461,
+          "p_home": 0.9465,
           "p_draw": 0.0,
-          "p_away": 0.0539,
-          "hours_before": 628.2,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.0535,
+          "hours_before": 622.7,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -5361,17 +5381,17 @@
       "away_id": "2650",
       "home_name": "ПАРМА",
       "away_name": "Локомотив-Кубань",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 650.2,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 644.7,
       "stage": "T-72h+",
-      "p_home": 0.5605,
+      "p_home": 0.5632,
       "p_draw": 0.0,
-      "p_away": 0.4395,
+      "p_away": 0.4368,
       "extra": {
         "exp_home_score": 81.2,
         "exp_away_score": 80.6,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5381,11 +5401,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5605,
+          "p_home": 0.5632,
           "p_draw": 0.0,
-          "p_away": 0.4395,
-          "hours_before": 650.2,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.4368,
+          "hours_before": 644.7,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -5398,17 +5418,17 @@
       "away_id": "23358",
       "home_name": "Автодор",
       "away_name": "Динамо",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 674.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 669.2,
       "stage": "T-72h+",
-      "p_home": 0.5983,
+      "p_home": 0.5992,
       "p_draw": 0.0,
-      "p_away": 0.4017,
+      "p_away": 0.4008,
       "extra": {
         "exp_home_score": 81.4,
         "exp_away_score": 80.5,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5418,11 +5438,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.5983,
+          "p_home": 0.5992,
           "p_draw": 0.0,
-          "p_away": 0.4017,
-          "hours_before": 674.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.4008,
+          "hours_before": 669.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -5435,17 +5455,17 @@
       "away_id": "2792",
       "home_name": "Уралмаш",
       "away_name": "Самара",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 694.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 689.2,
       "stage": "T-72h+",
-      "p_home": 0.9201,
+      "p_home": 0.9206,
       "p_draw": 0.0,
-      "p_away": 0.0799,
+      "p_away": 0.0794,
       "extra": {
         "exp_home_score": 83.7,
         "exp_away_score": 78.1,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5455,11 +5475,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.9201,
+          "p_home": 0.9206,
           "p_draw": 0.0,
-          "p_away": 0.0799,
-          "hours_before": 694.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.0794,
+          "hours_before": 689.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -5472,17 +5492,17 @@
       "away_id": "697",
       "home_name": "Енисей",
       "away_name": "УНИКС",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 716.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 711.2,
       "stage": "T-72h+",
-      "p_home": 0.3704,
+      "p_home": 0.3708,
       "p_draw": 0.0,
-      "p_away": 0.6296,
+      "p_away": 0.6292,
       "extra": {
         "exp_home_score": 80.3,
         "exp_away_score": 81.5,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5492,11 +5512,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.3704,
+          "p_home": 0.3708,
           "p_draw": 0.0,
-          "p_away": 0.6296,
-          "hours_before": 716.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.6292,
+          "hours_before": 711.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -5509,17 +5529,17 @@
       "away_id": "2650",
       "home_name": "МБА-МАИ",
       "away_name": "Локомотив-Кубань",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 718.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 713.2,
       "stage": "T-72h+",
-      "p_home": 0.4378,
+      "p_home": 0.4384,
       "p_draw": 0.0,
-      "p_away": 0.5622,
+      "p_away": 0.5616,
       "extra": {
         "exp_home_score": 80.6,
         "exp_away_score": 81.2,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5529,11 +5549,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.4378,
+          "p_home": 0.4384,
           "p_draw": 0.0,
-          "p_away": 0.5622,
-          "hours_before": 718.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.5616,
+          "hours_before": 713.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -5546,17 +5566,17 @@
       "away_id": "15",
       "home_name": "Зенит",
       "away_name": "ЦСКА",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 720.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 715.2,
       "stage": "T-72h+",
-      "p_home": 0.6174,
+      "p_home": 0.6182,
       "p_draw": 0.0,
-      "p_away": 0.3826,
+      "p_away": 0.3818,
       "extra": {
         "exp_home_score": 81.5,
         "exp_away_score": 80.4,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5566,11 +5586,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.6174,
+          "p_home": 0.6182,
           "p_draw": 0.0,
-          "p_away": 0.3826,
-          "hours_before": 720.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.3818,
+          "hours_before": 715.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -5583,17 +5603,17 @@
       "away_id": "1390",
       "home_name": "Динамо",
       "away_name": "Уралмаш",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 789.2,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 783.7,
       "stage": "T-72h+",
-      "p_home": 0.6498,
+      "p_home": 0.6507,
       "p_draw": 0.0,
-      "p_away": 0.3502,
+      "p_away": 0.3493,
       "extra": {
         "exp_home_score": 81.6,
         "exp_away_score": 80.2,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5603,11 +5623,11 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.6498,
+          "p_home": 0.6507,
           "p_draw": 0.0,
-          "p_away": 0.3502,
-          "hours_before": 789.2,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.3493,
+          "hours_before": 783.7,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     },
@@ -5620,17 +5640,17 @@
       "away_id": "3059",
       "home_name": "Самара",
       "away_name": "ПАРМА",
-      "generated_at": "2026-12-25T15:17:18+00:00",
-      "hours_before": 794.7,
+      "generated_at": "2026-12-25T20:47:17+00:00",
+      "hours_before": 789.2,
       "stage": "T-72h+",
-      "p_home": 0.2855,
+      "p_home": 0.2857,
       "p_draw": 0.0,
-      "p_away": 0.7145,
+      "p_away": 0.7143,
       "extra": {
         "exp_home_score": 79.9,
         "exp_away_score": 82.0,
         "exp_total": 161.8,
-        "over_155": 0.6425
+        "over_155": 0.643
       },
       "source": "live",
       "odds_home": null,
@@ -5640,40 +5660,40 @@
       "versions": [
         {
           "stage": "T-72h+",
-          "p_home": 0.2855,
+          "p_home": 0.2857,
           "p_draw": 0.0,
-          "p_away": 0.7145,
-          "hours_before": 794.7,
-          "generated_at": "2026-12-25T15:17:18+00:00"
+          "p_away": 0.7143,
+          "hours_before": 789.2,
+          "generated_at": "2026-12-25T20:47:17+00:00"
         }
       ]
     }
   ],
   "summary": {
-    "total": 67,
+    "total": 68,
     "overall": {
-      "n": 67,
-      "accuracy": 0.7612,
-      "logloss": 0.57654,
-      "avg_p_actual": 0.6018,
+      "n": 68,
+      "accuracy": 0.7647,
+      "logloss": 0.57195,
+      "avg_p_actual": 0.6043,
       "roi": null,
       "total_staked": null,
       "total_profit": null
     },
     "outcome_market": {
-      "n": 67,
-      "hits": 51,
+      "n": 68,
+      "hits": 52,
       "withheld": 0,
-      "accuracy": 0.7612,
-      "no_flag": 67
+      "accuracy": 0.7647,
+      "no_flag": 68
     },
     "total_market": {
-      "n": 67,
-      "hits": 48,
+      "n": 68,
+      "hits": 49,
       "withheld": 0,
-      "no_flag": 67,
+      "no_flag": 68,
       "line": 155.0,
-      "accuracy": 0.7164
+      "accuracy": 0.7206
     },
     "by_stage": {
       "T-72h+": {
@@ -5695,10 +5715,10 @@
         "total_profit": null
       },
       "T-6h": {
-        "n": 35,
-        "accuracy": 0.6286,
-        "logloss": 0.5589,
-        "avg_p_actual": 0.6189,
+        "n": 36,
+        "accuracy": 0.6389,
+        "logloss": 0.55073,
+        "avg_p_actual": 0.623,
         "roi": null,
         "total_staked": null,
         "total_profit": null
@@ -5713,8 +5733,8 @@
         "total_profit": null
       }
     },
-    "multi_stage": 49,
+    "multi_stage": 50,
     "flipped": 0,
-    "avg_shift": 0.0196
+    "avg_shift": 0.0195
   }
 }
