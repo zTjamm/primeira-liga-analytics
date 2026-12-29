@@ -1,46 +1,46 @@
 {
-  "n_matches": 2276,
+  "n_matches": 2280,
   "actual_freq": {
-    "H": 0.4253,
+    "H": 0.4254,
     "D": 0.2491,
-    "A": 0.3256
+    "A": 0.3254
   },
   "methods": {
     "proportional": {
-      "logloss": 0.92167,
-      "brier": 0.54396,
-      "accuracy": 0.5571,
+      "logloss": 0.92122,
+      "brier": 0.54364,
+      "accuracy": 0.5575,
       "mean_probs": {
-        "H": 0.425,
+        "H": 0.4251,
         "D": 0.2503,
-        "A": 0.3247
+        "A": 0.3246
       },
-      "calibration_gap": 0.00242,
-      "mean_overround": 1.0623
+      "calibration_gap": 0.00233,
+      "mean_overround": 1.06232
     },
     "power": {
-      "logloss": 0.91887,
-      "brier": 0.54268,
-      "accuracy": 0.5571,
+      "logloss": 0.91838,
+      "brier": 0.54235,
+      "accuracy": 0.5575,
       "mean_probs": {
-        "H": 0.4316,
-        "D": 0.2432,
-        "A": 0.3252
+        "H": 0.4318,
+        "D": 0.2431,
+        "A": 0.3251
       },
       "calibration_gap": 0.01266,
-      "mean_overround": 1.0623
+      "mean_overround": 1.06232
     },
     "shin": {
-      "logloss": 0.93933,
-      "brier": 0.55472,
-      "accuracy": 0.5571,
+      "logloss": 0.93897,
+      "brier": 0.55446,
+      "accuracy": 0.5575,
       "mean_probs": {
         "H": 0.4024,
-        "D": 0.2747,
-        "A": 0.323
+        "D": 0.2746,
+        "A": 0.3229
       },
-      "calibration_gap": 0.05111,
-      "mean_overround": 1.0623
+      "calibration_gap": 0.05104,
+      "mean_overround": 1.06232
     }
   },
   "chosen": "power"
