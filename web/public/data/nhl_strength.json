@@ -3,7 +3,7 @@
     "team": "12",
     "name": "Hurricanes",
     "attack": 0.139,
-    "defence": 0.12,
+    "defence": 0.119,
     "overall": 0.258
   },
   {
@@ -23,21 +23,21 @@
   {
     "team": "14",
     "name": "Lightning",
-    "attack": 0.076,
+    "attack": 0.077,
     "defence": 0.055,
     "overall": 0.132
   },
   {
     "team": "22",
     "name": "Oilers",
-    "attack": 0.077,
-    "defence": 0.034,
-    "overall": 0.112
+    "attack": 0.08,
+    "defence": 0.038,
+    "overall": 0.118
   },
   {
     "team": "54",
     "name": "Golden Knights",
-    "attack": 0.045,
+    "attack": 0.046,
     "defence": 0.061,
     "overall": 0.106
   },
@@ -51,44 +51,51 @@
   {
     "team": "15",
     "name": "Capitals",
-    "attack": 0.074,
-    "defence": 0.004,
-    "overall": 0.079
+    "attack": 0.077,
+    "defence": 0.006,
+    "overall": 0.083
   },
   {
     "team": "30",
     "name": "Wild",
-    "attack": 0.018,
+    "attack": 0.019,
     "defence": 0.06,
     "overall": 0.078
   },
   {
     "team": "13",
     "name": "Panthers",
-    "attack": 0.033,
+    "attack": 0.032,
     "defence": 0.019,
-    "overall": 0.052
-  },
-  {
-    "team": "6",
-    "name": "Bruins",
-    "attack": 0.025,
-    "defence": 0.02,
-    "overall": 0.045
+    "overall": 0.051
   },
   {
     "team": "7",
     "name": "Sabres",
-    "attack": 0.061,
+    "attack": 0.062,
     "defence": -0.017,
-    "overall": 0.044
+    "overall": 0.045
   },
   {
     "team": "1",
     "name": "Devils",
     "attack": 0.026,
-    "defence": 0.016,
-    "overall": 0.042
+    "defence": 0.015,
+    "overall": 0.041
+  },
+  {
+    "team": "6",
+    "name": "Bruins",
+    "attack": 0.021,
+    "defence": 0.017,
+    "overall": 0.038
+  },
+  {
+    "team": "26",
+    "name": "Kings",
+    "attack": -0.047,
+    "defence": 0.076,
+    "overall": 0.029
   },
   {
     "team": "68",
@@ -98,16 +105,9 @@
     "overall": 0.028
   },
   {
-    "team": "26",
-    "name": "Kings",
-    "attack": -0.048,
-    "defence": 0.075,
-    "overall": 0.027
-  },
-  {
     "team": "52",
     "name": "Jets",
-    "attack": -0.031,
+    "attack": -0.03,
     "defence": 0.05,
     "overall": 0.019
   },
@@ -128,7 +128,7 @@
   {
     "team": "59",
     "name": "Utah Hockey Club",
-    "attack": -0.021,
+    "attack": -0.02,
     "defence": 0.011,
     "overall": -0.009
   },
@@ -142,23 +142,23 @@
   {
     "team": "18",
     "name": "Predators",
-    "attack": -0.018,
+    "attack": -0.017,
     "defence": -0.001,
     "overall": -0.018
   },
   {
     "team": "2",
     "name": "Islanders",
-    "attack": -0.073,
-    "defence": 0.044,
-    "overall": -0.029
+    "attack": -0.075,
+    "defence": 0.041,
+    "overall": -0.033
   },
   {
     "team": "10",
     "name": "Maple Leafs",
-    "attack": 0.012,
+    "attack": 0.011,
     "defence": -0.05,
-    "overall": -0.038
+    "overall": -0.039
   },
   {
     "team": "5",
@@ -170,7 +170,7 @@
   {
     "team": "4",
     "name": "Flyers",
-    "attack": -0.06,
+    "attack": -0.059,
     "defence": 0.006,
     "overall": -0.054
   },
@@ -178,29 +178,29 @@
     "team": "29",
     "name": "Blue Jackets",
     "attack": -0.034,
-    "defence": -0.028,
+    "defence": -0.029,
     "overall": -0.062
   },
   {
     "team": "17",
     "name": "Red Wings",
-    "attack": -0.055,
+    "attack": -0.054,
     "defence": -0.018,
     "overall": -0.072
   },
   {
-    "team": "55",
-    "name": "Kraken",
-    "attack": -0.025,
-    "defence": -0.052,
-    "overall": -0.077
-  },
-  {
     "team": "53",
     "name": "Coyotes",
-    "attack": -0.024,
+    "attack": -0.023,
     "defence": -0.055,
     "overall": -0.078
+  },
+  {
+    "team": "55",
+    "name": "Kraken",
+    "attack": -0.03,
+    "defence": -0.052,
+    "overall": -0.082
   },
   {
     "team": "24",
@@ -212,7 +212,7 @@
   {
     "team": "20",
     "name": "Flames",
-    "attack": -0.119,
+    "attack": -0.118,
     "defence": -0.02,
     "overall": -0.139
   },
@@ -220,21 +220,21 @@
     "team": "28",
     "name": "Sharks",
     "attack": -0.08,
-    "defence": -0.153,
-    "overall": -0.234
+    "defence": -0.154,
+    "overall": -0.233
   },
   {
     "team": "23",
     "name": "Canucks",
     "attack": -0.104,
-    "defence": -0.148,
-    "overall": -0.252
+    "defence": -0.143,
+    "overall": -0.247
   },
   {
     "team": "16",
     "name": "Blackhawks",
     "attack": -0.142,
-    "defence": -0.113,
+    "defence": -0.114,
     "overall": -0.256
   }
 ]
